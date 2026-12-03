@@ -118,9 +118,11 @@ NAMESPACES = {
                                     note="数据在 skill-data，故意不随技能升级覆盖"),
 
     # ---------------- 字与文
-    "hanzi-wuxing": dict(store="hanzi-wuxing/grow", profile="free",
+    "hanzi-wuxing": dict(store=os.path.join(DATA_HOME, "hanzi-wuxing", "案例库.jsonl"),
+                         profile="free",
                          id_prefix="HW", label="汉字五行",
-                         note="record 只吃 JSON（单条或批量），无需业务钩子"),
+                         note="record 只吃 JSON（单条或批量），无需业务钩子；"
+                              "数据在 skill-data，故意不随技能升级覆盖（2026-12-03 迁）"),
     "wuxing-dayi": dict(store="wuxing-dayi/grow", profile="entry-case",
                         id_prefix="WD", label="五行大义", raw_verdict=True,
                         note="条文核查（一致/冲突/修正/存疑），不是预测命中，"
@@ -427,9 +429,12 @@ NAMESPACES = {
     "ziping-zhenquan-zong": dict(store="ziping-zhenquan-zong/grow", profile="bazi-case",
                                    id_prefix="ZZ2", label="子平·真诠宗"),
     # ---------------- 新接入（heluo-lishu，已有薄壳，仅登记）
-    "heluo-lishu": dict(store="heluo-lishu/grow", profile="free",
+    "heluo-lishu": dict(store=os.path.join(DATA_HOME, "heluo-lishu", "案例库.jsonl"),
+                        profile="free",
                         id_prefix="HL", label="河洛理数",
-                        note="薄壳原已存在，接入时只登记命名空间，不覆盖现有脚本"),
+                        note="薄壳原已存在，接入时只登记命名空间，不覆盖现有脚本；"
+                             "数据在 skill-data，故意不随技能升级覆盖（2026-12-03 迁）"
+                             "；旧库 data/growth.jsonl 未迁，只做口径对照"),
     # ---------------- 新接入（lu-zhiji-bazi，2026-11-30 建）
     "lu-zhiji-bazi": dict(store="lu-zhiji-bazi/grow", profile="bazi-case",
                           id_prefix="LZ", label="陆致极·四视角八字",

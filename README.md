@@ -1,5 +1,13 @@
 # 术数技能包 · Chinese Metaphysics Skills
 
+> **English** — Reproducible Chinese metaphysics skill packs for AI agents. Each pack ships a **sourced judgement base plus runnable scripts** — not a prompt that merely talks well.
+>
+> Ask *"what element is this character"* and you get the verdicts of five schools (semantic / structural / numerical / phonetic / positional), each with its own failure boundary, plus the arbitration rule used when they disagree. Ask *"sitting 子 facing 午, moved in 2024, cast my chart"* and the bundled script renders the nine-palace flying-star chart, judges whether the sitting and facing stars are auspicious, and overlays the result on your floor plan. Every conclusion carries a source; what cannot be sourced is marked `待考` (unverified).
+>
+> Two packs today: **`hanzi-wuxing`** — 6763 characters, Kangxi stroke counts, Five Elements across five schools; **`xuankong-feixing-kaipan`** — Xuan Kong flying-star charts (Three Cycles, Nine Periods), pattern judgement, floor-plan overlay. **`mingli-growth`** is the shared growth-log engine both depend on: install it alongside them or `grow.py` fails with ImportError.
+>
+> Documentation is in Chinese. Code, data formats and script CLIs stand on their own — the two verification commands under *怎么装* are enough to check an install. Python 3.10+, standard library only. MIT licensed.
+
 给 AI Agent 用的中国传统术数技能包。每个包是一套**可回源的判据库 + 可执行的排盘脚本**，不是一个只会说漂亮话的算命提示词。
 
 > **这是个什么东西：** 你说「子山午向，2024 年入住，帮我排玄空盘」，Agent 调包内脚本排出九宫飞星、判旺山旺向、叠到你的户型图上。你说「这个字五行属什么」，它给你五派（义／形／数／音／势）的判定与边界，并在多派冲突时告诉你冲突在哪、按什么口径裁的。结论都带得出处，出不了的标「待考」。
@@ -55,9 +63,11 @@ python xuankong-feixing-kaipan/scripts/kaipan.py --zuo 子 --yun 9 --year 2026 -
 ├── SKILL.md          # 给 Agent 读的说明书：什么时候用、怎么用、边界在哪
 ├── scripts/          # 可执行脚本，命令行直接跑
 ├── references/       # 判据库：方法论文档、分歧记录、校验记录
-├── data/             # 规则表、字库等结构化数据
-└── growth/ 或 成长/   # 成长档案的说明。数据本身不在这里，见下
+├── data/ assets/     # 规则表、字库等结构化数据（各包取名不一）
+└── 成长/              # 成长档案的说明：记什么字段、怎么判应验。数据本身不在这里，见下
 ```
+
+各包结构不完全一致，以包内 `SKILL.md` 为准。
 
 **成长档案不随包走。** 案例库、预判台账、反馈记录是每台机器的私有资产，写在 `~/.workbuddy/skill-data/<包名>/`，首次运行 `grow.py` 自动建。这样包升级整目录替换时不会把你的案例一起删掉。
 
