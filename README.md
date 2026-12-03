@@ -20,7 +20,7 @@
 
 ```bash
 # macOS / Linux
-git clone https://github.com/shiquanlaoxiangong/xuanxue.git /tmp/xuanxue
+git clone https://github.com/shiquanlaoxiangong/xuanxue-skills.git /tmp/xuanxue
 cp -r /tmp/xuanxue/hanzi-wuxing \
       /tmp/xuanxue/xuankong-feixing-kaipan \
       /tmp/xuanxue/mingli-growth \
@@ -29,7 +29,7 @@ cp -r /tmp/xuanxue/hanzi-wuxing \
 
 ```powershell
 # Windows PowerShell
-git clone https://github.com/shiquanlaoxiangong/xuanxue.git $env:TEMP\xuanxue
+git clone https://github.com/shiquanlaoxiangong/xuanxue-skills.git $env:TEMP\xuanxue
 Copy-Item $env:TEMP\xuanxue\hanzi-wuxing,$env:TEMP\xuanxue\xuankong-feixing-kaipan,`
           $env:TEMP\xuanxue\mingli-growth `
           -Destination $env:USERPROFILE\.workbuddy\skills -Recurse
