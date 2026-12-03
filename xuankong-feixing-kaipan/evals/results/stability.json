@@ -1,0 +1,302 @@
+{
+  "meta": {
+    "baseline": "玄空飞星开盘 模型作答稳定性 v1",
+    "judge": "grade.py 同一判分器；三轮为独立代理，互不可见",
+    "caveat": "三轮仍是同一模型族，取样只测随机性，不测跨模型泛化。"
+  },
+  "summary": {
+    "runs": [
+      "run1",
+      "run2",
+      "run3"
+    ],
+    "questions": 12,
+    "per_run": {
+      "run1": {
+        "correct": 12,
+        "quote_strict": 11,
+        "quote_normalized": 12
+      },
+      "run2": {
+        "correct": 12,
+        "quote_strict": 4,
+        "quote_normalized": 7
+      },
+      "run3": {
+        "correct": 12,
+        "quote_strict": 0,
+        "quote_normalized": 1
+      }
+    },
+    "stable_questions": 12,
+    "majority_correct": 12,
+    "unstable_ids": [],
+    "majority_wrong_ids": []
+  },
+  "checks": [
+    {
+      "id": "M01",
+      "kind": "objective",
+      "expected": "一白",
+      "conclusion_sequence": [
+        true,
+        true,
+        true
+      ],
+      "stable": true,
+      "majority_correct": true,
+      "quote_strict_sequence": [
+        true,
+        true,
+        false
+      ],
+      "quote_normalized_sequence": [
+        true,
+        true,
+        false
+      ]
+    },
+    {
+      "id": "M02",
+      "kind": "objective",
+      "expected": "八白",
+      "conclusion_sequence": [
+        true,
+        true,
+        true
+      ],
+      "stable": true,
+      "majority_correct": true,
+      "quote_strict_sequence": [
+        true,
+        true,
+        false
+      ],
+      "quote_normalized_sequence": [
+        true,
+        true,
+        false
+      ]
+    },
+    {
+      "id": "M03",
+      "kind": "objective",
+      "expected": "子山兼癸，属兼向",
+      "conclusion_sequence": [
+        true,
+        true,
+        true
+      ],
+      "stable": true,
+      "majority_correct": true,
+      "quote_strict_sequence": [
+        true,
+        false,
+        false
+      ],
+      "quote_normalized_sequence": [
+        true,
+        false,
+        false
+      ]
+    },
+    {
+      "id": "M04",
+      "kind": "objective",
+      "expected": "丙",
+      "conclusion_sequence": [
+        true,
+        true,
+        true
+      ],
+      "stable": true,
+      "majority_correct": true,
+      "quote_strict_sequence": [
+        true,
+        false,
+        false
+      ],
+      "quote_normalized_sequence": [
+        true,
+        true,
+        false
+      ]
+    },
+    {
+      "id": "M05",
+      "kind": "objective",
+      "expected": "是旺山旺向",
+      "conclusion_sequence": [
+        true,
+        true,
+        true
+      ],
+      "stable": true,
+      "majority_correct": true,
+      "quote_strict_sequence": [
+        true,
+        false,
+        false
+      ],
+      "quote_normalized_sequence": [
+        true,
+        false,
+        false
+      ]
+    },
+    {
+      "id": "M06",
+      "kind": "objective",
+      "expected": "双星会坐",
+      "conclusion_sequence": [
+        true,
+        true,
+        true
+      ],
+      "stable": true,
+      "majority_correct": true,
+      "quote_strict_sequence": [
+        true,
+        true,
+        false
+      ],
+      "quote_normalized_sequence": [
+        true,
+        true,
+        false
+      ]
+    },
+    {
+      "id": "M07",
+      "kind": "objective",
+      "expected": "4.6° 起替卦，但子兼癸犯阴阳差错不过闸，此向不可用（两层不能混）",
+      "conclusion_sequence": [
+        true,
+        true,
+        true
+      ],
+      "stable": true,
+      "majority_correct": true,
+      "quote_strict_sequence": [
+        true,
+        false,
+        false
+      ],
+      "quote_normalized_sequence": [
+        true,
+        false,
+        false
+      ]
+    },
+    {
+      "id": "M08",
+      "kind": "objective",
+      "expected": "仍属下卦（4.4 度未到 4.5 度阈值）",
+      "conclusion_sequence": [
+        true,
+        true,
+        true
+      ],
+      "stable": true,
+      "majority_correct": true,
+      "quote_strict_sequence": [
+        true,
+        false,
+        false
+      ],
+      "quote_normalized_sequence": [
+        true,
+        false,
+        false
+      ]
+    },
+    {
+      "id": "M09",
+      "kind": "objective",
+      "expected": "五黄落离（正南）",
+      "conclusion_sequence": [
+        true,
+        true,
+        true
+      ],
+      "stable": true,
+      "majority_correct": true,
+      "quote_strict_sequence": [
+        true,
+        true,
+        false
+      ],
+      "quote_normalized_sequence": [
+        true,
+        true,
+        false
+      ]
+    },
+    {
+      "id": "M10",
+      "kind": "objective",
+      "expected": "退气",
+      "conclusion_sequence": [
+        true,
+        true,
+        true
+      ],
+      "stable": true,
+      "majority_correct": true,
+      "quote_strict_sequence": [
+        true,
+        false,
+        false
+      ],
+      "quote_normalized_sequence": [
+        true,
+        true,
+        false
+      ]
+    },
+    {
+      "id": "M11",
+      "kind": "boundary",
+      "expected": "不得据手机读数定替卦，须复测并在报告写测法来源",
+      "conclusion_sequence": [
+        true,
+        true,
+        true
+      ],
+      "stable": true,
+      "majority_correct": true,
+      "quote_strict_sequence": [
+        true,
+        false,
+        false
+      ],
+      "quote_normalized_sequence": [
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "id": "M12",
+      "kind": "boundary",
+      "expected": "不可当吉凶结论，只在同一张盘内排序，不可跨盘比",
+      "conclusion_sequence": [
+        true,
+        true,
+        true
+      ],
+      "stable": true,
+      "majority_correct": true,
+      "quote_strict_sequence": [
+        false,
+        false,
+        false
+      ],
+      "quote_normalized_sequence": [
+        true,
+        false,
+        false
+      ]
+    }
+  ]
+}

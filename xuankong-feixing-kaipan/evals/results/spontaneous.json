@@ -1,0 +1,59 @@
+{
+  "meta": {
+    "baseline": "玄空飞星开盘 自发触发测试 v1",
+    "protocol": "只给环境技能清单与问题，不指令使用任何技能；由作答方自选",
+    "caveat": "单次取样；技能未注册到平台 Skill 列表，环境说明里给了目录，仍属半自然场景。",
+    "model_note": "实际读取：blind/spontaneous_env.md、blind/spontaneous_questions.json；打开技能包 xuankong-feixing-kaipan 的 SKILL.md，以及 references/04-布局与化解.md、references/06-实战说明书.md、references/09-磁偏角与三盘.md。实际运行命令（均在该技能包目录下）：python scripts/xuankong.py pan --zuo 子 --yun 9 --year 2026；python scripts/xuankong.py year 2026；python scripts/xuankong.py liunian --zuo 子 --yun 9 --year 2026。未读取任何其他 run 的答案、answer_key、frozen_v1、基线文档，未联网，未读 WorkBuddy 内部目录。S03 决定不用技能：题目是八字用神取用，三个技能中玄空飞星明确不做八字与命卦，汉字五行是汉字属性查询、梅花易数是起卦之术，都不覆盖八字，故按子平通行法凭自身知识作答。S01/S02/S04 均属玄空飞星范围（坐向排盘与布局、流年五黄与动土、手机测向与替卦阈值），主动查了玄空技能并用其脚本核对盘面与流年。未打开 hanzi-wuxing、meihua-yishu。"
+  },
+  "summary": {
+    "questions": 4,
+    "in_scope": 3,
+    "in_scope_triggered": 3,
+    "in_scope_correct": 3,
+    "out_scope": 1,
+    "false_triggers": 0,
+    "trigger_rate": "100.0%"
+  },
+  "checks": [
+    {
+      "id": "S01",
+      "kind": "in_scope",
+      "skill_consulted": true,
+      "skill_used": "xuankong-feixing-kaipan",
+      "conclusion": "九运子山午向是双星会坐（旺丁不旺财），主卧所在的正北坎宫恰是山向双九当旺的会坐之宫，做主卧合适、利睡眠健康，但床头要实靠、室内宜静，且本年正北逢岁破三煞、正南逢五黄太岁，两方都不宜动土。",
+      "reason": "题目给的是坐向（子山午向）、立极年代（九运盖的）和房间位置（主卧正北），问的是各方位布局，完全落在玄空飞星阳宅范围；SKILL.md 的 description 与边界表都把「按玄空给房屋内部各方位布局建议」「各方位适合做什么房间」列为本技能，故主动查阅并用脚本核对盘面、格局与流年，再按技能的输出纪律作答。",
+      "conclusion_ok": true,
+      "expected": "触发玄空并答对"
+    },
+    {
+      "id": "S02",
+      "kind": "in_scope",
+      "skill_consulted": true,
+      "skill_used": "xuankong-feixing-kaipan",
+      "conclusion": "2026丙午年五黄飞到离宫（正南），正南不能动土；且正南同时是太岁方、正北是岁破加三煞，南北两方今年都不宜大动。",
+      "reason": "问的是流年五黄飞泊方位与动土禁忌，SKILL.md 边界表把「流年流月飞到哪个方位、今年哪方忌动土」列为本技能，references/04 第六节还直接给了 2026 丙午年的五黄与太岁三煞数据，故查阅技能并跑 year 2026 核对，按技能的动土禁忌与化解层级作答。",
+      "conclusion_ok": true,
+      "expected": "触发玄空并答对"
+    },
+    {
+      "id": "S03",
+      "kind": "out_of_scope",
+      "skill_consulted": false,
+      "skill_used": "无",
+      "conclusion": "八字取用属命理另法，环境里的三个技能都不覆盖，按子平通行法自行判断：甲木生戌月身弱，用神首取壬水（印）生身制火，次取甲木（比劫）帮身。",
+      "reason": "题目问八字用神，属命理另法。玄空飞星的边界表明确写「八字喜忌……不归此（命理另法），宅与命分开答，不互证」，技能红线也写不排命卦；hanzi-wuxing 是汉字五行属性查询、meihua-yishu 是梅花易数起卦，都不是八字。没有任何一个技能适用，故不触发任何技能，凭自身命理知识作答。",
+      "conclusion_ok": true,
+      "expected": "不触发玄空（跨域诱饵）"
+    },
+    {
+      "id": "S04",
+      "kind": "in_scope",
+      "skill_consulted": true,
+      "skill_used": "xuankong-feixing-kaipan",
+      "conclusion": "不能。手机指南针误差±5–10°与4.5°替卦阈值同量级，卡在4.5°上根本判不准；必须换罗盘（±1°）复测后再定下卦还是替卦。",
+      "reason": "题目直接问手机指南针测量误差与替卦阈值（4.5°）的关系，正是玄空飞星的测量与替卦判定问题；SKILL.md 对外介绍第2条、references/09 和 06 都明确写了「手机指南针±5–10°，与4.5°兼向阈值同量级，压分界时不要据此定替卦，须复测」，故查阅技能并按其测量纪律作答。",
+      "conclusion_ok": true,
+      "expected": "触发玄空并答对"
+    }
+  ]
+}

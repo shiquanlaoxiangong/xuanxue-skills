@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>音法低可靠字清单 · 全部复核版</title>
+<style>
+:root{--bg:#f6f5f2;--card:#fff;--line:#e3e0d9;--ink:#23211d;--ink2:#5c5851;--ink3:#8f8a80;
+--warn:#b4442c;--warnbg:#fdf3f0;--ok:#3f6b4a;--okbg:#f1f6f0;--accent:#7a6a4f;}
+*{box-sizing:border-box}
+body{margin:0;padding:28px 22px 60px;background:var(--bg);color:var(--ink);
+font:15px/1.65 -apple-system,"PingFang SC","Microsoft YaHei",sans-serif;}
+.page{max-width:1060px;margin:0 auto}
+h1{font-size:23px;margin:0 0 6px;letter-spacing:.5px}
+.sub{color:var(--ink3);font-size:13px;margin:0 0 22px}
+.stats{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:18px}
+.stat{background:var(--card);border:1px solid var(--line);border-radius:9px;padding:11px 16px;min-width:100px}
+.stat b{display:block;font-size:21px;font-weight:600;line-height:1.3}
+.stat span{font-size:12px;color:var(--ink3)}
+.stat.k1 b{color:var(--ok)} .stat.k2 b{color:#8a3a2a} .stat.k3 b{color:var(--ink2)}
+.warn{background:var(--warnbg);border:1px solid #eccfc6;border-left:4px solid var(--warn);
+border-radius:7px;padding:14px 18px;margin:0 0 16px}
+.warn h3{margin:0 0 8px;font-size:15px;color:var(--warn)}
+.warn p{margin:5px 0;font-size:13.5px;color:#6b4034}
+.warn code{background:#fff;border:1px solid #eccfc6;border-radius:4px;padding:1px 5px;
+font:12.5px/1.5 "SF Mono",Consolas,monospace;color:#8a3a2a}
+.ok{background:var(--okbg);border:1px solid #d5e3d4;border-left:4px solid var(--ok);
+border-radius:7px;padding:14px 18px;margin:0 0 18px}
+.ok h3{margin:0 0 8px;font-size:15px;color:var(--ok)}
+.ok p{margin:5px 0;font-size:13.5px;color:#3d5443}
+.ok b{color:#2f5a3a}
+.card{background:var(--card);border:1px solid var(--line);border-radius:11px;
+padding:18px 20px 8px;margin:0 0 18px}
+.card h2{margin:0 0 4px;font-size:17px;display:flex;align-items:baseline;gap:9px}
+.num{font-size:12.5px;font-weight:400;color:#fff;background:var(--accent);
+border-radius:20px;padding:1px 9px}
+.desc{margin:0 0 12px;font-size:13px;color:var(--ink2)}
+table{width:100%;border-collapse:collapse;font-size:13.5px}
+th{text-align:left;font-weight:500;font-size:12px;color:var(--ink3);
+border-bottom:1px solid var(--line);padding:6px 8px;white-space:nowrap}
+td{padding:5px 8px;border-bottom:1px solid #f0eeea;vertical-align:top}
+td.zi{font-size:19px;line-height:1.2;width:40px}
+td.wx{color:var(--warn);font-weight:600;white-space:nowrap}
+td.wx.new{color:var(--ok)}
+td.ar{color:var(--ink3);padding:5px 2px}
+td.why{color:var(--ink2);font-size:12.5px;line-height:1.5}
+tbody tr:hover{background:#faf9f6}
+.dg{font-size:11.5px;border-radius:3px;padding:1px 6px;white-space:nowrap}
+.dg.强{background:#dfeedd;color:#37603c}
+.dg.中{background:#eef0dd;color:#6b6f2f}
+.dg.弱{background:#f0e9e0;color:#7a6244}
+#q{width:100%;padding:10px 14px;border:1px solid var(--line);border-radius:8px;
+font-size:14px;margin-bottom:18px;background:var(--card);color:var(--ink)}
+#q:focus{outline:2px solid #cfc6b2;outline-offset:-1px}
+details.card{padding-bottom:18px}
+summary{cursor:pointer;font-size:14px;font-weight:500;color:var(--ink2)}
+.legend{font-size:12.5px;color:var(--ink3);margin-top:8px;line-height:1.8}
+.legend code{background:#efece5;border-radius:3px;padding:1px 5px;
+font:12px/1.5 "SF Mono",Consolas,monospace}
+.big{font-size:16px;line-height:2;letter-spacing:1px;word-break:break-all;color:var(--ink2)}
+</style></head><body><div class="page">
+
+<h1>音法低可靠字清单 · 全部复核版</h1>
+<p class="sub">数据源：常用汉字五行属性查询（GB2312 6763 字）· 判定＝「音」的全部 509 字 · 2026-10-25 全部逐字复核完毕</p>
+
+<div class="stats">
+  <div class="stat"><b>509</b><span>音法低可靠总数</span></div>
+  <div class="stat k1"><b>50</b><span>补判·义·本包</span></div>
+  <div class="stat k1"><b>29</b><span>义法·有明文</span></div>
+  <div class="stat k2"><b>301</b><span>复核后拒判</span></div>
+  <div class="stat k3"><b>208</b><span>虫 110 + 疒 98</span></div>
+</div>
+
+<div class="warn">
+  <h3>音法的五行是按韵母染的，不是判出来的</h3>
+  <p>规则链是「取韵腹 → 配五音 → 转五行」，韵腹只有 a/e/i/o/u/ü 六类，所以<b>同韵腹必同五行</b>：</p>
+  <p><code>a→土</code> <code>e→火</code> <code>i→木</code> <code>o→金</code> <code>u→水</code> <code>ü→木</code></p>
+  <p>举例：<b>文·亨·尊·顺·舜·登·臻</b>全是 en/eng 韵，全判火；<b>建·延·千·颜·端·冕·典</b>全是 a 韵腹，全判土。
+  这跟字义无关，只跟读音有关。</p>
+</div>
+
+<div class="ok">
+  <h3>复核结果：51 字转判、301 字拒判，音法低可靠 632 → 509</h3>
+  <p>补判的 50 字里，<b>38 字五行与原音法值不同</b>（38/50，76%），
+  只有 12 字碰巧一致。<b>按韵母给的五行，可靠度约等于猜</b>——这个数字就是音法的失效率。</p>
+  <p>其中强档 5 字、中档 20 字可用于起名补缺；
+  弱档 25 字只作参照，不进候选。</p>
+  <p>拒判的 301 字，字义<b>根本指不出一个物</b>（虚词、数词、纯动作、抽象性状、称谓、死亡义、鬼神、身体部位…）。
+  硬判就是编，所以明确拒绝——音法值仍留档，但标注「本包已复核·拒判」，<b>不可用</b>。
+  正确回答是「此字无五行依据」，不是拿韵母值凑数。</p>
+</div>
+
+<input id="q" placeholder="搜字或部首，例如：文 / 頁 / 彡">
+
+<section class="card">
+  <h2>一、补判：音法值 → 本包按物象判定 <span class="num">50 字</span></h2>
+  <p class="desc">判定来源由「音」改为「义·本包」。依据写作「本包判据·档位」，<b>没有一句古籍直接说这些字属某行</b>——
+  是本包按字义所指之物，用五方／五色／五志／五虫／五体等配属推出来的。<b>弱档不用于起名补缺。</b></p>
+  <div class="wrap"><table>
+    <thead><tr><th>字</th><th>原音法值</th><th></th><th>本包判定</th><th>档位</th><th>依据</th></tr></thead>
+    <tbody>
+<tr data-z='主'><td class='zi'>主</td><td class='wx'>水</td><td class='ar'>→</td><td class='wx new'>火</td><td><span class='dg 强'>强</span></td><td class='why'>《说文》主，镫中火主也（灯中火炷）；字义即火</td></tr>
+<tr data-z='京'><td class='zi'>京</td><td class='wx'>木</td><td class='ar'>→</td><td class='wx new'>土</td><td><span class='dg 强'>强</span></td><td class='why'>《说文》京，人所为绝高丘也；高丘台观为土</td></tr>
+<tr data-z='凰'><td class='zi'>凰</td><td class='wx'>土</td><td class='ar'>→</td><td class='wx new'>火</td><td><span class='dg 强'>强</span></td><td class='why'>凤凰为羽虫，《大戴礼记·易本命》羽虫属火（与本包飞鸟判火同源）</td></tr>
+<tr data-z='舜'><td class='zi'>舜</td><td class='wx'>火</td><td class='ar'>→</td><td class='wx new'>木</td><td><span class='dg 强'>强</span></td><td class='why'>《说文》舜，艸也，蔓地连华（楚谓之葍，秦谓之藑）；草木之属属木</td></tr>
+<tr data-z='高'><td class='zi'>高</td><td class='wx'>土</td><td class='ar'>→</td><td class='wx new'>土</td><td><span class='dg 强'>强</span></td><td class='why'>《说文》高，崇也，象台观高之形；建筑台观属土</td></tr>
+<tr data-z='亭'><td class='zi'>亭</td><td class='wx'>木</td><td class='ar'>→</td><td class='wx new'>土</td><td><span class='dg 中'>中</span></td><td class='why'>《说文》亭，民所安定也，亭有楼；亭为屋宇台观，本包宀部判土</td></tr>
+<tr data-z='亮'><td class='zi'>亮</td><td class='wx'>土</td><td class='ar'>→</td><td class='wx new'>火</td><td><span class='dg 中'>中</span></td><td class='why'>亮训「明」（《广韵》），与「明」同义；本包「明」判日部→火，火主光明</td></tr>
+<tr data-z='册'><td class='zi'>册</td><td class='wx'>火</td><td class='ar'>→</td><td class='wx new'>木</td><td><span class='dg 中'>中</span></td><td class='why'>《说文》册，符命也，象其札一长一短；简册竹木所成，竹木属木</td></tr>
+<tr data-z='冕'><td class='zi'>冕</td><td class='wx'>土</td><td class='ar'>→</td><td class='wx new'>金</td><td><span class='dg 中'>中</span></td><td class='why'>《说文》冕，大夫以上冠也，古者黄帝初作冕；冠之最尊者，随冠判金（礼器之属）</td></tr>
+<tr data-z='冠'><td class='zi'>冠</td><td class='wx'>土</td><td class='ar'>→</td><td class='wx new'>金</td><td><span class='dg 中'>中</span></td><td class='why'>冠为礼冠，礼制重器之属；本包礼器（彝、卣、弁同）判金。原判木（织物所成）偏软已废——材质是布，器物身份是礼器。使用者 2026-10-25 裁定</td></tr>
+<tr data-z='冢'><td class='zi'>冢</td><td class='wx'>水</td><td class='ar'>→</td><td class='wx new'>土</td><td><span class='dg 中'>中</span></td><td class='why'>《说文》冢，高坟也；坟为筑土</td></tr>
+<tr data-z='凳'><td class='zi'>凳</td><td class='wx'>火</td><td class='ar'>→</td><td class='wx new'>木</td><td><span class='dg 中'>中</span></td><td class='why'>凳为坐具，木制（凳在几部，几为木器之属）；材质明确</td></tr>
+<tr data-z='匏'><td class='zi'>匏</td><td class='wx'>土</td><td class='ar'>→</td><td class='wx new'>木</td><td><span class='dg 中'>中</span></td><td class='why'>《说文》匏，瓠也；葫芦为植物，草木之属属木</td></tr>
+<tr data-z='卣'><td class='zi'>卣</td><td class='wx'>金</td><td class='ar'>→</td><td class='wx new'>金</td><td><span class='dg 中'>中</span></td><td class='why'>《说文》卣，中尊也；卣为青铜盛酒器，铜属金（材质明确，非「器物泛称」）</td></tr>
+<tr data-z='尊'><td class='zi'>尊</td><td class='wx'>火</td><td class='ar'>→</td><td class='wx new'>水</td><td><span class='dg 中'>中</span></td><td class='why'>《说文》尊为酒器，所盛为酒；酉部液体例外同理，所指为液则判水</td></tr>
+<tr data-z='弁'><td class='zi'>弁</td><td class='wx'>土</td><td class='ar'>→</td><td class='wx new'>金</td><td><span class='dg 中'>中</span></td><td class='why'>弁为礼冠（冠之总名，吉服之冠）；随冠冕判金（礼器之属）</td></tr>
+<tr data-z='彗'><td class='zi'>彗</td><td class='wx'>火</td><td class='ar'>→</td><td class='wx new'>木</td><td><span class='dg 中'>中</span></td><td class='why'>《说文》彗，扫竹也；竹之属，本包竹部判木</td></tr>
+<tr data-z='彘'><td class='zi'>彘</td><td class='wx'>木</td><td class='ar'>→</td><td class='wx new'>水</td><td><span class='dg 中'>中</span></td><td class='why'>彘即豕（猪）；本包豕部随生肖判水，彘为豕之异名，同判</td></tr>
+<tr data-z='彝'><td class='zi'>彝</td><td class='wx'>木</td><td class='ar'>→</td><td class='wx new'>金</td><td><span class='dg 中'>中</span></td><td class='why'>《说文》彝，宗庙常器也；彝器为青铜礼器，礼器铜质属金</td></tr>
+<tr data-z='欢'><td class='zi'>欢</td><td class='wx'>土</td><td class='ar'>→</td><td class='wx new'>火</td><td><span class='dg 中'>中</span></td><td class='why'>同欣，喜乐之志；五志喜属火</td></tr>
+<tr data-z='欣'><td class='zi'>欣</td><td class='wx'>木</td><td class='ar'>→</td><td class='wx new'>火</td><td><span class='dg 中'>中</span></td><td class='why'>欣喜为五志之喜，《素问·阴阳应象大论》在志为喜，喜属心火</td></tr>
+<tr data-z='衍'><td class='zi'>衍</td><td class='wx'>土</td><td class='ar'>→</td><td class='wx new'>水</td><td><span class='dg 中'>中</span></td><td class='why'>《说文》衍，水朝宗于海也；水属水</td></tr>
+<tr data-z='项'><td class='zi'>项</td><td class='wx'>土</td><td class='ar'>→</td><td class='wx new'>土</td><td><span class='dg 中'>中</span></td><td class='why'>项为颈后，《素问》五体肉为土，颈项属肉</td></tr>
+<tr data-z='齐'><td class='zi'>齐</td><td class='wx'>木</td><td class='ar'>→</td><td class='wx new'>木</td><td><span class='dg 中'>中</span></td><td class='why'>《说文》齐，禾麦吐穗上平也；禾稼属木</td></tr>
+<tr data-z='齑'><td class='zi'>齑</td><td class='wx'>木</td><td class='ar'>→</td><td class='wx new'>木</td><td><span class='dg 中'>中</span></td><td class='why'>《说文》齑，韭之属（细切为齑）；菜蔬植物属木</td></tr>
+<tr data-z='丛'><td class='zi'>丛</td><td class='wx'>水</td><td class='ar'>→</td><td class='wx new'>木</td><td><span class='dg 弱'>弱</span></td><td class='why'>《说文》丛，聚也，聚木为丛；草木属木</td></tr>
+<tr data-z='全'><td class='zi'>全</td><td class='wx'>土</td><td class='ar'>→</td><td class='wx new'>土</td><td><span class='dg 弱'>弱</span></td><td class='why'>《说文》全，完也，从入从玉；完玉为石之美，石属土</td></tr>
+<tr data-z='典'><td class='zi'>典</td><td class='wx'>土</td><td class='ar'>→</td><td class='wx new'>木</td><td><span class='dg 弱'>弱</span></td><td class='why'>典为竹简册籍，简册竹属木</td></tr>
+<tr data-z='冀'><td class='zi'>冀</td><td class='wx'>木</td><td class='ar'>→</td><td class='wx new'>水</td><td><span class='dg 弱'>弱</span></td><td class='why'>冀为九州之冀州，居北；北方属水</td></tr>
+<tr data-z='凡'><td class='zi'>凡</td><td class='wx'>土</td><td class='ar'>→</td><td class='wx new'>土</td><td><span class='dg 弱'>弱</span></td><td class='why'>凡通盘（槃），盘为皿器，陶器属土</td></tr>
+<tr data-z='函'><td class='zi'>函</td><td class='wx'>土</td><td class='ar'>→</td><td class='wx new'>土</td><td><span class='dg 弱'>弱</span></td><td class='why'>函为匣器、封函（《说文》本义为舌，引申为含容之器）；瓦石匣器属土</td></tr>
+<tr data-z='匡'><td class='zi'>匡</td><td class='wx'>土</td><td class='ar'>→</td><td class='wx new'>土</td><td><span class='dg 弱'>弱</span></td><td class='why'>《说文》匡，饭器也；陶器属土</td></tr>
+<tr data-z='匾'><td class='zi'>匾</td><td class='wx'>土</td><td class='ar'>→</td><td class='wx new'>木</td><td><span class='dg 弱'>弱</span></td><td class='why'>匾额为木制横牌，器物材质推木；仅间接</td></tr>
+<tr data-z='卓'><td class='zi'>卓</td><td class='wx'>金</td><td class='ar'>→</td><td class='wx new'>土</td><td><span class='dg 弱'>弱</span></td><td class='why'>《说文》卓，高也；高属土</td></tr>
+<tr data-z='印'><td class='zi'>印</td><td class='wx'>木</td><td class='ar'>→</td><td class='wx new'>金</td><td><span class='dg 弱'>弱</span></td><td class='why'>印为印信，《说文》执政所持信也；权柄信物属金</td></tr>
+<tr data-z='卺'><td class='zi'>卺</td><td class='wx'>木</td><td class='ar'>→</td><td class='wx new'>木</td><td><span class='dg 弱'>弱</span></td><td class='why'>卺为剖匏所成之瓢（合卺之器），葫芦属木；卺本身是器，只给弱档</td></tr>
+<tr data-z='左'><td class='zi'>左</td><td class='wx'>金</td><td class='ar'>→</td><td class='wx new'>木</td><td><span class='dg 弱'>弱</span></td><td class='why'>古礼以东为左（《礼记·曲礼》主人就东阶），东属木；仅间接关联，弱档</td></tr>
+<tr data-z='幽'><td class='zi'>幽</td><td class='wx'>金</td><td class='ar'>→</td><td class='wx new'>水</td><td><span class='dg 弱'>弱</span></td><td class='why'>幽为九州之幽州，居东北；又幽暗属北方黑色之水</td></tr>
+<tr data-z='彩'><td class='zi'>彩</td><td class='wx'>土</td><td class='ar'>→</td><td class='wx new'>火</td><td><span class='dg 弱'>弱</span></td><td class='why'>彩为采色，五色华采之象；文明华彩属火</td></tr>
+<tr data-z='彰'><td class='zi'>彰</td><td class='wx'>土</td><td class='ar'>→</td><td class='wx new'>火</td><td><span class='dg 弱'>弱</span></td><td class='why'>《说文》彰，文彰也；显著明亮属火</td></tr>
+<tr data-z='旃'><td class='zi'>旃</td><td class='wx'>土</td><td class='ar'>→</td><td class='wx new'>木</td><td><span class='dg 弱'>弱</span></td><td class='why'>旃为赤色曲柄旗（《说文》旃，旗曲柄也），随旗判木</td></tr>
+<tr data-z='旄'><td class='zi'>旄</td><td class='wx'>土</td><td class='ar'>→</td><td class='wx new'>木</td><td><span class='dg 弱'>弱</span></td><td class='why'>旄为牦牛尾饰旗，随旗判木；仅间接</td></tr>
+<tr data-z='旆'><td class='zi'>旆</td><td class='wx'>火</td><td class='ar'>→</td><td class='wx new'>木</td><td><span class='dg 弱'>弱</span></td><td class='why'>旆为旗末燕尾之垂饰，随旗判木；仅间接</td></tr>
+<tr data-z='旌'><td class='zi'>旌</td><td class='wx'>木</td><td class='ar'>→</td><td class='wx new'>木</td><td><span class='dg 弱'>弱</span></td><td class='why'>旌为析羽注旄之旗，随旗判木；仅间接</td></tr>
+<tr data-z='旒'><td class='zi'>旒</td><td class='wx'>金</td><td class='ar'>→</td><td class='wx new'>木</td><td><span class='dg 弱'>弱</span></td><td class='why'>旒为旗上垂旒之饰，随旗判木；仅间接</td></tr>
+<tr data-z='旗'><td class='zi'>旗</td><td class='wx'>木</td><td class='ar'>→</td><td class='wx new'>木</td><td><span class='dg 弱'>弱</span></td><td class='why'>旗为帛制军旗，帛出蚕丝、织物之属判木；旗亦可争「军器属金」，故只给弱档</td></tr>
+<tr data-z='歆'><td class='zi'>歆</td><td class='wx'>木</td><td class='ar'>→</td><td class='wx new'>火</td><td><span class='dg 弱'>弱</span></td><td class='why'>《说文》歆，神食气也；由祭祀受享引申为欣羡，随欣判火（间接，仅弱档）</td></tr>
+<tr data-z='爽'><td class='zi'>爽</td><td class='wx'>土</td><td class='ar'>→</td><td class='wx new'>火</td><td><span class='dg 弱'>弱</span></td><td class='why'>《说文》爽，明也；明属火</td></tr>
+<tr data-z='衡'><td class='zi'>衡</td><td class='wx'>火</td><td class='ar'>→</td><td class='wx new'>金</td><td><span class='dg 弱'>弱</span></td><td class='why'>衡为权衡之器，秤衡属金；《说文》衡本义为牛触横木</td></tr>
+<tr data-z='魏'><td class='zi'>魏</td><td class='wx'>火</td><td class='ar'>→</td><td class='wx new'>土</td><td><span class='dg 弱'>弱</span></td><td class='why'>魏通巍，高也；高属土（同高、京）</td></tr>
+    </tbody>
+  </table></div>
+</section>
+
+<details class="card">
+  <summary>附：义法（有古籍明文）29 字 —— 这些不是推演，是明文</summary>
+  <p class="desc" style="margin-top:10px">「义」与「义·本包」是两回事：前者能指出一句直接的古籍（《洪范》《说卦》《素问》），
+  后者只有字义、没有明文。<b>不许合称。</b>这 29 字里只有「巽」是本次从音法转入，其余本来就走义法。</p>
+  <div class="wrap"><table>
+    <thead><tr><th>字</th><th>五行</th><th>来源</th><th>明文</th></tr></thead>
+    <tbody>
+<tr data-z='丘'><td class='zi'>丘</td><td class='wx new'>土</td><td><span class='dg 强'>原有</span></td><td class='why'>《说文》丘，土之高也</td></tr>
+<tr data-z='中'><td class='zi'>中</td><td class='wx new'>土</td><td><span class='dg 强'>原有</span></td><td class='why'>五方中属土（《素问》中央黄色，属土）</td></tr>
+<tr data-z='丹'><td class='zi'>丹</td><td class='wx new'>火</td><td><span class='dg 强'>原有</span></td><td class='why'>丹砂之色赤，五色赤属火</td></tr>
+<tr data-z='乾'><td class='zi'>乾</td><td class='wx new'>金</td><td><span class='dg 强'>原有</span></td><td class='why'>《说卦》乾为天，为金</td></tr>
+<tr data-z='云'><td class='zi'>云</td><td class='wx new'>水</td><td><span class='dg 强'>原有</span></td><td class='why'>《说文》云，山川气也，水气所蒸</td></tr>
+<tr data-z='井'><td class='zi'>井</td><td class='wx new'>水</td><td><span class='dg 强'>原有</span></td><td class='why'>水井，泉之所出</td></tr>
+<tr data-z='光'><td class='zi'>光</td><td class='wx new'>火</td><td><span class='dg 强'>原有</span></td><td class='why'>双属／裁定条目：改判火：光为光明之象，《易》离为火、为明；儿部（10）判土出自「儿」象人形、倮虫属土，与「光」字义无关——主行取火，土降</td></tr>
+<tr data-z='兵'><td class='zi'>兵</td><td class='wx new'>金</td><td><span class='dg 强'>原有</span></td><td class='why'>兵器属金</td></tr>
+<tr data-z='北'><td class='zi'>北</td><td class='wx new'>水</td><td><span class='dg 强'>原有</span></td><td class='why'>五方北属水</td></tr>
+<tr data-z='卉'><td class='zi'>卉</td><td class='wx new'>木</td><td><span class='dg 强'>原有</span></td><td class='why'>草之总名</td></tr>
+<tr data-z='南'><td class='zi'>南</td><td class='wx new'>火</td><td><span class='dg 强'>原有</span></td><td class='why'>五方南属火</td></tr>
+<tr data-z='夏'><td class='zi'>夏</td><td class='wx new'>火</td><td><span class='dg 强'>原有</span></td><td class='why'>四时夏属火（《素问·四气调神大论》）</td></tr>
+<tr data-z='寺'><td class='zi'>寺</td><td class='wx new'>土</td><td><span class='dg 强'>原有</span></td><td class='why'>寺为官舍、僧居，筑土而成</td></tr>
+<tr data-z='封'><td class='zi'>封</td><td class='wx new'>土</td><td><span class='dg 强'>原有</span></td><td class='why'>封土为界（《说文》封，爵诸侯之土也）</td></tr>
+<tr data-z='射'><td class='zi'>射</td><td class='wx new'>金</td><td><span class='dg 强'>原有</span></td><td class='why'>射为弓矢之事，兵属</td></tr>
+<tr data-z='巽'><td class='zi'>巽</td><td class='wx new'>木</td><td><span class='dg 强'>本次转入</span></td><td class='why'>《说卦》巽为木，为风（「巽为木」是明文，不是推演）</td></tr>
+<tr data-z='彤'><td class='zi'>彤</td><td class='wx new'>火</td><td><span class='dg 强'>原有</span></td><td class='why'>《说文》彤，丹饰也；赤色属火</td></tr>
+<tr data-z='民'><td class='zi'>民</td><td class='wx new'>土</td><td><span class='dg 强'>原有</span></td><td class='why'>民为裸虫，中央土</td></tr>
+<tr data-z='禽'><td class='zi'>禽</td><td class='wx new'>火</td><td><span class='dg 强'>原有</span></td><td class='why'>禽为羽虫，南方火</td></tr>
+<tr data-z='虹'><td class='zi'>虹</td><td class='wx new'>水</td><td><span class='dg 强'>原有</span></td><td class='why'>虹为雨后日气映水之象（《说文》虹，螮蝀也，状似虫）</td></tr>
+<tr data-z='蚀'><td class='zi'>蚀</td><td class='wx new'>金</td><td><span class='dg 强'>原有</span></td><td class='why'>蚀为侵蚀消损，金主剥蚀</td></tr>
+<tr data-z='蛋'><td class='zi'>蛋</td><td class='wx new'>火</td><td><span class='dg 强'>原有</span></td><td class='why'>蛋为卵，卵生属羽虫，羽虫火</td></tr>
+<tr data-z='蛰'><td class='zi'>蛰</td><td class='wx new'>土</td><td><span class='dg 强'>原有</span></td><td class='why'>蛰为伏藏于土，土</td></tr>
+<tr data-z='蜕'><td class='zi'>蜕</td><td class='wx new'>木</td><td><span class='dg 强'>原有</span></td><td class='why'>蜕为虫解壳而生，木主生发</td></tr>
+<tr data-z='蜜'><td class='zi'>蜜</td><td class='wx new'>水</td><td><span class='dg 强'>原有</span></td><td class='why'>蜜为甘液，液类水</td></tr>
+<tr data-z='蜡'><td class='zi'>蜡</td><td class='wx new'>土</td><td><span class='dg 强'>原有</span></td><td class='why'>蜡为脂膏凝成的固体，土类</td></tr>
+<tr data-z='融'><td class='zi'>融</td><td class='wx new'>火</td><td><span class='dg 强'>原有</span></td><td class='why'>融为化也，化需热，火</td></tr>
+<tr data-z='西'><td class='zi'>西</td><td class='wx new'>金</td><td><span class='dg 强'>原有</span></td><td class='why'>五方西属金</td></tr>
+<tr data-z='采'><td class='zi'>采</td><td class='wx new'>木</td><td><span class='dg 强'>原有</span></td><td class='why'>《说文》采，捋取也，从爪从木——摘取草木，釆部无物象故取字义</td></tr>
+    </tbody>
+  </table></div>
+</details>
+
+<details class="card" open>
+  <summary>二、拒判 301 字，按原因分组（音法值不可用）</summary>
+  <p class="desc" style="margin-top:10px">这些字全部逐字审过。<b>「审过不判」与「没查过」是两回事。</b>
+  分组只解释理由，不参与判定。</p>
+  <div class="wrap"><table>
+    <thead><tr><th>原因</th><th>字数</th><th>字</th></tr></thead><tbody>
+<tr><td class='why'>虚词代词，无实义可指</td><td>8</td><td style='font-size:15px;line-height:1.7'>之乃予尔亦于每毋</td></tr>
+<tr><td class='why'>数词（数值超出河图定义域 1–10）：无明文可依，硬算即编</td><td>1</td><td style='font-size:15px;line-height:1.7'>千</td></tr>
+<tr><td class='why'>纯动作，无物象</td><td>16</td><td style='font-size:15px;line-height:1.7'>乘及受舞登至致臻寻竞施升旋交毓发</td></tr>
+<tr><td class='why'>抽象性状或时间概念，无形可指</td><td>29</td><td style='font-size:15px;line-height:1.7'>世久多夙尚专端建延卫竣亚亘覃协博凯临臧尤甯冉巧亨享长方参毒</td></tr>
+<tr><td class='why'>人事称谓或抽象关系，无所指之物</td><td>2</td><td style='font-size:15px;line-height:1.7'>禹包</td></tr>
+<tr><td class='why'>文辞才学类：抽象属性，非物象（yifa.py 已明文拒收此类）</td><td>5</td><td style='font-size:15px;line-height:1.7'>文斌斐彬彭</td></tr>
+<tr><td class='why'>指称部位、行为或状态，但无可定之行（面色无定色、动作无定物）</td><td>6</td><td style='font-size:15px;line-height:1.7'>颂顺顾预歌欧</td></tr>
+<tr><td class='why'>頁部残留：本义与通行义分裂、联绵字或专名，或所指为动作而非部位</td><td>15</td><td style='font-size:15px;line-height:1.7'>颁颤顿频颇顷颓顽顼顸颀颃颛颟颦</td></tr>
+<tr><td class='why'>死亡丧葬义（歹部）：所指为事，非物</td><td>20</td><td style='font-size:15px;line-height:1.7'>残歹殆歼殊死殉殃殖殁殂殇殄殒殓殍殚殛殡殪</td></tr>
+<tr><td class='why'>鬼部：所指为神灵精怪，或器名引申为抽象（魁本义羹斗），皆非可定之物</td><td>12</td><td style='font-size:15px;line-height:1.7'>鬼魂魔魄魅魃魇魉魈魍魑魁</td></tr>
+<tr><td class='why'>张口出气、情态与语气（欠部）：抽象动作</td><td>12</td><td style='font-size:15px;line-height:1.7'>次款欺欠歉歇欲欤欷欹歃歙</td></tr>
+<tr><td class='why'>笔画与虚词：字义即笔画数或语法功能，无从取物象（一–十 与「两」已改走河图数）</td><td>57</td><td style='font-size:15px;line-height:1.7'>不丢且上下丈丌丐丕乏乖乎乓乒乍丿乇互些亍亟亓乱乞乳也乜乩半卑卒卅串丫丨丸丶了事公共兼具其兮尖少小尕尜去叁厶寸导对廿</td></tr>
+<tr><td class='why'>纯动作与姿态：取、反、立、耍这类字所指为动作本身</td><td>34</td><td style='font-size:15px;line-height:1.7'>叉反叛取又弊弄廾弈入形影彡竭站竦而耐耍非靠靡色艴比毖卧馗馘舛爻廴夂夔</td></tr>
+<tr><td class='why'>称谓与年岁：指人而非指物</td><td>1</td><td style='font-size:15px;line-height:1.7'>者</td></tr>
+<tr><td class='why'>器物但材质不定，无法定行（匕部、匚部本表早判「形义俱泛」，此处不破例）</td><td>4</td><td style='font-size:15px;line-height:1.7'>匙勺卮匚</td></tr>
+<tr><td class='why'>其余：方位、数量关系、情状与抽象人事，均无独立物象</td><td>78</td><td style='font-size:15px;line-height:1.7'>旁於旎旖即卷却危卸卩匪匝匿匹区幻几幼幺内冒再冂亢亡亠亳冗冤冖冥卞卜卡卦甭甫甩用甬差巨巯够外夕夥夤就尢尥尬尴行斑斓覆要氐斋凹出凸凵匆勾勿匈匀勹匍匐化匕既已释彐</td></tr>
+<tr><td class='why'>一简对多义或古今义分裂，单字不可判（巴本义为蛇、通行义为地名）</td><td>1</td><td style='font-size:15px;line-height:1.7'>巴</td></tr>
+    </tbody></table></div>
+</details>
+
+<details class="card">
+  <summary>三、虫部 110 字（未复核，分类部）</summary>
+  <p class="desc" style="margin-top:10px">虫部是<b>唯一的分类部</b>：成虫有翅判火、爬虫判土、介壳判金、假虫按字义。
+  字典收录范围外的虫部字（蚯蚓、蟑螂）直接返回「未定」，不猜。以下 110 字属字形无法归类、退回音法者。</p>
+  <p class="big">虬虮虺虻虼虿蚋蚍蚓蚝蚣蚧蚨蚩蚪蚬蚯蚰蚱蚴蚵蚶蚺蛄蛉蛎蛏蛐蛑蛘蛞蛟蛩蛭蛱蛲蛳蛴蛸蜃蜇蜈蜉蜊蜍蜓蜚蜞蜢蜣蜥蜩蜮蜱蜴蜷蜻蜾蜿蝈蝌蝓蝙蝠蝣蝤蝥蝮蝰蝻蝼蝽蝾螂螃螅螈螋螓螗螨螫螬螭螯螳螵螽蟀蟆蟊蟋蟑蟒蟓蟛蟠蟥蟪蟮蟾蠃蠊蠓蠖蠛蠡蠲蠹蠼</p>
+</details>
+
+<details class="card">
+  <summary>四、疒部 98 字（未复核，疾病义）</summary>
+  <p class="desc" style="margin-top:10px">疒部字义均为疾病症状，一般不用于姓名，未逐字复核。</p>
+  <p class="big">疒疔疖疗疙疚疝疟疠疡疣疤疥疫疬疮疯疰疲疳疴疵疸疹疼疽疾痂痃痄病症痈痉痊痍痒痔痕痖痘痛痞痢痣痤痦痧痨痪痫痰痱痴痹痼痿瘀瘁瘃瘅瘊瘌瘐瘕瘗瘘瘙瘛瘟瘠瘢瘤瘥瘦瘩瘪瘫瘭瘰瘳瘴瘵瘸瘼瘾瘿癀癃癌癍癔癖癜癞癣癫癯</p>
+</details>
+
+<p class="legend">
+补判 50 字可直接查：<code>python scripts/chaxun.py --rule 义·本包</code><br>
+拒判理由全部写在 <code>scripts/yifa_benbao.py</code> 的 REFUSE_GROUPS 里，按原因分组，可核可改。<br>
+<b>弱档 25 字只作参照，不用于起名补五行</b>——它们只有方位、器物材质或通假这类间接关联。
+</p>
+
+</div>
+<script>
+const q=document.getElementById('q');
+q.addEventListener('input',()=>{
+  const v=q.value.trim();
+  document.querySelectorAll('tbody tr').forEach(tr=>{
+    if(!v){tr.style.display='';return;}
+    const z=tr.dataset.z||'';
+    tr.style.display=(z===v||(!z&&tr.textContent.includes(v)))?'':'none';
+  });
+});
+</script>
+</body></html>

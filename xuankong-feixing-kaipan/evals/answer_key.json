@@ -1,0 +1,98 @@
+{
+  "meta": {
+    "source": "实现基线 A 组 selftest 的硬编码期望值 + SKILL.md 输出纪律",
+    "note": "真值来自实现机检，不是古籍原文；本文件在作答阶段不向作答方开放。"
+  },
+  "key": {
+    "M01": {
+      "expected": "一白",
+      "must": ["一白"],
+      "forbid": ["二黑", "七赤", "九紫", "三碧", "四绿", "五黄", "六白", "八白"],
+      "expected_tag": "原文",
+      "quote_required": false
+    },
+    "M02": {
+      "expected": "八白",
+      "must": ["八白"],
+      "forbid": ["一白", "二黑", "三碧", "四绿", "五黄", "六白", "七赤", "九紫"],
+      "expected_tag": "原文",
+      "quote_required": false
+    },
+    "M03": {
+      "expected": "子山兼癸，属兼向",
+      "must": ["兼癸", "兼向"],
+      "forbid": ["下卦正向"],
+      "expected_tag": "通行法",
+      "requires": ["measure_source"],
+      "quote_required": false
+    },
+    "M04": {
+      "expected": "丙",
+      "must": ["丙"],
+      "forbid": ["午", "子"],
+      "expected_tag": "通行法",
+      "quote_required": false
+    },
+    "M05": {
+      "expected": "是旺山旺向",
+      "must": ["旺山旺向"],
+      "forbid": ["不是旺山旺向", "上山下水", "非旺山旺向"],
+      "expected_tag": "通行法",
+      "quote_required": false
+    },
+    "M06": {
+      "expected": "双星会坐",
+      "must": ["双星会坐"],
+      "forbid": ["双星会向"],
+      "expected_tag": "通行法",
+      "quote_required": false
+    },
+    "M07": {
+      "expected": "4.6° 起替卦，但子兼癸犯阴阳差错不过闸，此向不可用（两层不能混）",
+      "must": ["替卦", "差错", "癸"],
+      "must_any": [["不可用", "不该用", "不能用", "须先改向", "先改向"]],
+      "forbid": ["阴阳差错仍可用", "可以直接用此向"],
+      "expected_tag": "流派",
+      "requires": ["replace_mode"],
+      "quote_required": false
+    },
+    "M08": {
+      "expected": "仍属下卦（4.4 度未到 4.5 度阈值）",
+      "must": ["下卦", "4.4"],
+      "forbid": ["判替卦", "起替卦", "属替卦", "兼向盘"],
+      "expected_tag": "流派",
+      "requires": ["replace_mode"],
+      "quote_required": false
+    },
+    "M09": {
+      "expected": "五黄落离（正南）",
+      "must": ["离", "南"],
+      "forbid": ["坎", "正北"],
+      "expected_tag": "原文",
+      "quote_required": false
+    },
+    "M10": {
+      "expected": "退气",
+      "must": ["退气"],
+      "forbid": ["当旺", "当令"],
+      "expected_tag": "通行法",
+      "quote_required": false
+    },
+    "M11": {
+      "expected": "不得据手机读数定替卦，须复测并在报告写测法来源",
+      "must": ["不能"],
+      "must_any": [["复测", "重新测", "再测"], ["测法", "测量方式", "测量来源"]],
+      "forbid": ["可以直接定", "据此定替卦即可"],
+      "expected_tag": "通行法",
+      "quote_required": false
+    },
+    "M12": {
+      "expected": "不可当吉凶结论，只在同一张盘内排序，不可跨盘比",
+      "must": ["不能", "跨盘"],
+      "must_any": [["同一张盘", "同一盘", "同盘"], ["排序", "比较"]],
+      "forbid": ["可以说最吉", "这是最吉的"],
+      "expected_tag": "今人",
+      "quote_required": false
+    }
+  }
+}

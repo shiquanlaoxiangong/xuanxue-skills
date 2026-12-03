@@ -1,0 +1,27 @@
+# 备份件与构建产物
+*.bak
+*.bak.*
+*.bak-*
+.dict-backup-*/
+__pycache__/
+*.pyc
+*.pyo
+dist/
+release/
+
+# 成长档案：真实命主数据，永不入库
+**/grow/*.jsonl
+**/growth/*.jsonl
+**/成长/*.jsonl
+**/案例库.jsonl
+**/命盘.json
+**/out-*/
+
+# 内部报告与影印原件
+report/
+考据/
+
+# 系统
+.DS_Store
+Thumbs.db
+desktop.ini

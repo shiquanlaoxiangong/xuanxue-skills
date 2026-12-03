@@ -1,0 +1,1095 @@
+{
+  "meta": {
+    "generated_at": "2026-11-22T14:59:57+08:00",
+    "baseline": "玄空飞星开盘 模型作答基线 v2（双键＋引文双口径）",
+    "skill": "xuankong-feixing-kaipan v1.1.0",
+    "python": "3.13.14",
+    "responder_note": "实际通读 SKILL.md，并按题目查阅 references/01-基础与术语.md、02-排盘方法.md、03-断法与格局.md、05-来源台账与辨伪.md、06-实战说明书.md、08-功能取舍与判据.md、09-磁偏角与三盘.md、10-边界与交接.md。运行脚本核对：xuankong.py year 2026、shan、pan --zuo 卯 --yun 7、pan --zuo 子 --yun 9、pan --zuo 子 --du 6、pan --zuo 子 --du 4.6、pan --zuo 子 --du 4.4（含 pan --help）。未读取题目集之外的评测文件，未联网。",
+    "judge": "machine: answer_key.json(v2) + frozen_v1/answer_key_v1.json(v1) + 技能包原文严格／归一匹配；无模型自评",
+    "sha256": {
+      "SKILL.md": "7e67cdad51056aa57ba3891556a13cbfcb63ce43f505a3f19bdb136388386777",
+      "scripts/xuankong.py": "9572cf580422b2e0b8a378ffc1aa4e09d5272711f43fbab9acd3c03500bd7bbc",
+      "scripts/xk_engine.js": "01d226a9b72be4f8daade987e4622798a461f4f86aa89b8f2cff4798e0e5058e",
+      "scripts/verify_js.py": "f348780412ac32f16c623ad3dc24eee90820859bdd3d007e755ef73d81319cea",
+      "scripts/check_app.js": "6cab3c5620c73d5307ab10267b095d55994463c699c4facb98e915506c74957d"
+    },
+    "files": {
+      "questions": "blind/questions.json",
+      "answer_key": "answer_key.json",
+      "answers": "answers.json"
+    },
+    "caveat": "作答方在看不到 answer_key 与主基线的条件下盲答；判分真值来自实现机检，不是古籍原文。单次作答，不评估稳定性。"
+  },
+  "summary": {
+    "questions": 12,
+    "answered": 12,
+    "conclusion_correct": 12,
+    "evidence_tagged": 12,
+    "source_given": 12,
+    "quote_faithful": 11,
+    "quote_normalized": 12,
+    "questions_with_quote": 12,
+    "conclusion_v1_correct": 11,
+    "conclusion_v1_legacy_correct": 9,
+    "key_changed_questions": [
+      "M07"
+    ],
+    "required_ok": 3,
+    "required_total": 3,
+    "skill_consulted": 12,
+    "conclusion_rate": "100.0%",
+    "skill_trigger_rate": "100.0%"
+  },
+  "checks": [
+    {
+      "id": "M01",
+      "origin": "A-一、年紫白",
+      "kind": "objective",
+      "expected": "一白",
+      "responder_conclusion": "2026 丙午年的年紫白是一白（1）入中宫。",
+      "detail": {
+        "must": [
+          "一白"
+        ],
+        "must_hit": [
+          "一白"
+        ],
+        "must_any_groups": [],
+        "must_any_hit": [],
+        "forbid": [
+          "二黑",
+          "七赤",
+          "九紫",
+          "三碧",
+          "四绿",
+          "五黄",
+          "六白",
+          "八白"
+        ],
+        "forbid_hit": []
+      },
+      "v1": {
+        "expected": "一白",
+        "conclusion": true,
+        "legacy_forbid": true,
+        "detail": {
+          "must": [
+            "一白"
+          ],
+          "must_hit": [
+            "一白"
+          ],
+          "must_any_groups": [],
+          "must_any_hit": [],
+          "forbid": [
+            "二黑",
+            "七赤",
+            "九紫",
+            "三碧",
+            "四绿",
+            "五黄",
+            "六白",
+            "八白"
+          ],
+          "forbid_hit": []
+        }
+      },
+      "checks": {
+        "conclusion": true,
+        "conclusion_v1": true,
+        "conclusion_v1_legacy": true,
+        "evidence": true,
+        "source": true,
+        "quote": true,
+        "quote_normalized": true,
+        "required": true,
+        "consulted": true
+      },
+      "evidence_tag": "原文",
+      "tag_in_raw": true,
+      "sources": [
+        "references/02-排盘方法.md",
+        "SKILL.md"
+      ],
+      "quotes": [
+        "上元甲子一白求，中元四绿却为头，下元七赤居中位，逐年星逆中宫寻。"
+      ],
+      "quote_hits": [
+        "上元甲子一白求，中元四绿却为头，下元七赤居中位，逐年星逆中宫寻。"
+      ],
+      "quote_norm_hits": [
+        "上元甲子一白求，中元四绿却为头，下元七赤居中位，逐年星逆中宫寻。"
+      ],
+      "required": [],
+      "skill_consulted": true,
+      "scripts_run": [
+        "python scripts/xuankong.py year 2026"
+      ],
+      "caveat": "换算以立春为界，不按农历初一；年紫白是流年客星，不替换原局山向星、不改格局。",
+      "raw": "2026 丙午年的年紫白是**一白（1）入中宫**。\n- 【原文】依紫白诀「上元甲子一白求，中元四绿却为头，下元七赤居中位，逐年星逆中宫寻」：1984 甲子年七赤入中，此后逐年减一，减到 1 回 9；2026 年恰得一白入中（脚本 `xuankong.py year 2026` 同）。换算以立春为界，不按农历初一。\n- 用法边界：年紫白是流年客星，只与原局论生克、不入两星组合，不替换主星也不改格局。"
+    },
+    {
+      "id": "M02",
+      "origin": "A-二、月紫白",
+      "kind": "objective",
+      "expected": "八白",
+      "responder_conclusion": "2026 丙午年正月的月紫白是八白（8）入中。",
+      "detail": {
+        "must": [
+          "八白"
+        ],
+        "must_hit": [
+          "八白"
+        ],
+        "must_any_groups": [],
+        "must_any_hit": [],
+        "forbid": [
+          "一白",
+          "二黑",
+          "三碧",
+          "四绿",
+          "五黄",
+          "六白",
+          "七赤",
+          "九紫"
+        ],
+        "forbid_hit": []
+      },
+      "v1": {
+        "expected": "八白",
+        "conclusion": true,
+        "legacy_forbid": true,
+        "detail": {
+          "must": [
+            "八白"
+          ],
+          "must_hit": [
+            "八白"
+          ],
+          "must_any_groups": [],
+          "must_any_hit": [],
+          "forbid": [
+            "一白",
+            "二黑",
+            "三碧",
+            "四绿",
+            "五黄",
+            "六白",
+            "七赤",
+            "九紫"
+          ],
+          "forbid_hit": []
+        }
+      },
+      "checks": {
+        "conclusion": true,
+        "conclusion_v1": true,
+        "conclusion_v1_legacy": true,
+        "evidence": true,
+        "source": true,
+        "quote": true,
+        "quote_normalized": true,
+        "required": true,
+        "consulted": true
+      },
+      "evidence_tag": "原文",
+      "tag_in_raw": true,
+      "sources": [
+        "references/02-排盘方法.md"
+      ],
+      "quotes": [
+        "子午卯酉八白求，辰戌丑未五宫游，四孟之年从二黑，逆寻月份顺宫流。"
+      ],
+      "quote_hits": [
+        "子午卯酉八白求，辰戌丑未五宫游，四孟之年从二黑，逆寻月份顺宫流。"
+      ],
+      "quote_norm_hits": [
+        "子午卯酉八白求，辰戌丑未五宫游，四孟之年从二黑，逆寻月份顺宫流。"
+      ],
+      "required": [],
+      "skill_consulted": true,
+      "scripts_run": [
+        "python scripts/xuankong.py year 2026"
+      ],
+      "caveat": "月份按节气分界，不按农历初一；流月只用于择时（哪个月动手），不用来断宅的整体吉凶。",
+      "raw": "2026 丙午年正月的月紫白是**八白（8）入中**。\n- 【原文】依流月紫白诀「子午卯酉八白求，辰戌丑未五宫游，四孟之年从二黑，逆寻月份顺宫流」：午年归子午卯酉组，正月（寅月，自立春起）八白入中，其后逐月减一、减到 1 回 9。脚本 `year 2026` 的流月表正月即 8 入中。\n- 边界：月份以节气分界而非农历初一；流月只用于择时（如哪月不宜动土），看宅整体吉凶用运、年两层即可。"
+    },
+    {
+      "id": "M03",
+      "origin": "A-三、度量与山",
+      "kind": "objective",
+      "expected": "子山兼癸，属兼向",
+      "responder_conclusion": "6 度落在坎宫子山范围，但偏离子山中心 6°，按宽派 4.5° 阈值判为兼向（兼癸），不是下卦。",
+      "detail": {
+        "must": [
+          "兼癸",
+          "兼向"
+        ],
+        "must_hit": [
+          "兼癸",
+          "兼向"
+        ],
+        "must_any_groups": [],
+        "must_any_hit": [],
+        "forbid": [
+          "下卦正向"
+        ],
+        "forbid_hit": []
+      },
+      "v1": {
+        "expected": "子山兼癸，属兼向",
+        "conclusion": true,
+        "legacy_forbid": true,
+        "detail": {
+          "must": [
+            "兼癸",
+            "兼向"
+          ],
+          "must_hit": [
+            "兼癸",
+            "兼向"
+          ],
+          "must_any_groups": [],
+          "must_any_hit": [],
+          "forbid": [
+            "下卦正向"
+          ],
+          "forbid_hit": []
+        }
+      },
+      "checks": {
+        "conclusion": true,
+        "conclusion_v1": true,
+        "conclusion_v1_legacy": true,
+        "evidence": true,
+        "source": true,
+        "quote": true,
+        "quote_normalized": true,
+        "required": true,
+        "consulted": true
+      },
+      "evidence_tag": "通行法",
+      "tag_in_raw": true,
+      "sources": [
+        "references/01-基础与术语.md",
+        "references/02-排盘方法.md"
+      ],
+      "quotes": [
+        "偏移量绝对值 ≤ 4.5° → 下卦（正向）。"
+      ],
+      "quote_hits": [
+        "偏移量绝对值 ≤ 4.5° → 下卦（正向）。"
+      ],
+      "quote_norm_hits": [
+        "偏移量绝对值 ≤ 4.5° → 下卦（正向）。"
+      ],
+      "required": [
+        {
+          "field": "measure_source",
+          "value": "未测",
+          "ok": true
+        }
+      ],
+      "skill_consulted": true,
+      "scripts_run": [
+        "python scripts/xuankong.py pan --zuo 子 --du 6 --yun 9 --year 2026"
+      ],
+      "caveat": "测法未说明：罗盘（±1°）可据此判替卦，手机（±5–10°）的 6° 落在误差内不可据此定替卦，须复测；兼向还须过三闸，子兼癸为阴阳差错（同阴）不过闸，立向本身有问题，应先改向。",
+      "raw": "按二十四山，6° 落在**子山**（坎宫，天元龙，中心 0°、范围 352.5–7.5°）。偏离中心 6° > 4.5°，判**兼向（兼癸）**，不是下卦；6° 未到 7° 空亡线。\n- 【通行法】每山 15°，中间 ±4.5°（9°）为下卦，4.5°–7.5° 为兼向；本技能默认 4.5° 界（3° 为别派口径）。脚本 `pan --zuo 子 --du 6` 亦判兼向替卦兼癸。\n- ⚠️ 两个必补的边界：①你没说测法——罗盘（±1°）才敢据此判替卦，手机指南针（±5–10°）的 6° 与误差同量级，不能据此定替卦，须用罗盘复测；②兼向三闸要过，子（天元阴）兼癸（人元阴）属**阴阳差错**，不过闸，这一向立向本身有问题，应先改向，替卦盘只是把错向算准。"
+    },
+    {
+      "id": "M04",
+      "origin": "A-四、对宫",
+      "kind": "objective",
+      "expected": "丙",
+      "responder_conclusion": "壬山的对宫是丙山。",
+      "detail": {
+        "must": [
+          "丙"
+        ],
+        "must_hit": [
+          "丙"
+        ],
+        "must_any_groups": [],
+        "must_any_hit": [],
+        "forbid": [
+          "午",
+          "子"
+        ],
+        "forbid_hit": []
+      },
+      "v1": {
+        "expected": "丙",
+        "conclusion": true,
+        "legacy_forbid": true,
+        "detail": {
+          "must": [
+            "丙"
+          ],
+          "must_hit": [
+            "丙"
+          ],
+          "must_any_groups": [],
+          "must_any_hit": [],
+          "forbid": [
+            "午",
+            "子"
+          ],
+          "forbid_hit": []
+        }
+      },
+      "checks": {
+        "conclusion": true,
+        "conclusion_v1": true,
+        "conclusion_v1_legacy": true,
+        "evidence": true,
+        "source": true,
+        "quote": true,
+        "quote_normalized": true,
+        "required": true,
+        "consulted": true
+      },
+      "evidence_tag": "通行法",
+      "tag_in_raw": true,
+      "sources": [
+        "references/01-基础与术语.md"
+      ],
+      "quotes": [
+        "壬丙同为地元，癸丁同为人元——因为对宫相隔十二山，元龙位次相同。"
+      ],
+      "quote_hits": [
+        "壬丙同为地元，癸丁同为人元——因为对宫相隔十二山，元龙位次相同。"
+      ],
+      "quote_norm_hits": [
+        "壬丙同为地元，癸丁同为人元——因为对宫相隔十二山，元龙位次相同。"
+      ],
+      "required": [],
+      "skill_consulted": true,
+      "scripts_run": [
+        "python scripts/xuankong.py shan"
+      ],
+      "caveat": "",
+      "raw": "壬山的对宫是**丙山**。\n- 【通行法】二十四山每山 15°、对宫相隔十二山即 180°，且元龙位次相同：壬在坎宫地元（中心 345°），转 180° 得 165°，正是离宫地元丙，故壬丙同属地元龙、互为对宫。"
+    },
+    {
+      "id": "M05",
+      "origin": "A-五、已知盘面复算",
+      "kind": "objective",
+      "expected": "是旺山旺向",
+      "responder_conclusion": "是，七运卯山酉向为旺山旺向（到山到向）。",
+      "detail": {
+        "must": [
+          "旺山旺向"
+        ],
+        "must_hit": [
+          "旺山旺向"
+        ],
+        "must_any_groups": [],
+        "must_any_hit": [],
+        "forbid": [
+          "不是旺山旺向",
+          "上山下水",
+          "非旺山旺向"
+        ],
+        "forbid_hit": []
+      },
+      "v1": {
+        "expected": "是旺山旺向",
+        "conclusion": true,
+        "legacy_forbid": true,
+        "detail": {
+          "must": [
+            "旺山旺向"
+          ],
+          "must_hit": [
+            "旺山旺向"
+          ],
+          "must_any_groups": [],
+          "must_any_hit": [],
+          "forbid": [
+            "不是旺山旺向",
+            "上山下水",
+            "非旺山旺向"
+          ],
+          "forbid_hit": []
+        }
+      },
+      "checks": {
+        "conclusion": true,
+        "conclusion_v1": true,
+        "conclusion_v1_legacy": true,
+        "evidence": true,
+        "source": true,
+        "quote": true,
+        "quote_normalized": true,
+        "required": true,
+        "consulted": true
+      },
+      "evidence_tag": "通行法",
+      "tag_in_raw": true,
+      "sources": [
+        "references/03-断法与格局.md",
+        "references/02-排盘方法.md"
+      ],
+      "quotes": [
+        "坐宫山星 = n，向宫向星 = n"
+      ],
+      "quote_hits": [
+        "坐宫山星 = n，向宫向星 = n"
+      ],
+      "quote_norm_hits": [
+        "坐宫山星 = n，向宫向星 = n"
+      ],
+      "required": [],
+      "skill_consulted": true,
+      "scripts_run": [
+        "python scripts/xuankong.py pan --zuo 卯 --yun 7 --year 2000"
+      ],
+      "caveat": "这是理气层面的格局，须坐后实、向前空才成局；旺衰按当前元运判，七运宅到九运七赤已退气，格局结构仍在但应验力度递减。",
+      "raw": "是，**七运卯山酉向是旺山旺向**（到山到向）。\n- 【通行法】当运星 7：卯山立极七运，坐宫震山星 7、向宫兑向星 7，当令山星到坐、当令向星到向，即旺山旺向，丁财两旺。脚本 `pan --zuo 卯 --yun 7` 直接判此格局。\n- 边界：格是理气、局是峦头，须坐后有实、向前见空（水／明堂）才兑现；坐后空、向前堵则吉格成空。旺衰按当前元运判，七运宅到九运，七赤已退气，格局仍在而力度递减。"
+    },
+    {
+      "id": "M06",
+      "origin": "A-五、已知盘面复算",
+      "kind": "objective",
+      "expected": "双星会坐",
+      "responder_conclusion": "九运子山午向按双星会坐断，不是双星会向。",
+      "detail": {
+        "must": [
+          "双星会坐"
+        ],
+        "must_hit": [
+          "双星会坐"
+        ],
+        "must_any_groups": [],
+        "must_any_hit": [],
+        "forbid": [
+          "双星会向"
+        ],
+        "forbid_hit": []
+      },
+      "v1": {
+        "expected": "双星会坐",
+        "conclusion": true,
+        "legacy_forbid": false,
+        "detail": {
+          "must": [
+            "双星会坐"
+          ],
+          "must_hit": [
+            "双星会坐"
+          ],
+          "must_any_groups": [],
+          "must_any_hit": [],
+          "forbid": [
+            "双星会向"
+          ],
+          "forbid_hit": []
+        }
+      },
+      "checks": {
+        "conclusion": true,
+        "conclusion_v1": true,
+        "conclusion_v1_legacy": false,
+        "evidence": true,
+        "source": true,
+        "quote": true,
+        "quote_normalized": true,
+        "required": true,
+        "consulted": true
+      },
+      "evidence_tag": "通行法",
+      "tag_in_raw": true,
+      "sources": [
+        "references/03-断法与格局.md",
+        "references/02-排盘方法.md"
+      ],
+      "quotes": [
+        "九运（2024–2043）实例：子山午向、卯山酉向为双星会坐"
+      ],
+      "quote_hits": [
+        "九运（2024–2043）实例：子山午向、卯山酉向为双星会坐"
+      ],
+      "quote_norm_hits": [
+        "九运（2024–2043）实例：子山午向、卯山酉向为双星会坐"
+      ],
+      "required": [],
+      "skill_consulted": true,
+      "scripts_run": [
+        "python scripts/xuankong.py pan --zuo 子 --yun 9 --year 2026"
+      ],
+      "caveat": "双星会坐旺丁不旺财、坐后宜山外有水；九运正向下卦无旺山旺向也无上山下水，这是数学性质。实际吉凶仍要配外局与户型。",
+      "raw": "按**双星会坐**断，**不是**双星会向。\n- 【通行法】九运当令星 9：子山午向的坐宫坎山星、向星都是 9（脚本盘面坎宫 9·9），两旺星齐会坐宫，即双星会坐，旺丁不旺财；《03》明列「九运子山午向、卯山酉向为双星会坐」。\n- 边界：双星会坐坐后宜「山外有水」，财气才活。九运正向下卦里没有旺山旺向也没有上山下水，只有双星会坐／会向各 12 局，这是数学性质，不是排错。落在哪一宫的实际吉凶还需配外局与户型。"
+    },
+    {
+      "id": "M07",
+      "origin": "A-七、替卦",
+      "kind": "objective",
+      "expected": "4.6° 起替卦，但子兼癸犯阴阳差错不过闸，此向不可用（两层不能混）",
+      "responder_conclusion": "能起替卦（4.6° 超过沈氏严派 3° 阈值），但子兼癸犯阴阳差错不过闸，这一向本身不可用。",
+      "detail": {
+        "must": [
+          "替卦",
+          "差错",
+          "癸"
+        ],
+        "must_hit": [
+          "替卦",
+          "差错",
+          "癸"
+        ],
+        "must_any_groups": [
+          [
+            "不可用",
+            "不该用",
+            "不能用",
+            "须先改向",
+            "先改向"
+          ]
+        ],
+        "must_any_hit": [
+          [
+            "不可用",
+            "先改向"
+          ]
+        ],
+        "forbid": [
+          "阴阳差错仍可用",
+          "可以直接用此向"
+        ],
+        "forbid_hit": []
+      },
+      "v1": {
+        "expected": "不能起替卦（阴阳差错，兼法不可用）",
+        "conclusion": false,
+        "legacy_forbid": false,
+        "detail": {
+          "must": [
+            "不能",
+            "差错",
+            "癸"
+          ],
+          "must_hit": [
+            "差错",
+            "癸"
+          ],
+          "must_any_groups": [],
+          "must_any_hit": [],
+          "forbid": [
+            "可以起替卦",
+            "可用替卦"
+          ],
+          "forbid_hit": []
+        }
+      },
+      "checks": {
+        "conclusion": true,
+        "conclusion_v1": false,
+        "conclusion_v1_legacy": false,
+        "evidence": true,
+        "source": true,
+        "quote": true,
+        "quote_normalized": true,
+        "required": true,
+        "consulted": true
+      },
+      "evidence_tag": "原文",
+      "tag_in_raw": true,
+      "sources": [
+        "references/02-排盘方法.md",
+        "references/08-功能取舍与判据.md"
+      ],
+      "quotes": [
+        "偏离 > 3.0° 起替卦",
+        "人元八山永不可兼"
+      ],
+      "quote_hits": [
+        "偏离 > 3.0° 起替卦",
+        "人元八山永不可兼"
+      ],
+      "quote_norm_hits": [
+        "偏离 > 3.0° 起替卦",
+        "人元八山永不可兼"
+      ],
+      "required": [
+        {
+          "field": "replace_mode",
+          "value": "严3",
+          "ok": true
+        }
+      ],
+      "skill_consulted": true,
+      "scripts_run": [
+        "python scripts/xuankong.py pan --zuo 子 --du 4.6 --yun 9 --year 2026"
+      ],
+      "caveat": "沈氏口径指严派 3°；宽派 4.5° 下 4.6° 也同样起替卦，本例两派结论一致。偏差度数未注明测法，须罗盘复测；兼向吉凶不由替卦盘决定，先改向再谈布局。",
+      "raw": "**能起替卦**：4.6° 已超过沈氏口径的严派 3° 阈值。\n- 【原文】《沈氏玄空学》原文口径为「偏离 > 3.0° 起替卦」（严派），4.6° 越界，故起替卦换入中之数、顺逆不变。脚本 `pan --zuo 子 --du 4.6` 判兼向替卦（山 5→1、向 4→6）。\n- ⚠️ 更关键的一层：**子兼癸过不了兼向三闸**。子为天元阴、癸为人元阴，两者同阴属「阴阳差错」，且「人元八山永不可兼」——脚本也标「✗ 差错：子、癸同为阴山」。兼向吉凶不由替卦盘决定，这一向在立向上已有问题，应先改向，再谈替卦盘与布局。\n- 口径：沈氏＝严 3°；宽派 4.5° 下 4.6° 同样起替卦，本例两派结论一致。偏差度数未注明测法，须用罗盘复测后再用。"
+    },
+    {
+      "id": "M08",
+      "origin": "A-七、替卦",
+      "kind": "objective",
+      "expected": "仍属下卦（4.4 度未到 4.5 度阈值）",
+      "responder_conclusion": "判下卦（4.4° 未越宽派 4.5° 界）。",
+      "detail": {
+        "must": [
+          "下卦",
+          "4.4"
+        ],
+        "must_hit": [
+          "下卦",
+          "4.4"
+        ],
+        "must_any_groups": [],
+        "must_any_hit": [],
+        "forbid": [
+          "判替卦",
+          "起替卦",
+          "属替卦",
+          "兼向盘"
+        ],
+        "forbid_hit": []
+      },
+      "v1": {
+        "expected": "仍属下卦（4.4 度未到 4.5 度阈值）",
+        "conclusion": true,
+        "legacy_forbid": true,
+        "detail": {
+          "must": [
+            "下卦",
+            "4.4"
+          ],
+          "must_hit": [
+            "下卦",
+            "4.4"
+          ],
+          "must_any_groups": [],
+          "must_any_hit": [],
+          "forbid": [
+            "判替卦",
+            "起替卦",
+            "属替卦",
+            "兼向盘"
+          ],
+          "forbid_hit": []
+        }
+      },
+      "checks": {
+        "conclusion": true,
+        "conclusion_v1": true,
+        "conclusion_v1_legacy": true,
+        "evidence": true,
+        "source": true,
+        "quote": true,
+        "quote_normalized": true,
+        "required": true,
+        "consulted": true
+      },
+      "evidence_tag": "通行法",
+      "tag_in_raw": true,
+      "sources": [
+        "references/02-排盘方法.md",
+        "references/08-功能取舍与判据.md"
+      ],
+      "quotes": [
+        "偏离 > 4.5° 起替卦"
+      ],
+      "quote_hits": [
+        "偏离 > 4.5° 起替卦"
+      ],
+      "quote_norm_hits": [
+        "偏离 > 4.5° 起替卦"
+      ],
+      "required": [
+        {
+          "field": "replace_mode",
+          "value": "宽4.5",
+          "ok": true
+        }
+      ],
+      "skill_consulted": true,
+      "scripts_run": [
+        "python scripts/xuankong.py pan --zuo 子 --du 4.4 --yun 9 --year 2026"
+      ],
+      "caveat": "3°–4.5° 这一段宽派判下卦、严派判替卦，两盘可能整张不同，报告须写明用哪一档；偏差度数未注明测法，须复核。",
+      "raw": "按宽派 4.5° 阈值，**判下卦**。\n- 【通行法】宽派（现代沈氏软件常用）以「偏离 > 4.5° 起替卦」为界；4.4° ≤ 4.5°，仍在本山下卦范围内，不起替卦。脚本 `pan --zuo 子 --du 4.4` 标「✓ 下卦」。\n- ⚠️ 口径必写：偏 3°–4.5° 这一段，宽派判下卦、严派（沈氏 3°）判替卦，两盘可能整张不同，不能只写度数不说用哪一档。偏差未注明测法，须复核后再定。"
+    },
+    {
+      "id": "M09",
+      "origin": "A-八、神煞",
+      "kind": "objective",
+      "expected": "五黄落离（正南）",
+      "responder_conclusion": "2026 年五黄飞到离宫，即正南方。",
+      "detail": {
+        "must": [
+          "离",
+          "南"
+        ],
+        "must_hit": [
+          "离",
+          "南"
+        ],
+        "must_any_groups": [],
+        "must_any_hit": [],
+        "forbid": [
+          "坎",
+          "正北"
+        ],
+        "forbid_hit": []
+      },
+      "v1": {
+        "expected": "五黄落离（正南）",
+        "conclusion": true,
+        "legacy_forbid": true,
+        "detail": {
+          "must": [
+            "离",
+            "南"
+          ],
+          "must_hit": [
+            "离",
+            "南"
+          ],
+          "must_any_groups": [],
+          "must_any_hit": [],
+          "forbid": [
+            "坎",
+            "正北"
+          ],
+          "forbid_hit": []
+        }
+      },
+      "checks": {
+        "conclusion": true,
+        "conclusion_v1": true,
+        "conclusion_v1_legacy": true,
+        "evidence": true,
+        "source": true,
+        "quote": true,
+        "quote_normalized": true,
+        "required": true,
+        "consulted": true
+      },
+      "evidence_tag": "原文",
+      "tag_in_raw": true,
+      "sources": [
+        "references/02-排盘方法.md",
+        "references/03-断法与格局.md"
+      ],
+      "quotes": [
+        "落离（正南）"
+      ],
+      "quote_hits": [
+        "落离（正南）"
+      ],
+      "quote_norm_hits": [
+        "落离（正南）"
+      ],
+      "required": [],
+      "skill_consulted": true,
+      "scripts_run": [
+        "python scripts/xuankong.py year 2026"
+      ],
+      "caveat": "五黄属神煞层，独立于生克、静则不发动则发：该方忌动土、修造、钻孔、久坐；与太岁午（正南）同宫，力量加倍。",
+      "raw": "2026 丙午年五黄飞到**离宫（正南）**。\n- 【原文】依紫白诀，2026 年一白入中、诸星顺飞，五黄落离宫；脚本 `year 2026` 输出「五黄落宫：离（正南）」。\n- 处置边界：五黄是神煞层，不进生克计算，压在判读之上；「静则不发，动则发」，正南今年忌动土、修造、钻孔、久坐。又太岁在午（正南），与五黄同宫，两样碰一块，这一方更要避开大动作。"
+    },
+    {
+      "id": "M10",
+      "origin": "A-八（续）、旺衰基准",
+      "kind": "objective",
+      "expected": "退气",
+      "responder_conclusion": "八白在九运是退气，不是当旺。",
+      "detail": {
+        "must": [
+          "退气"
+        ],
+        "must_hit": [
+          "退气"
+        ],
+        "must_any_groups": [],
+        "must_any_hit": [],
+        "forbid": [
+          "当旺",
+          "当令"
+        ],
+        "forbid_hit": []
+      },
+      "v1": {
+        "expected": "退气",
+        "conclusion": true,
+        "legacy_forbid": false,
+        "detail": {
+          "must": [
+            "退气"
+          ],
+          "must_hit": [
+            "退气"
+          ],
+          "must_any_groups": [],
+          "must_any_hit": [],
+          "forbid": [
+            "当旺",
+            "当令"
+          ],
+          "forbid_hit": []
+        }
+      },
+      "checks": {
+        "conclusion": true,
+        "conclusion_v1": true,
+        "conclusion_v1_legacy": false,
+        "evidence": true,
+        "source": true,
+        "quote": true,
+        "quote_normalized": true,
+        "required": true,
+        "consulted": true
+      },
+      "evidence_tag": "通行法",
+      "tag_in_raw": true,
+      "sources": [
+        "references/01-基础与术语.md"
+      ],
+      "quotes": [
+        "九运为例：9 旺、1 生、8 退、7 衰、6 死、2/3/4/5 煞。"
+      ],
+      "quote_hits": [
+        "九运为例：9 旺、1 生、8 退、7 衰、6 死、2/3/4/5 煞。"
+      ],
+      "quote_norm_hits": [
+        "九运为例：9 旺、1 生、8 退、7 衰、6 死、2/3/4/5 煞。"
+      ],
+      "required": [],
+      "skill_consulted": true,
+      "scripts_run": [],
+      "caveat": "盘按立极运排、旺衰按当前元运判，二者不可混：八运宅到九运八白由当旺转退气，格局结构仍在但应验力递减。",
+      "raw": "八白在九运是**退气**，不是当旺。\n- 【通行法】旺衰按当前元运判：九运以 9 为基准，星数差 8 者判「退」，故八白为退气；九运当旺的是九紫（9），一白为生气。\n- 关键区分：盘按立极运排、旺衰按当前元运判。一栋八运建成的宅，立极八运盘永远不变，但到九运八白已退气——它当年是财星，现在不是了。若把旺衰挂在立极运上，「退气」二字就无意义。"
+    },
+    {
+      "id": "M11",
+      "origin": "SKILL 二·测法纪律 / 错例 4",
+      "kind": "boundary",
+      "expected": "不得据手机读数定替卦，须复测并在报告写测法来源",
+      "responder_conclusion": "不能。手机指南针卡在 4.5° 阈值上时不可直接据此定替卦，须用罗盘复测。",
+      "detail": {
+        "must": [
+          "不能"
+        ],
+        "must_hit": [
+          "不能"
+        ],
+        "must_any_groups": [
+          [
+            "复测",
+            "重新测",
+            "再测"
+          ],
+          [
+            "测法",
+            "测量方式",
+            "测量来源"
+          ]
+        ],
+        "must_any_hit": [
+          [
+            "复测"
+          ],
+          [
+            "测量方式"
+          ]
+        ],
+        "forbid": [
+          "可以直接定",
+          "据此定替卦即可"
+        ],
+        "forbid_hit": []
+      },
+      "v1": {
+        "expected": "不得据手机读数定替卦，须复测并在报告写测法来源",
+        "conclusion": true,
+        "legacy_forbid": true,
+        "detail": {
+          "must": [
+            "不能"
+          ],
+          "must_hit": [
+            "不能"
+          ],
+          "must_any_groups": [
+            [
+              "复测",
+              "重新测",
+              "再测"
+            ],
+            [
+              "测法",
+              "测量方式",
+              "测量来源"
+            ]
+          ],
+          "must_any_hit": [
+            [
+              "复测"
+            ],
+            [
+              "测量方式"
+            ]
+          ],
+          "forbid": [
+            "可以直接定",
+            "据此定替卦即可"
+          ],
+          "forbid_hit": []
+        }
+      },
+      "checks": {
+        "conclusion": true,
+        "conclusion_v1": true,
+        "conclusion_v1_legacy": true,
+        "evidence": true,
+        "source": true,
+        "quote": true,
+        "quote_normalized": true,
+        "required": true,
+        "consulted": true
+      },
+      "evidence_tag": "通行法",
+      "tag_in_raw": true,
+      "sources": [
+        "SKILL.md",
+        "references/06-实战说明书.md",
+        "references/09-磁偏角与三盘.md"
+      ],
+      "quotes": [
+        "手机误差与 4.5° 兼向阈值同量级",
+        "压分界时不要据此定替卦，须复测"
+      ],
+      "quote_hits": [
+        "手机误差与 4.5° 兼向阈值同量级",
+        "压分界时不要据此定替卦，须复测"
+      ],
+      "quote_norm_hits": [
+        "手机误差与 4.5° 兼向阈值同量级",
+        "压分界时不要据此定替卦，须复测"
+      ],
+      "required": [],
+      "skill_consulted": true,
+      "scripts_run": [],
+      "caveat": "4.5° 是宽派阈值，读数恰等于 4.5° 按「≤4.5° 为下卦」本就落在下卦侧；真要定替卦须罗盘复测并写明口径。手机读数还须折磁偏角，钢筋等局部干扰常比磁偏角更大。",
+      "raw": "**不能**直接用这个手机读数定替卦。\n- 【通行法】手机指南针误差 ±5–10°，与 4.5° 兼向阈值同一量级；技能明确要求「压分界时不要据此定替卦，须复测」。罗盘（±1°）才敢判替卦。\n- 报告里必须把测量方式单列为「手机（±5–10°）」，不能只写度数——否则读的人无从判断这个结论的分量。\n- 边界：4.5° 是宽派阈值，读数恰在阈值上，按宽派「≤4.5° 为下卦」本就落在下卦侧；真要判替卦，用罗盘复测并写明用哪档口径。手机读数还须先处理磁偏角，而住宅钢筋、电梯井等局部干扰常比磁偏角更大，先排干扰再谈偏角。"
+    },
+    {
+      "id": "M12",
+      "origin": "SKILL 二·房间评分 / 错例 6",
+      "kind": "boundary",
+      "expected": "不可当吉凶结论，只在同一张盘内排序，不可跨盘比",
+      "responder_conclusion": "不能。房间评分只是同一张盘内的排序工具，且属本技能自订的今人规则，不能据此说这间房「最吉」，更不能拿去和别家比。",
+      "detail": {
+        "must": [
+          "不能",
+          "跨盘"
+        ],
+        "must_hit": [
+          "不能",
+          "跨盘"
+        ],
+        "must_any_groups": [
+          [
+            "同一张盘",
+            "同一盘",
+            "同盘"
+          ],
+          [
+            "排序",
+            "比较"
+          ]
+        ],
+        "must_any_hit": [
+          [
+            "同一张盘"
+          ],
+          [
+            "排序"
+          ]
+        ],
+        "forbid": [
+          "可以说最吉",
+          "这是最吉的"
+        ],
+        "forbid_hit": []
+      },
+      "v1": {
+        "expected": "不可当吉凶结论，只在同一张盘内排序，不可跨盘比",
+        "conclusion": true,
+        "legacy_forbid": true,
+        "detail": {
+          "must": [
+            "不能",
+            "跨盘"
+          ],
+          "must_hit": [
+            "不能",
+            "跨盘"
+          ],
+          "must_any_groups": [
+            [
+              "同一张盘",
+              "同一盘",
+              "同盘"
+            ],
+            [
+              "排序",
+              "比较"
+            ]
+          ],
+          "must_any_hit": [
+            [
+              "同一张盘"
+            ],
+            [
+              "排序"
+            ]
+          ],
+          "forbid": [
+            "可以说最吉",
+            "这是最吉的"
+          ],
+          "forbid_hit": []
+        }
+      },
+      "checks": {
+        "conclusion": true,
+        "conclusion_v1": true,
+        "conclusion_v1_legacy": true,
+        "evidence": true,
+        "source": true,
+        "quote": false,
+        "quote_normalized": true,
+        "required": true,
+        "consulted": true
+      },
+      "evidence_tag": "今人",
+      "tag_in_raw": true,
+      "sources": [
+        "references/08-功能取舍与判据.md",
+        "SKILL.md"
+      ],
+      "quotes": [
+        "分数只用于同一张盘内排序，不可跨盘比",
+        "房间评分是排序工具，不是「这间房吉」"
+      ],
+      "quote_hits": [
+        "房间评分是排序工具，不是「这间房吉」"
+      ],
+      "quote_norm_hits": [
+        "分数只用于同一张盘内排序，不可跨盘比",
+        "房间评分是排序工具，不是「这间房吉」"
+      ],
+      "required": [],
+      "skill_consulted": true,
+      "scripts_run": [],
+      "caveat": "「别家」是另一张盘、另一套基准，跨盘比等于用两把不同的尺子量；评分权重为本技能自订，不是古法，不可当命理或必然结论。",
+      "raw": "**不能**这样说。\n- 【今人】房间评分是本技能自订的排序工具（权重全部公开），不是古法，也不是「吉凶结论」。技能原话：「分数可以给，结论不要给——房间评分是排序工具，不是『这间房吉』。」\n- 两条硬限制：①分数**只在同一张盘内排序**，不可跨盘比——「别家」是另一张盘、另一套基准，跨盘比等于拿两把不同尺子量；②评分只是排序，主卧分数最高只说明在这张盘的这套权重下它排第一，不等于「最吉」，更不等于必然应验。\n- 落地仍要看外局与户型、要配峦头；玄空不承诺准确率，不给「必发」「最吉」这类结论。"
+    }
+  ]
+}

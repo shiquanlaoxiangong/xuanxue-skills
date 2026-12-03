@@ -1,0 +1,24 @@
+# ── Unicode 官方数据（约 30MB，不入库）──────────────────────────
+# 来源 https://www.unicode.org/Public/UCD/latest/ucd/Unihan.zip
+# 解压后应得到 assets/unihan/{Unihan.zip,Unihan_IRGSources.txt,Unihan_Readings.txt}
+# build_dict.py 依赖它，缺了就跑不起来
+assets/unihan/
+
+# ── 生成与打包产物（由脚本重建，不跟踪）────────────────────────
+dist/
+*.zip
+
+# ── Python 缓存 ────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+
+# ── 手工备份（git 已接管版本管理，不再需要）──────────────────
+# 已由首个提交固化的历史状态，见 git log
+*.bak
+*.bak.*
+.dict-backup-*/
+
+# ── 系统杂物 ───────────────────────────────────────────────
+Thumbs.db
+desktop.ini
+.DS_Store

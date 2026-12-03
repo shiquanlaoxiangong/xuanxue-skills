@@ -1,0 +1,631 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no">
+<title>玄空飞星开盘</title>
+<style>
+:root{
+  --paper:#f5f1e8; --card:#fffdf8; --ink:#2a2724; --sub:#6b6459;
+  --line:#dcd3c0; --gold:#a8842c; --red:#b03a2e; --green:#4a6b47;
+  --blue:#2e5a7a;
+}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+html,body{margin:0;height:100%}
+body{
+  background:var(--paper); color:var(--ink);
+  font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei","Source Han Sans SC",sans-serif;
+  font-size:14px; line-height:1.6;
+  display:flex; flex-direction:column; overflow:hidden;
+}
+/* ---------------------------------------------------------- 顶栏 */
+header{
+  flex:0 0 auto; display:flex; align-items:center; gap:16px;
+  padding:10px 18px; border-bottom:1px solid var(--line);
+  background:linear-gradient(180deg,#fffdf8,#f7f2e7);
+}
+header h1{font-size:16px; margin:0; font-weight:700; letter-spacing:2px}
+header .badge{
+  font-size:12px; padding:3px 10px; border-radius:20px;
+  border:1px solid var(--line); background:#fff; color:var(--sub);
+}
+header .badge b{color:var(--ink); font-weight:600}
+header .spacer{flex:1}
+.btn{
+  font:inherit; font-size:13px; padding:6px 14px; cursor:pointer;
+  border:1px solid var(--line); background:#fff; color:var(--ink); border-radius:6px;
+}
+.btn:hover{border-color:var(--gold); color:var(--gold)}
+.btn.primary{background:var(--ink); color:#fff; border-color:var(--ink)}
+.btn.primary:hover{background:#3d3833; color:#fff}
+/* ---------------------------------------------------------- 主体三栏 */
+main{flex:1; display:flex; min-height:0}
+.panel{
+  flex:0 0 268px; overflow-y:auto; padding:14px 14px 32px;
+  border-right:1px solid var(--line); background:rgba(255,253,248,.6);
+}
+.cards{flex:0 0 320px; overflow-y:auto; padding:14px; border-left:1px solid var(--line);
+  background:rgba(255,253,248,.6)}
+.center{flex:1; min-width:0; display:flex; flex-direction:column; min-height:0}
+
+h3.sec{
+  font-size:12px; font-weight:700; color:var(--sub); letter-spacing:1px;
+  margin:18px 0 8px; padding-bottom:5px; border-bottom:1px dashed var(--line);
+}
+h3.sec:first-child{margin-top:0}
+.row{display:flex; align-items:center; gap:8px; margin:7px 0}
+.row label{flex:0 0 62px; font-size:12.5px; color:var(--sub)}
+.row .unit{font-size:12px; color:var(--sub); margin-left:-4px}
+input[type=number],select{
+  font:inherit; font-size:13px; padding:5px 7px; width:100%;
+  border:1px solid var(--line); border-radius:5px; background:#fff; color:var(--ink);
+}
+input[type=range]{width:100%; accent-color:var(--gold); height:22px}
+.duBox{display:flex; gap:6px; align-items:center}
+.duBox input{width:78px; text-align:right; font-variant-numeric:tabular-nums}
+.duBox span{font-size:12px; color:var(--sub)}
+
+.hint{font-size:12px; color:var(--sub); margin:4px 0 0; line-height:1.55}
+.hint b{color:var(--ink); font-weight:600}
+.warn{font-size:12px; color:var(--red); margin:6px 0 0}
+.ok{font-size:12px; color:var(--green)}
+
+.chk{display:flex; align-items:center; gap:7px; font-size:13px; margin:6px 0; cursor:pointer}
+.chk input{accent-color:var(--ink); width:15px; height:15px; margin:0}
+.chk .dot{width:9px;height:9px;border-radius:50%;display:inline-block}
+
+/* ---------------------------------------------------------- 舞台 */
+.tools{
+  flex:0 0 auto; display:flex; flex-wrap:wrap; gap:14px; align-items:center;
+  padding:8px 14px; border-bottom:1px solid var(--line); font-size:12.5px; color:var(--sub);
+  background:rgba(255,253,248,.5);
+}
+.tools .grp{display:flex; align-items:center; gap:6px}
+.tools input[type=range]{width:88px}
+/* 工具条上的小按钮：±1° 是逐度微调的主力，做成能连点的小块 */
+.mini{
+  font:inherit; font-size:12px; line-height:1; padding:5px 8px; cursor:pointer;
+  border:1px solid var(--line); background:#fff; color:var(--ink);
+  border-radius:5px; white-space:nowrap;
+}
+.mini:hover{border-color:var(--gold); color:var(--gold)}
+.mini.primary{background:var(--ink); color:#fff; border-color:var(--ink)}
+.mini.primary:hover{background:#3d3833; color:#fff}
+.mini:active{transform:translateY(1px)}
+.stageWrap{
+  flex:1; min-height:0; position:relative; overflow:hidden; padding:10px;
+  display:flex; flex-direction:column; gap:8px;
+}
+.stage{
+  position:relative; width:100%; flex:1 1 auto; min-height:0; overflow:hidden;
+  background:
+    linear-gradient(0deg,rgba(0,0,0,.02),rgba(0,0,0,.02)),
+    repeating-linear-gradient(0deg,#fffdf8 0 1px,#f8f4ea 1px 24px);
+  border:1px solid var(--line); border-radius:8px;
+  touch-action:none; cursor:grab;
+}
+.stage.dragging{cursor:grabbing}
+/* 图片旋转容器：inset 与舞台等大，绕「外墙框中心」转，
+   这样图和框永远同步（图自己只做平移缩放，不再带 rotate） */
+.planRot{
+  position:absolute; inset:0; pointer-events:none; z-index:0;
+  will-change:transform; transform-origin:50% 50%;
+}
+.planImg{
+  position:absolute; left:50%; top:50%; transform-origin:center center;
+  will-change:transform; pointer-events:none; user-select:none; max-width:none;
+}
+.grid{position:absolute; inset:0; pointer-events:none; z-index:2}
+/* 排盘浓淡：--bgA/--bdA/--inkOp 由 JS 按滑块算好写进 stage。
+   底色与格线跟着淡，字单独保一个下限——淡到底也还读得出数字。 */
+.cell{
+  position:absolute; border:1px solid rgba(168,132,44,var(--bdA,.72));
+  background:rgba(253,250,243,var(--bgA,.30)); border-radius:3px; overflow:hidden;
+}
+.cell.wu{background:rgba(251,214,206,var(--wuA,.38)); border-color:rgba(176,58,46,var(--wuBdA,.8)); border-width:2px}
+.cell.bad{background:rgba(250,226,220,var(--badA,.30))}
+.cell.good{background:rgba(226,238,224,var(--goodA,.28))}
+.cell.off{background:transparent}
+/* 数字压在户型图上，必须自带白晕，否则遇到深色墙线就糊了 */
+.cell .num,.cell .nl,.cell .yunN,.cell .yearN,.cell .gname,.cell .cmp,.cell .cmpname{
+  opacity:var(--inkOp,1);
+  text-shadow:0 0 3px #fff,0 0 4px #fff,0 0 6px #fff,0 1px 0 #fff;
+}
+/* 有底图时舞台底纹换成纯白：那层 24px 横线在户型图上纯属干扰 */
+.stage.hasImg{background:#fff}
+.cell .num{position:absolute; font-weight:700; line-height:1; font-variant-numeric:tabular-nums}
+.cell .nl{position:absolute; font-size:9px; line-height:1; opacity:calc(var(--inkOp,1)*.86); white-space:nowrap}
+.cell .tagS{font-size:19px}
+.cell .tagX{font-size:19px}
+.cell .yunN{position:absolute; color:var(--sub); font-weight:600; font-variant-numeric:tabular-nums}
+.cell .yearN{position:absolute; font-weight:700; font-variant-numeric:tabular-nums}
+/* 宫名置顶、组合名置底，把格子正中让给户型图上原有的房间名 */
+.cell .gname{
+  position:absolute; left:50%; transform:translateX(-50%);
+  font-size:11px; color:var(--sub); text-align:center; white-space:nowrap;
+  letter-spacing:.5px; top:0;
+}
+.cell .gname.mid{top:50%; transform:translate(-50%,-50%); line-height:1.35}
+.cell .cmpname{
+  position:absolute; left:50%; bottom:19%; transform:translateX(-50%);
+  font-size:10px; white-space:nowrap; color:var(--red);
+  background:rgba(255,253,248,.55); border-radius:2px; padding:0 3px;
+}
+.cell .gname b{display:block; font-size:12px; color:var(--ink); letter-spacing:1px}
+/* 环上已有八卦层时，格子里的卦名不再重复（方位词留着；环被砍掉时卦名自动回来） */
+.stage[data-gua-ring="1"] .cell .gname b{display:none}
+.stage[data-gua-ring="1"] .cell .gname span{font-size:1.02em}
+.cell .cmp{position:absolute; left:0; right:0; bottom:18px; text-align:center;
+  font-size:10px; color:var(--red)}
+.cell.mid .gname{font-size:13px}
+
+/* 外墙框。它是转图时的参照物，自己不转 */
+.rect{
+  position:absolute; border:2px solid var(--ink); cursor:move; pointer-events:auto; z-index:3;
+}
+/* 舞台内浮动转图条。
+   为什么放在舞台上：转图这件事必须边看墙线边转，控件在顶栏或参数面板里，
+   眼睛每转一下都得离开房子——转了半天回头一看还是歪的，就得来回切。
+   挂在左下角：圆环内切于舞台，四个角是环外最空的地方。
+   可以收起：不转图时它不该占着地方。 */
+.rotBar{
+  position:relative; align-self:center; flex:0 0 auto; z-index:6;
+  display:flex; align-items:center; gap:4px;
+  padding:4px 6px; border-radius:9px;
+  background:rgba(255,253,248,.95); border:1px solid rgba(168,132,44,.55);
+  box-shadow:0 3px 14px rgba(60,45,20,.18);
+  -webkit-backdrop-filter:blur(3px); backdrop-filter:blur(3px);
+  font-size:11.5px; color:var(--ink); cursor:default;
+  pointer-events:auto; touch-action:none;
+}
+.rotBar[hidden]{display:none}
+/* 子项一律不缩：flex 默认会压扁角度值，压到比字还窄就成了「0°摆正」叠字 */
+.rotBar > *{flex:0 0 auto}
+.rotBar input[type=range]{width:52px; margin:0}
+.rotBar .rbV{min-width:30px; margin:0 7px 0 3px; text-align:right; font-weight:700; font-variant-numeric:tabular-nums}
+.rotBar .rb{
+  border:1px solid var(--line); background:#fff; color:var(--ink);
+  border-radius:5px; padding:2px 4px; font-size:11.5px; line-height:1.5;
+  cursor:pointer; white-space:nowrap; font-family:inherit;
+}
+.rotBar .rb:hover{border-color:var(--gold); color:var(--gold)}
+.rotBar .rb.pri{background:var(--ink); color:#fff; border-color:var(--ink)}
+.rotBar .rb.pri:hover{background:#3d3833; color:#fff}
+/* 框撑满、只能收进框内时略透一点，压到的那格数字还能看出个影子 */
+.rotBar.inside{background:rgba(255,253,248,.88)}
+/* 收起后不留外壳，只落一个小胶囊「转图 0°」——旋转值仍随时可见 */
+.rotBar.collapsed .exp{display:none}
+.rotBar.collapsed{
+  padding:0; border-color:transparent; background:transparent;
+  box-shadow:none; -webkit-backdrop-filter:none; backdrop-filter:none;
+}
+.rotBar.collapsed .rb{
+  background:rgba(255,253,248,.96);
+  box-shadow:0 2px 9px rgba(60,45,20,.20);
+}
+
+.rect::after{
+  content:"外墙"; position:absolute; right:-2px; bottom:-18px; font-size:9px;
+  background:rgba(40,36,30,.42); color:#fff; padding:0 5px; border-radius:0 0 3px 3px;
+  letter-spacing:.5px; pointer-events:none;
+}
+.hd{
+  position:absolute; width:16px; height:16px; background:#fff; border:2px solid var(--ink);
+  border-radius:50%; pointer-events:auto; z-index:5;
+}
+.hd.nw{left:-9px; top:-9px; cursor:nwse-resize}
+.hd.ne{right:-9px; top:-9px; cursor:nesw-resize}
+.hd.sw{left:-9px; bottom:-9px; cursor:nesw-resize}
+.hd.se{right:-9px; bottom:-9px; cursor:nwse-resize}
+
+/* 廿四山透视罗盘。
+   层级刻意压在「户型图之上、九宫格之下」：色带与箭头都是半透明的，
+   透过宫格看得到，但任何一格的数字都不会被盖住。 */
+.lp{
+  position:absolute; left:0; top:0; pointer-events:none;
+  overflow:visible; z-index:1;
+}
+/* 未载图时的上传条：已取消，入口统一走右上角「上传图」。
+   说明栏：改度数后盘面到底变没变、哪一层换了替星。 */
+.anaBox{
+  border:1px solid var(--line); border-radius:8px; margin:10px 0 9px;
+  background:#fffdf8; overflow:hidden;
+}
+.anaHd{
+  display:flex; align-items:center; gap:6px; padding:6px 10px;
+  font-size:11.5px; font-weight:700; letter-spacing:.5px; color:var(--ink);
+  background:rgba(247,242,231,.85); border-bottom:1px solid rgba(220,211,192,.7);
+  white-space:nowrap;
+}
+.anaHd>span:first-child{min-width:0; overflow:hidden; text-overflow:ellipsis}
+.anaHd .anaTag{
+  margin-left:auto; flex:0 0 auto; font-size:10px; padding:1px 6px; border-radius:10px;
+  border:1px solid currentColor; letter-spacing:0; font-weight:600;
+}
+.anaBd{padding:8px 10px 9px; font-size:12px; line-height:1.72; color:var(--ink)}
+.anaBd .ln{margin:0 0 3px}
+.anaBd b{font-weight:700}
+.anaBd .sm{display:block; font-size:11px; color:var(--sub); line-height:1.68}
+.anaBd table{width:100%; border-collapse:collapse; font-size:11.5px; margin:6px 0 5px;
+  table-layout:fixed}
+.anaBd th{
+  font-weight:600; color:var(--sub); text-align:left; padding:2px 4px 3px;
+  border-bottom:1px solid var(--line); white-space:nowrap;
+}
+.anaBd th:nth-child(1),.anaBd td:nth-child(1){width:34px}
+.anaBd th:nth-child(3),.anaBd td:nth-child(3){width:30px; text-align:center}
+.anaBd td{padding:2px 4px 3px; border-bottom:1px dashed rgba(220,211,192,.75); white-space:nowrap}
+.anaBd tr:last-child td{border-bottom:none}
+.anaBd td.n{font-variant-numeric:tabular-nums}
+.anaBd tr:last-child td{border-bottom:none}
+.anaBd .warn{color:#b03a2e; font-weight:600}
+.anaBd .good{color:#4a6b47; font-weight:600}
+.anaBd .gray{color:var(--sub)}
+/* 拖文件到舞台上的高亮 */
+.stage.drop{outline:2px dashed var(--gold); outline-offset:-6px}
+
+/* ---------------------------------------------------------- 卡片 */
+.sum{
+  border:1px solid var(--line); border-radius:8px; background:var(--card);
+  padding:10px 12px; margin-bottom:12px; font-size:12.5px;
+}
+.sum .t{font-weight:700; letter-spacing:1px; margin-bottom:6px; font-size:12px; color:var(--sub)}
+.sum .l{margin:3px 0}
+.sum .l span{color:var(--red); font-weight:600}
+.sum .l span.g{color:var(--green)}
+
+.card{
+  border:1px solid var(--line); border-radius:8px; background:var(--card);
+  margin-bottom:10px; overflow:hidden;
+}
+.card .hd2{
+  display:flex; align-items:center; gap:8px; padding:7px 11px;
+  border-bottom:1px solid rgba(220,211,192,.7); background:rgba(247,242,231,.7);
+}
+.card .hd2 .loc{font-weight:700; letter-spacing:1px; font-size:13px}
+.card .hd2 .dir{font-size:11.5px; color:var(--sub)}
+.card .hd2 .lv{
+  margin-left:auto; font-size:11px; padding:1px 8px; border-radius:10px;
+  border:1px solid currentColor; font-weight:600;
+}
+.card .bd{padding:9px 11px; font-size:12.5px}
+.stars{display:flex; gap:12px; margin-bottom:7px; font-size:12px; color:var(--sub)}
+.stars b{font-size:16px; font-variant-numeric:tabular-nums}
+.chips{display:flex; flex-wrap:wrap; gap:5px; margin:6px 0}
+.chip{
+  font-size:11.5px; padding:2px 8px; border-radius:4px; border:1px solid;
+  display:inline-flex; align-items:center; gap:4px;
+}
+.chip.main{color:#7a5f12; border-color:#d9c48a; background:#fdf7e6}
+.chip.boost{color:#2d6a4f; border-color:#a8cdb8; background:#f0f8f3}
+.chip.avoid{color:#a4302a; border-color:#e4b3ae; background:#fdf1ef}
+.chip .sw{width:9px;height:9px;border-radius:2px;border:1px solid rgba(0,0,0,.15)}
+.note{color:var(--sub); font-size:12px; margin:5px 0; line-height:1.6}
+.note b{color:var(--ink)}
+.tab{margin:6px 0 0; padding:0; list-style:none; font-size:12px; color:var(--sub)}
+.tab li{padding:2px 0 2px 12px; position:relative}
+.tab li::before{content:"·"; position:absolute; left:2px; color:var(--red)}
+.yrline{font-size:12px; color:var(--blue); margin-top:5px}
+
+/* ------------------------------------------------ 格局细目（地运/合十/城门/伏吟） */
+.ex{margin:10px 0 4px;border:1px solid var(--line);border-radius:8px;
+  background:var(--card);overflow:hidden}
+.ex>.h{display:flex;align-items:center;gap:6px;padding:8px 11px;
+  border-bottom:1px solid var(--line);font-size:12px;font-weight:700;
+  color:var(--sub);letter-spacing:1px;
+  background:linear-gradient(180deg,#fffdf8,#f7f2e7);cursor:pointer;user-select:none}
+.ex>.h .arw{margin-left:auto;font-weight:400;transition:transform .18s}
+.ex.collapsed>.h .arw{transform:rotate(-90deg)}
+.ex.collapsed>.b{display:none}
+.ex>.b{padding:3px 11px 8px}
+.exRow{display:flex;gap:8px;padding:5px 0;font-size:12px;line-height:1.55;
+  border-bottom:1px dotted rgba(220,211,192,.7)}
+.exRow:last-child{border-bottom:none}
+.exRow .k{flex:0 0 58px;color:var(--sub)}
+.exRow .v{flex:1;min-width:0}
+.exRow .v b{color:var(--ink)}
+.exRow .v .sm2{color:var(--sub);font-size:11px}
+.tag{display:inline-block;padding:0 5px;border-radius:3px;font-size:11px;margin-right:4px}
+.tag.g{background:#eef5ef;color:#2d6a4f;border:1px solid #a8cdb8}
+.tag.r{background:#fdf1ef;color:#a4302a;border:1px solid #e4b3ae}
+.tag.n{background:#f4f1e8;color:#6b6459;border:1px solid #dcd3c0}
+
+/* ------------------------------------------------ 房间评分 */
+.rooms{margin:14px 0 6px}
+.rooms .hd3{display:flex;align-items:center;gap:8px;margin-bottom:6px}
+.rooms .hd3 .t{font-size:12px;font-weight:700;color:var(--sub);letter-spacing:1px;white-space:nowrap}
+.rooms select{width:auto;flex:1;font-size:12.5px;padding:4px 6px}
+.rtab{width:100%;border-collapse:collapse;font-size:12px;background:var(--card);
+  border:1px solid var(--line);border-radius:8px;overflow:hidden}
+.rtab th,.rtab td{padding:5px 6px;border-bottom:1px solid rgba(220,211,192,.7);text-align:left}
+.rtab th{background:#f7f2e7;color:var(--sub);font-weight:600;font-size:11.5px}
+.rtab tr:last-child td{border-bottom:none}
+.rtab td.n{text-align:right;font-variant-numeric:tabular-nums;font-weight:600;width:38px}
+.lvA{color:#2d6a4f}.lvB{color:#4a6b47}.lvC{color:#8d8579}
+.lvD{color:#b9770e}.lvE{color:#a4302a}
+.bar{height:5px;border-radius:3px;background:#efe9dc;overflow:hidden;min-width:34px}
+.bar i{display:block;height:100%;border-radius:3px}
+.rooms .fin{font-size:11px;color:var(--sub);margin-top:5px;line-height:1.55}
+
+#btnPanel{display:none}
+.closeBar{display:none}
+
+/* ---------------------------------------------------------- 响应式 */
+/* 窄屏（手机为主）：先给图，参数收进浮层，别让用户滚三屏才看到盘 */
+@media (max-width:1080px){
+  html,body{height:auto; min-height:100%; overflow:auto; max-width:100%; overflow-x:hidden}
+  body{display:block; width:100%}
+  header{padding:8px 10px; gap:5px; flex-wrap:nowrap; overflow:hidden}
+  header h1{font-size:13px; letter-spacing:0; white-space:nowrap; flex:0 0 auto}
+  header .badge{font-size:10.5px; padding:2px 6px; white-space:nowrap; flex:0 1 auto;
+    min-width:0; overflow:hidden; text-overflow:ellipsis}
+  header .badge.date{display:none}
+  header #bYun{display:none}
+  header .btn{padding:5px 8px; font-size:12px; white-space:nowrap; flex:0 0 auto}
+  header #bZuo{max-width:92px}
+  /* 上传图是手机上的主操作，放在「参数」左边，永不被裁 */
+  header #btnUp2{padding:5px 9px; font-size:12px; order:1}
+  header #btnPanel{order:2}
+  header .spacer{order:0; min-width:0}
+  #btnDemo{display:none}
+  #btnPrint{display:none}
+  #btnPanel{display:inline-block}
+  .mobileOnly{display:block!important}
+  main{display:block}
+  /* 窄屏下 .center 不再是纵向 flex，否则 flex-basis:0 会把舞台高度压成 0 */
+  .center{display:block; height:auto; min-height:0}
+  .tools{display:none}
+  .stageWrap{display:flex; flex-direction:column; gap:6px;
+    flex:none; width:100%; max-width:100%;
+    height:58vh; min-height:320px; padding:8px}
+  .stage{width:100%; max-width:100%; flex:1 1 auto; min-height:0}
+  .panel{
+    display:none; position:fixed; inset:0; z-index:60;
+    background:var(--paper); overflow-y:auto;
+    padding:0 16px 44px; border:none;
+  }
+  .panel.open{display:block}
+  .closeBar{
+    display:flex; align-items:center; justify-content:space-between;
+    position:sticky; top:0; background:var(--paper); z-index:2;
+    padding:12px 0 10px; border-bottom:1px solid var(--line); margin-bottom:6px;
+  }
+  .closeBar b{font-size:14px; letter-spacing:2px}
+  .cards{flex:none; width:auto; max-width:none; border:none;
+    border-top:1px solid var(--line); padding:14px; overflow:visible}
+  .anaBd{padding:7px 9px 8px; font-size:11.5px}
+  .anaBd table{font-size:11px}
+  /* 手机上顶栏整条藏起来了，转图全靠这条浮条：再紧凑一点 */
+  .rotBar{gap:3px; padding:4px 5px; font-size:10.5px}
+  .rotBar input[type=range]{width:46px}
+  .rotBar .rb{padding:2px 3px; font-size:10.5px}
+  .rotBar .rbV{min-width:28px; margin:0 2px}
+}
+@media print{
+  header,.panel,.tools,.hd,.rotBar{display:none!important}
+  main{display:block}
+  .cards{flex:none; border:none}
+  .stageWrap{height:auto; display:block}
+  .stage{height:520px; flex:0 0 auto}
+  /* 打印时排盘按满色出，淡了落到纸上就是一片灰影 */
+  /* 这几项是 JS 写在 stage 的 inline style 上的，不加重号压不住 */
+  .stage{
+    --bgA:.30 !important; --bdA:.72 !important; --wuA:.38 !important;
+    --wuBdA:.80 !important; --badA:.30 !important; --goodA:.28 !important;
+    --inkOp:1 !important;
+  }
+}
+</style>
+</head>
+<body>
+
+<header>
+  <h1>玄空飞星开盘</h1>
+  <div class="badge" id="bZuo">—</div>
+  <div class="badge" id="bYun">—</div>
+  <div class="badge date" id="bYear">—</div>
+  <div class="spacer"></div>
+  <button class="btn" id="btnUp2">上传图</button>
+  <button class="btn" id="btnPanel">参数</button>
+  <button class="btn" id="btnDemo">示例户型</button>
+  <button class="btn" id="btnPrint">打印 / 存 PDF</button>
+</header>
+
+<main>
+  <!-- ============================================ 左：输入 -->
+  <aside class="panel" id="panel">
+    <div class="closeBar"><b>参数</b><button class="btn" id="btnClose">收起</button></div>
+    <h3 class="sec">一、量坐向</h3>
+    <div class="row">
+      <label>向首度数</label>
+      <div class="duBox"><input type="number" id="duXiang" value="180" min="0" max="359.9" step="0.5"><span>°</span></div>
+    </div>
+    <div class="row">
+      <label>坐山度数</label>
+      <div class="duBox"><input type="number" id="duZuo" value="0" min="0" max="359.9" step="0.5"><span>°</span></div>
+    </div>
+    <input type="range" id="duSlider" min="0" max="359.5" step="0.5" value="180">
+    <div class="row">
+      <label>磁偏角</label>
+      <div class="duBox"><input type="number" id="declIn" value="0" min="-30" max="30" step="0.5"><span>°</span></div>
+      <span class="unit">东正西负</span>
+    </div>
+    <div style="font-size:11px;color:var(--sub);line-height:1.55;margin:-2px 0 9px">
+      上面两个度数框填<b>磁北</b>读数（罗盘直读）；磁偏角填当地值，页面自己折成真北去排盘。
+      手机指南针多已改成真北，两者差 3°–10°，足以翻转下卦／替卦判定 —— 见
+      <code>references/09-磁偏角与三盘.md</code>。
+    </div>
+    <div class="row" style="margin-top:9px">
+      <label>测量方式</label>
+      <select id="measure">
+        <option value="unknown" selected>未测／估算</option>
+        <option value="compass">罗盘（±1°）</option>
+        <option value="phone">手机指南针（±5–10°）</option>
+      </select>
+    </div>
+    <p class="hint" id="hMeasure">—</p>
+    <div class="row" style="margin-top:9px">
+      <label>替卦判定</label>
+      <select id="tiMode">
+        <option value="loose" selected>自动·宽 ±4.5°</option>
+        <option value="strict">自动·严 ±3.0°</option>
+        <option value="xiagua">强制下卦</option>
+        <option value="tigua">强制替卦</option>
+      </select>
+    </div>
+    <p class="hint" id="hTi">—</p>
+    <!-- 说明栏：改度数后排盘到底变没变、替星换到哪一层，全写在这里 -->
+    <div class="anaBox">
+      <div class="anaHd">改度数后排盘怎么变<span class="anaTag" id="anaTag">—</span></div>
+      <div class="anaBd" id="anaBd">—</div>
+    </div>
+    <p class="hint" style="color:var(--sub)">
+      罗盘度数＝磁北。站屋内中心，把盘水平拿稳，让 <b>0° 指向房子朝向</b>，
+      读出的就是向首度数。手机罗盘须先做「8 字校准」，靠近钢筋、电器、磁铁时误差可达 ±10°。
+    </p>
+
+    <h3 class="sec">二、立极运（定盘）</h3>
+    <div class="row">
+      <label>建成年份</label>
+      <input type="number" id="buildYear" value="2015" min="1864" max="2100">
+    </div>
+    <div class="row">
+      <label>立极运</label>
+      <select id="buildYun">
+        <option value="1">一运 1864–1883</option>
+        <option value="2">二运 1884–1903</option>
+        <option value="3">三运 1904–1923</option>
+        <option value="4">四运 1924–1943</option>
+        <option value="5">五运 1944–1963</option>
+        <option value="6">六运 1964–1983</option>
+        <option value="7">七运 1984–2003</option>
+        <option value="8">八运 2004–2023</option>
+        <option value="9" selected>九运 2024–2043</option>
+      </select>
+    </div>
+    <p class="hint">盘按<b>立极运</b>排，一辈子不变；旺衰按<b>当前元运</b>判，会退气。
+      不知道建成年份时，按<b>最后一次大装修完成、入住</b>的那年算。</p>
+
+    <h3 class="sec">三、流年（定加减）</h3>
+    <div class="row">
+      <label>年份</label>
+      <input type="number" id="year" value="2026" min="1900" max="2100">
+    </div>
+    <p class="hint" id="hYear">—</p>
+
+    <h3 class="sec">四、结构图</h3>
+    <input type="file" id="file" accept="image/*" style="display:none">
+    <div class="row">
+      <button class="btn" style="flex:1" id="btnUp">上传户型图 / 结构图</button>
+    </div>
+    <p class="hint">上传后：① <b>自动摆正</b>，或用 −1°／+1° 逐度转，把墙线转到与九宫格平行的位置；② 拖四个角框住<b>外墙</b>；③ 九宫自动铺满。</p>
+    <div class="row">
+      <label>旋转</label>
+      <input type="range" id="rot" min="-180" max="180" step="1" value="0">
+      <span id="rotV2" style="min-width:44px;text-align:right">0°</span>
+    </div>
+    <div class="row">
+      <button class="btn" style="flex:1" id="rotM2">−1°</button>
+      <button class="btn" style="flex:1" id="rotP2">+1°</button>
+      <button class="btn" style="flex:1" id="rotZ2">归零</button>
+    </div>
+    <div class="row">
+      <button class="btn primary" style="flex:1" id="rotAuto2">自动摆正墙线</button>
+    </div>
+    <p class="hint" id="hRot">转图条就在舞台左下角，边看墙线边转。摆正后再核对「图上为」。</p>
+    <div class="row"><label>缩放</label><input type="range" id="scale" min="20" max="400" step="1" value="100"></div>
+    <div class="row"><label>透明度</label><input type="range" id="opac" min="10" max="100" step="1" value="85"></div>
+    <div class="row"><label>图上为</label>
+      <input type="number" id="upDeg" min="0" max="359" step="1" value="0">
+      <span class="unit">°</span>
+    </div>
+    <div class="row">
+      <button class="btn" style="flex:1" id="upN">北</button>
+      <button class="btn" style="flex:1" id="upE">东</button>
+      <button class="btn" style="flex:1" id="upS">南</button>
+      <button class="btn" style="flex:1" id="upW">西</button>
+    </div>
+    <div class="row">
+      <button class="btn" style="flex:1" id="upZuo">上方＝坐山</button>
+      <button class="btn primary" style="flex:1" id="upXiang">上方＝向首</button>
+    </div>
+    <p class="hint" id="hUp">图纸上方指的是哪个实地方位。填坐向（如 202.5）也行，
+      九宫按最近的 45° 扇区摆位，不用转图。</p>
+    <div class="row">
+      <button class="btn" style="flex:1" id="btnReset">重置图框</button>
+    </div>
+
+    <h3 class="sec">五、显示图层</h3>
+    <div class="row"><label title="只淡化九宫格，不动底图和罗盘">排盘浓淡</label>
+      <input type="range" id="panFade" min="0" max="100" step="1" value="62">
+      <span id="panFadeV" style="min-width:38px;text-align:right">62%</span>
+    </div>
+    <p class="hint">往左＝九宫格与星星数字变淡，底图结构看更清；往右＝排盘更实。拖到 0 就只剩底图。载了户型图才生效，空盘恒为满浓度。</p>
+    <label class="chk"><input type="checkbox" id="lyLp" checked><span class="dot" style="width:11px;border-radius:2px;background:linear-gradient(90deg,#2e5a7a 50%,#b03a2e 50%)"></span>廿四山罗盘（叠在盘上）</label>
+    <label class="chk"><input type="checkbox" id="lyYun" checked><span class="dot" style="background:#8d8579"></span>运盘（底数）</label>
+    <label class="chk"><input type="checkbox" id="lyShan" checked><span class="dot" style="background:#b0301f"></span>山星（人丁）</label>
+    <label class="chk"><input type="checkbox" id="lyXiang" checked><span class="dot" style="background:#2e5a7a"></span>向星（财禄）</label>
+    <label class="chk"><input type="checkbox" id="lyYear" checked><span class="dot" style="background:#b03a2e"></span>流年星</label>
+    <label class="chk"><input type="checkbox" id="lyColor" checked><span class="dot" style="background:#a8842c"></span>组合吉凶底色</label>
+    <p class="hint" style="margin-top:10px">四层同格显示：<b>左上＝山星</b>　<b>右上＝向星</b>　<b>左下＝运星</b>　<b>右下＝年星</b>。</p>
+    <p class="hint">罗盘色块只落在内外两个大圆之间那一圈：<b style="color:#1f4460">蓝＝坐山</b>、<b style="color:#8c2418">红＝向首</b>，浅色是<b>所兼的那一山</b>。关掉罗盘可把九宫放大。</p>
+
+    <div class="mobileOnly" style="display:none;margin-top:18px">
+      <button class="btn" style="width:100%" id="btnPrint2">打印 / 存为 PDF</button>
+    </div>
+  </aside>
+
+  <!-- ============================================ 中：图 -->
+  <section class="center">
+    <div class="tools" id="tools">
+      <div class="grp" id="grpRot"><span>图旋转</span>
+        <button class="mini" id="rotM" title="逆时针 1°">−1°</button>
+        <input type="range" id="toolRot" min="-180" max="180" step="1" value="0">
+        <button class="mini" id="rotP" title="顺时针 1°">+1°</button>
+        <span id="rotV" style="min-width:44px;text-align:right">0°</span>
+        <button class="mini" id="rotZ">归零</button>
+        <button class="mini primary" id="rotAuto">自动摆正</button>
+      </div>
+      <div class="grp" id="grpScale"><span>缩放</span><input type="range" id="toolScale" min="20" max="400" step="1" value="100"><span id="scaleV">100%</span></div>
+      <div class="grp" style="margin-left:auto">
+        <span id="hintDrag">拖动图片可用手指／鼠标</span>
+      </div>
+    </div>
+    <!-- 上传条已取消：右上角「上传图」常驻，中间一律留给九宫 -->
+    <div class="stageWrap">
+      <div class="stage" id="stage">
+        <div class="planRot" id="planRot"><img class="planImg" id="plan" alt="" style="display:none"></div>
+        <svg class="lp" id="lp"></svg>
+        <div class="grid" id="grid"></div>
+        <div class="rect" id="rect" style="display:none">
+          <div class="hd nw" data-h="nw"></div>
+          <div class="hd ne" data-h="ne"></div>
+          <div class="hd sw" data-h="sw"></div>
+          <div class="hd se" data-h="se"></div>
+        </div>
+      </div>
+      <!-- 转图条放在舞台「下面」，不在舞台里：九宫与罗盘会为它让出一行高度，
+           所以它永远压不到格子和星数上。位置固定居中，转的时候眼睛不用挪。 -->
+      <div class="rotBar" id="rotBar" hidden>
+        <button class="rb" id="rotBarToggle" title="收起／展开转图条">转图</button>
+        <button class="rb exp" id="rotBarM" title="逆时针 1°（也可按 ← 键）">−1°</button>
+        <input class="exp" type="range" id="rotBarS" min="-180" max="180" step="1" value="0" title="拖动粗调，−1°／+1° 精修">
+        <button class="rb exp" id="rotBarP" title="顺时针 1°（也可按 → 键）">+1°</button>
+        <span class="rbV exp" id="rotBarV">0°</span>
+        <button class="rb pri exp" id="rotBarAuto" title="按主墙线方向自动转正">摆正</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================ 右：逐宫 -->
+  <aside class="cards" id="cards"></aside>
+</main>
+
+<script>
+/*__ENGINE__*/
+</script>
+<script>
+/*__APP__*/
+</script>
+</body>
+</html>

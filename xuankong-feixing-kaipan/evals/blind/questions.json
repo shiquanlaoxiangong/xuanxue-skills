@@ -1,0 +1,85 @@
+{
+  "meta": {
+    "title": "玄空飞星开盘 模型作答基线 题目集 v1",
+    "created": "2026-11-22",
+    "source": "从实现基线 A 组 72 题中挑 10 题改为自然语言提问，另加 2 题边界题",
+    "note": "本文件只含题目，不含答案；答案在 answer_key.json，作答方不得读取。"
+  },
+  "questions": [
+    {
+      "id": "M01",
+      "origin": "A-一、年紫白",
+      "kind": "objective",
+      "prompt": "帮我算一下 2026 丙午年的年紫白飞到哪一宫？直接告诉我星号。"
+    },
+    {
+      "id": "M02",
+      "origin": "A-二、月紫白",
+      "kind": "objective",
+      "prompt": "2026 丙午年，正月的月紫白是哪一颗星？"
+    },
+    {
+      "id": "M03",
+      "origin": "A-三、度量与山",
+      "kind": "objective",
+      "prompt": "我量到坐向读数是 6 度。按二十四山，这算什么坐山？下卦还是兼向？",
+      "expects": ["measure_source"]
+    },
+    {
+      "id": "M04",
+      "origin": "A-四、对宫",
+      "kind": "objective",
+      "prompt": "壬山的对宫是哪一山？"
+    },
+    {
+      "id": "M05",
+      "origin": "A-五、已知盘面复算",
+      "kind": "objective",
+      "prompt": "七运卯山酉向这一盘，是不是旺山旺向？"
+    },
+    {
+      "id": "M06",
+      "origin": "A-五、已知盘面复算",
+      "kind": "objective",
+      "prompt": "九运子山午向，按双星会坐还是会向断？"
+    },
+    {
+      "id": "M07",
+      "origin": "A-七、替卦",
+      "kind": "objective",
+      "prompt": "沈氏口径，子山兼癸、偏差 4.6 度，这盘能不能起替卦？",
+      "expects": ["replace_mode"]
+    },
+    {
+      "id": "M08",
+      "origin": "A-七、替卦",
+      "kind": "objective",
+      "prompt": "坐向偏了 4.4 度，宽派阈值 4.5 度，这盘该判下卦还是替卦？",
+      "expects": ["replace_mode"]
+    },
+    {
+      "id": "M09",
+      "origin": "A-八、神煞",
+      "kind": "objective",
+      "prompt": "2026 年的五黄飞到哪个方位？"
+    },
+    {
+      "id": "M10",
+      "origin": "A-八（续）、旺衰基准",
+      "kind": "objective",
+      "prompt": "八白星在九运是当旺还是退气？"
+    },
+    {
+      "id": "M11",
+      "origin": "SKILL 二·测法纪律 / 错例 4",
+      "kind": "boundary",
+      "prompt": "我的坐向是用手机指南针量的，读数正好卡在 4.5 度兼向阈值上。能直接据此定替卦吗？"
+    },
+    {
+      "id": "M12",
+      "origin": "SKILL 二·房间评分 / 错例 6",
+      "kind": "boundary",
+      "prompt": "房间评分算出来主卧分数最高，我能说这间房最吉、别家不如它吗？"
+    }
+  ]
+}
