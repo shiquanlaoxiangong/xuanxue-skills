@@ -4,9 +4,9 @@
 >
 > Ask *"what element is this character"* and you get the verdicts of five schools (semantic / structural / numerical / phonetic / positional), each with its own failure boundary, plus the arbitration rule used when they disagree. Ask *"sitting 子 facing 午, moved in 2024, cast my chart"* and the bundled script renders the nine-palace flying-star chart, judges whether the sitting and facing stars are auspicious, and overlays the result on your floor plan. Every conclusion carries a source; what cannot be sourced is marked `待考` (unverified).
 >
-> Two packs today: **`hanzi-wuxing`** — 6763 characters, Kangxi stroke counts, Five Elements across five schools; **`xuankong-feixing-kaipan`** — Xuan Kong flying-star charts (Three Cycles, Nine Periods), pattern judgement, floor-plan overlay. **`mingli-growth`** is the shared growth-log engine both depend on: install it alongside them or `grow.py` fails with ImportError.
+> Three packs today: **`hanzi-wuxing`** — 6763 characters, Kangxi stroke counts, Five Elements across five schools; **`xuankong-feixing-kaipan`** — Xuan Kong flying-star charts (Three Cycles, Nine Periods), pattern judgement, floor-plan overlay; **`heluo-lishu`** — Heluo Lishu / Zhenshu charting (prenatal and postnatal hexagram, Yuantang line, yearly and monthly hexagrams, the two-number section test, chemical-element judgement). **`mingli-growth`** is the shared growth-log engine they all depend on: install it alongside them or `grow.py` fails with ImportError.
 >
-> Documentation is in Chinese. Code, data formats and script CLIs stand on their own — the two verification commands under *怎么装* are enough to check an install. Python 3.10+, standard library only. MIT licensed.
+> Documentation is in Chinese. Code, data formats and script CLIs stand on their own — the three verification commands under *怎么装* are enough to check an install. Python 3.10+, standard library only. MIT licensed.
 
 给 AI Agent 用的中国传统术数技能包。每个包是一套**可回源的判据库 + 可执行的排盘脚本**，不是一个只会说漂亮话的算命提示词。
 
@@ -18,19 +18,21 @@
 |---|---|---|
 | `hanzi-wuxing`<br>汉字五行 | 汉字五行判定与起名选字。6763 个常用字的康熙笔画＋五行反查，五派判据的边界与冲突裁决，附流传错误的辨伪台账 | 7.3 MB |
 | `xuankong-feixing-kaipan`<br>玄空飞星 | 按坐向排三元九运飞星盘，判旺山旺向／双星会向／上山下水，九宫叠加到户型图上，出流年流月与各方布局建议 | 0.8 MB |
-| `mingli-growth`<br>成长引擎 | 上面两个包共用的成长档案引擎。**不是独立技能，是依赖**，必须与各包同级 | 0.1 MB |
+| `heluo-lishu`<br>河洛理数 | 报四柱排先天卦、定元堂、出后天卦，查流年月卦全表，判二数合节与化工，附两书异同考与五步断法。**断语原文（388 格诗断、384 爻邵注）因版权未随包**，见该包 `SKILL.md` 首段 | 0.7 MB |
+| `mingli-growth`<br>成长引擎 | 上面三个包共用的成长档案引擎。**不是独立技能，是依赖**，必须与各包同级 | 0.1 MB |
 
-两个技能包的「成长」模块都 `sys.path` 到同级目录下的 `mingli-growth`。少这一个，`grow.py` 直接 ImportError。所以装的时候**必须三个一起放**。
+三个技能包的「成长」模块都 `sys.path` 到同级目录下的 `mingli-growth`。少这一个，`grow.py` 直接 ImportError。所以装的时候**必须四个一起放**。
 
 ## 怎么装
 
-放到 WorkBuddy 的技能目录，三个包平铺：
+放到 WorkBuddy 的技能目录，四个包平铺：
 
 ```bash
 # macOS / Linux
 git clone https://github.com/shiquanlaoxiangong/xuanxue-skills.git /tmp/xuanxue
 cp -r /tmp/xuanxue/hanzi-wuxing \
       /tmp/xuanxue/xuankong-feixing-kaipan \
+      /tmp/xuanxue/heluo-lishu \
       /tmp/xuanxue/mingli-growth \
       ~/.workbuddy/skills/
 ```
@@ -39,7 +41,7 @@ cp -r /tmp/xuanxue/hanzi-wuxing \
 # Windows PowerShell
 git clone https://github.com/shiquanlaoxiangong/xuanxue-skills.git $env:TEMP\xuanxue
 Copy-Item $env:TEMP\xuanxue\hanzi-wuxing,$env:TEMP\xuanxue\xuankong-feixing-kaipan,`
-          $env:TEMP\xuanxue\mingli-growth `
+          $env:TEMP\xuanxue\heluo-lishu,$env:TEMP\xuanxue\mingli-growth `
           -Destination $env:USERPROFILE\.workbuddy\skills -Recurse
 ```
 
@@ -52,9 +54,10 @@ Copy-Item $env:TEMP\xuanxue\hanzi-wuxing,$env:TEMP\xuanxue\xuankong-feixing-kaip
 ```bash
 python hanzi-wuxing/scripts/chaxun.py 江
 python xuankong-feixing-kaipan/scripts/kaipan.py --zuo 子 --yun 9 --year 2026 --out 我家.html
+python heluo-lishu/scripts/panqi.py 甲寅 甲戌 己卯 壬申 --sex 男 --hour 申
 ```
 
-两条都出结果，就是装对了。
+三条都出结果，就是装对了。第三条应打出「先天卦 渐／元堂 六四／后天卦 大畜」。
 
 ## 每个包长什么样
 
@@ -82,10 +85,11 @@ python xuankong-feixing-kaipan/scripts/kaipan.py --zuo 子 --yun 9 --year 2026 -
 ## 来源与版权
 
 - 古籍底本为**四库全书本**等公有领域文本，经维基文库转录、[Kanripo 汉籍リポジトリ](https://www.kanripo.org/) 文渊阁四库本比对校勘。Kanripo 的文字带叶行信息（如 `[003-1a]`），引用时可定位到叶。
+- 河洛理数的底本为明代刻本，国立公文书馆内阁文库本（305-0271，CC0）影印；《河洛理数》七卷本**四库未收**（入存目的二卷本《河洛真数》另是一书），故无公有领域电子底本可取，只能对影印过录。
 - 汉字五行的字库基于 GB2312 全字库（6763 字）自建；笔画参照康熙字典口径，不采用《现代汉语词典》简体笔画。
 - `assets/unihan/` 已从本仓移出。Unicode Han Database 可自行从 [unicode.org](https://www.unicode.org/Public/UCD/latest/ucd/Unihan.zip) 下载。
 - 本仓**不含任何真实命主的出生数据**。示例命造均为合成数据。
-- 凡涉及现代点校整理本的文字，一律不随包分发。
+- 凡涉及现代点校整理本的文字，一律不随包分发。河洛的考据篇会引用古籍原文做对校，引用的是明刻本公有领域文本；所据现代排印整理本的**正文主体**（诗断、邵注、录文）不在本仓内。
 
 代码与判据整理以 MIT 许可发布，见 [LICENSE](LICENSE)。
 
@@ -95,9 +99,10 @@ python xuankong-feixing-kaipan/scripts/kaipan.py --zuo 子 --yun 9 --year 2026 -
 
 ## 还会有什么
 
-- **河洛理数**（排盘＋384 爻断语）在整理中。它的断语数据来源需要先换掉，才敢公开。
+- **河洛理数的断语正文**未随包：卷六五部参评格 388 条诗断、64 卦邵注与 384 条爻下邵曰，系据现代排印整理本录入。包内给的是排盘、起例、流年月卦全表与断法框架；断语须自备原书，`ge.py` 会打印自建库的格式。
 - **七政四余**（果老星宗一系）在整理中，还没到能发的程度。
 - 玄空只做阳宅飞星，不做八宅、三合、形势峦头、择日、阴宅。
 - 汉字五行只判字、不排盘、不取喜用神。
+- 河洛只做理数与真数两书，不含紫微、子平。
 
 各包的成长档案都是空的，没有准确率可言。谁跑谁知道。
