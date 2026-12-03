@@ -16,7 +16,7 @@
 
 ## 怎么装
 
-放到 WorkBuddy 的技能目录，三个包平铺。把下面的 `shiquanlaoxiangong` 换成你的 GitHub 用户名：
+放到 WorkBuddy 的技能目录，三个包平铺：
 
 ```bash
 # macOS / Linux
