@@ -22,7 +22,7 @@
 | `guji-ocr`<br>古籍竖排 OCR | 竖排繁体古籍（刻本、石印、排印、手机翻拍）的 OCR、校核、排版与断句标点。按版面几何定列、字格周期切字、逐字拼行识别，产出带字级置信度的逐列文本、疑字清单与按书专名表归正 | 0.3 MB |
 | `mingli-growth`<br>成长引擎 | 上面三个包共用的成长档案引擎。**不是独立技能，是依赖**，必须与各包同级 | 0.1 MB |
 
-三个技能包的「成长」模块都 `sys.path` 到同级目录下的 `mingli-growth`。少这一个，`grow.py` 直接 ImportError。所以装的时候**必须四个一起放**。`guji-ocr` 不依赖 `mingli-growth`，可单独装。
+三个技能包的「成长」模块都 `sys.path` 到同级目录下的 `mingli-growth`。少这一个，`grow.py` 直接 ImportError。所以装的时候**必须四个一起放**。`guji-ocr` 不依赖 `mingli-growth`，可单独装。它另有独立仓库 [shiquanlaoxiangong/guji-ocr](https://github.com/shiquanlaoxiangong/guji-ocr)（独立主页与发布点，本仓内保留一份同内容副本）。
 
 ## 怎么装
 
