@@ -1,6 +1,0 @@
-# 断句标点层的可选依赖（装进独立 venv，基础 OCR 不需要）
-# 繁体转简体（排版读本 --simplify）用 opencc；模型标点用 torch + transformers
-opencc-python-reimplemented>=0.1.7
-torch>=2.6,<3
-transformers>=4.46
-safetensors
