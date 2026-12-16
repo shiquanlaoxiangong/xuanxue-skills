@@ -1,0 +1,4127 @@
+{
+ "version": "1.0",
+ "stats": {
+  "clean_books": 9,
+  "clean_chars": 478565,
+  "ocr_books": 14,
+  "ocr_chars": 335401,
+  "terms": 456,
+  "terms_verified": 371,
+  "variants": 48,
+  "P1": 2,
+  "P2": 0,
+  "P3": 46,
+  "rejected": {
+   "闸一 错形字不低频": 270,
+   "闸三 框架不合": 80,
+   "闸二 散布过广": 20,
+   "本身是术语": 14
+  }
+ },
+ "terms": {
+  "干支": {
+   "cat": "干支历法",
+   "scope": "classic",
+   "hits_ocr": 59,
+   "hits_clean": 394,
+   "simple": "干支",
+   "alias": "干支",
+   "src": "builtin"
+  },
+  "天干": {
+   "cat": "干支历法",
+   "scope": "classic",
+   "hits_ocr": 60,
+   "hits_clean": 1101,
+   "simple": "天干",
+   "alias": "天干",
+   "src": "builtin"
+  },
+  "地支": {
+   "cat": "干支历法",
+   "scope": "classic",
+   "hits_ocr": 87,
+   "hits_clean": 1175,
+   "simple": "地支",
+   "alias": "地支",
+   "src": "builtin"
+  },
+  "干合": {
+   "cat": "干支历法",
+   "scope": "classic",
+   "hits_ocr": 28,
+   "hits_clean": 12,
+   "simple": "干合",
+   "alias": "干合",
+   "src": "builtin"
+  },
+  "支合": {
+   "cat": "干支历法",
+   "scope": "classic",
+   "hits_ocr": 18,
+   "hits_clean": 27,
+   "simple": "支合",
+   "alias": "支合",
+   "src": "builtin"
+  },
+  "天干地支": {
+   "cat": "干支历法",
+   "scope": "classic",
+   "hits_ocr": 4,
+   "hits_clean": 48,
+   "simple": "天干地支",
+   "alias": "天干地支",
+   "src": "builtin"
+  },
+  "干支雙合": {
+   "cat": "干支历法",
+   "scope": "classic",
+   "hits_ocr": 1,
+   "hits_clean": 17,
+   "simple": "干支双合",
+   "alias": "干支双合",
+   "src": "corpus"
+  },
+  "干支雙衝": {
+   "cat": "干支历法",
+   "scope": "classic",
+   "hits_ocr": 0,
+   "hits_clean": 17,
+   "simple": "干支双冲",
+   "alias": "干支双冲",
+   "src": "corpus"
+  },
+  "四柱": {
+   "cat": "干支历法",
+   "scope": "classic",
+   "hits_ocr": 204,
+   "hits_clean": 802,
+   "simple": "四柱",
+   "alias": "四柱",
+   "src": "builtin"
+  },
+  "年柱": {
+   "cat": "干支历法",
+   "scope": "modern",
+   "hits_ocr": 13,
+   "hits_clean": 142,
+   "simple": "年柱",
+   "alias": "年柱",
+   "src": "builtin"
+  },
+  "月柱": {
+   "cat": "干支历法",
+   "scope": "modern",
+   "hits_ocr": 1,
+   "hits_clean": 165,
+   "simple": "月柱",
+   "alias": "月柱",
+   "src": "builtin"
+  },
+  "日柱": {
+   "cat": "干支历法",
+   "scope": "modern",
+   "hits_ocr": 0,
+   "hits_clean": 79,
+   "simple": "日柱",
+   "alias": "日柱",
+   "src": "builtin"
+  },
+  "時柱": {
+   "cat": "干支历法",
+   "scope": "classic",
+   "hits_ocr": 7,
+   "hits_clean": 157,
+   "simple": "时柱",
+   "alias": "时柱",
+   "src": "corpus"
+  },
+  "日主": {
+   "cat": "干支历法",
+   "scope": "classic",
+   "hits_ocr": 46,
+   "hits_clean": 1270,
+   "simple": "日主",
+   "alias": "日主",
+   "src": "builtin"
+  },
+  "日元": {
+   "cat": "干支历法",
+   "scope": "classic",
+   "hits_ocr": 4,
+   "hits_clean": 46,
+   "simple": "日元",
+   "alias": "日元",
+   "src": "builtin"
+  },
+  "月令": {
+   "cat": "干支历法",
+   "scope": "classic",
+   "hits_ocr": 16,
+   "hits_clean": 107,
+   "simple": "月令",
+   "alias": "月令",
+   "src": "builtin"
+  },
+  "月建": {
+   "cat": "干支历法",
+   "scope": "classic",
+   "hits_ocr": 69,
+   "hits_clean": 26,
+   "simple": "月建",
+   "alias": "月建",
+   "src": "builtin"
+  },
+  "大運": {
+   "cat": "干支历法",
+   "scope": "classic",
+   "hits_ocr": 168,
+   "hits_clean": 764,
+   "simple": "大运",
+   "alias": "大运",
+   "src": "corpus"
+  },
+  "小運": {
+   "cat": "干支历法",
+   "scope": "classic",
+   "hits_ocr": 126,
+   "hits_clean": 23,
+   "simple": "小运",
+   "alias": "小运",
+   "src": "corpus"
+  },
+  "流年": {
+   "cat": "干支历法",
+   "scope": "classic",
+   "hits_ocr": 55,
+   "hits_clean": 483,
+   "simple": "流年",
+   "alias": "流年",
+   "src": "builtin"
+  },
+  "歲運": {
+   "cat": "干支历法",
+   "scope": "classic",
+   "hits_ocr": 72,
+   "hits_clean": 176,
+   "simple": "岁运",
+   "alias": "岁运",
+   "src": "corpus"
+  },
+  "行運": {
+   "cat": "干支历法",
+   "scope": "classic",
+   "hits_ocr": 78,
+   "hits_clean": 46,
+   "simple": "行运",
+   "alias": "行运",
+   "src": "corpus"
+  },
+  "交運": {
+   "cat": "干支历法",
+   "scope": "classic",
+   "hits_ocr": 1,
+   "hits_clean": 3,
+   "simple": "交运",
+   "alias": "交运",
+   "src": "corpus"
+  },
+  "行年": {
+   "cat": "干支历法",
+   "scope": "classic",
+   "hits_ocr": 95,
+   "hits_clean": 5,
+   "simple": "行年",
+   "alias": "行年",
+   "src": "builtin"
+  },
+  "太歲": {
+   "cat": "干支历法",
+   "scope": "classic",
+   "hits_ocr": 194,
+   "hits_clean": 76,
+   "simple": "太岁",
+   "alias": "太岁",
+   "src": "corpus"
+  },
+  "節氣": {
+   "cat": "干支历法",
+   "scope": "classic",
+   "hits_ocr": 28,
+   "hits_clean": 29,
+   "simple": "节气",
+   "alias": "节气",
+   "src": "corpus"
+  },
+  "中氣": {
+   "cat": "干支历法",
+   "scope": "classic",
+   "hits_ocr": 12,
+   "hits_clean": 6,
+   "simple": "中气",
+   "alias": "中气",
+   "src": "corpus"
+  },
+  "旬空": {
+   "cat": "干支历法",
+   "scope": "classic",
+   "hits_ocr": 0,
+   "hits_clean": 5,
+   "simple": "旬空",
+   "alias": "旬空",
+   "src": "builtin"
+  },
+  "空亡": {
+   "cat": "干支历法",
+   "scope": "classic",
+   "hits_ocr": 333,
+   "hits_clean": 245,
+   "simple": "空亡",
+   "alias": "空亡",
+   "src": "builtin"
+  },
+  "胎元": {
+   "cat": "干支历法",
+   "scope": "classic",
+   "hits_ocr": 19,
+   "hits_clean": 22,
+   "simple": "胎元",
+   "alias": "胎元",
+   "src": "builtin"
+  },
+  "命宮": {
+   "cat": "干支历法",
+   "scope": "classic",
+   "hits_ocr": 174,
+   "hits_clean": 14,
+   "simple": "命宫",
+   "alias": "命宫",
+   "src": "corpus"
+  },
+  "身宮": {
+   "cat": "干支历法",
+   "scope": "classic",
+   "hits_ocr": 10,
+   "hits_clean": 0,
+   "simple": "身宫",
+   "alias": "身宫",
+   "src": "corpus"
+  },
+  "納音": {
+   "cat": "干支历法",
+   "scope": "classic",
+   "hits_ocr": 290,
+   "hits_clean": 214,
+   "simple": "纳音",
+   "alias": "纳音",
+   "src": "corpus"
+  },
+  "三元": {
+   "cat": "干支历法",
+   "scope": "classic",
+   "hits_ocr": 94,
+   "hits_clean": 26,
+   "simple": "三元",
+   "alias": "三元",
+   "src": "builtin"
+  },
+  "三命": {
+   "cat": "干支历法",
+   "scope": "classic",
+   "hits_ocr": 196,
+   "hits_clean": 86,
+   "simple": "三命",
+   "alias": "三命",
+   "src": "builtin"
+  },
+  "祿命身": {
+   "cat": "干支历法",
+   "scope": "classic",
+   "hits_ocr": 23,
+   "hits_clean": 2,
+   "simple": "禄命身",
+   "alias": "禄命身",
+   "src": "corpus"
+  },
+  "支藏天干": {
+   "cat": "干支历法",
+   "scope": "classic",
+   "hits_ocr": 0,
+   "hits_clean": 77,
+   "simple": "支藏天干",
+   "alias": "支藏天干",
+   "src": "builtin"
+  },
+  "天透地藏": {
+   "cat": "干支历法",
+   "scope": "classic",
+   "hits_ocr": 0,
+   "hits_clean": 59,
+   "simple": "天透地藏",
+   "alias": "天透地藏",
+   "src": "builtin"
+  },
+  "人元": {
+   "cat": "干支历法",
+   "scope": "classic",
+   "hits_ocr": 31,
+   "hits_clean": 4,
+   "simple": "人元",
+   "alias": "人元",
+   "src": "builtin"
+  },
+  "天元": {
+   "cat": "干支历法",
+   "scope": "classic",
+   "hits_ocr": 119,
+   "hits_clean": 24,
+   "simple": "天元",
+   "alias": "天元",
+   "src": "builtin"
+  },
+  "地元": {
+   "cat": "干支历法",
+   "scope": "classic",
+   "hits_ocr": 11,
+   "hits_clean": 2,
+   "simple": "地元",
+   "alias": "地元",
+   "src": "builtin"
+  },
+  "透出": {
+   "cat": "干支历法",
+   "scope": "classic",
+   "hits_ocr": 0,
+   "hits_clean": 106,
+   "simple": "透出",
+   "alias": "透出",
+   "src": "builtin"
+  },
+  "通根": {
+   "cat": "干支历法",
+   "scope": "classic",
+   "hits_ocr": 0,
+   "hits_clean": 98,
+   "simple": "通根",
+   "alias": "通根",
+   "src": "builtin"
+  },
+  "得令": {
+   "cat": "干支历法",
+   "scope": "classic",
+   "hits_ocr": 19,
+   "hits_clean": 55,
+   "simple": "得令",
+   "alias": "得令",
+   "src": "builtin"
+  },
+  "失令": {
+   "cat": "干支历法",
+   "scope": "classic",
+   "hits_ocr": 3,
+   "hits_clean": 8,
+   "simple": "失令",
+   "alias": "失令",
+   "src": "builtin"
+  },
+  "有根": {
+   "cat": "干支历法",
+   "scope": "classic",
+   "hits_ocr": 3,
+   "hits_clean": 65,
+   "simple": "有根",
+   "alias": "有根",
+   "src": "builtin"
+  },
+  "無根": {
+   "cat": "干支历法",
+   "scope": "classic",
+   "hits_ocr": 6,
+   "hits_clean": 142,
+   "simple": "无根",
+   "alias": "无根",
+   "src": "corpus"
+  },
+  "月日時胎": {
+   "cat": "干支历法",
+   "scope": "classic",
+   "hits_ocr": 17,
+   "hits_clean": 0,
+   "simple": "月日时胎",
+   "alias": "月日时胎",
+   "src": "corpus"
+  },
+  "比肩": {
+   "cat": "十神",
+   "scope": "classic",
+   "hits_ocr": 8,
+   "hits_clean": 396,
+   "simple": "比肩",
+   "alias": "比肩",
+   "src": "builtin"
+  },
+  "劫財": {
+   "cat": "十神",
+   "scope": "classic",
+   "hits_ocr": 5,
+   "hits_clean": 377,
+   "simple": "劫财",
+   "alias": "劫财",
+   "src": "corpus"
+  },
+  "食神": {
+   "cat": "十神",
+   "scope": "classic",
+   "hits_ocr": 69,
+   "hits_clean": 544,
+   "simple": "食神",
+   "alias": "食神",
+   "src": "builtin"
+  },
+  "傷官": {
+   "cat": "十神",
+   "scope": "classic",
+   "hits_ocr": 4,
+   "hits_clean": 746,
+   "simple": "伤官",
+   "alias": "伤官",
+   "src": "corpus"
+  },
+  "偏財": {
+   "cat": "十神",
+   "scope": "classic",
+   "hits_ocr": 2,
+   "hits_clean": 403,
+   "simple": "偏财",
+   "alias": "偏财",
+   "src": "corpus"
+  },
+  "正財": {
+   "cat": "十神",
+   "scope": "classic",
+   "hits_ocr": 4,
+   "hits_clean": 267,
+   "simple": "正财",
+   "alias": "正财",
+   "src": "corpus"
+  },
+  "七殺": {
+   "cat": "十神",
+   "scope": "classic",
+   "hits_ocr": 15,
+   "hits_clean": 735,
+   "simple": "七杀",
+   "alias": "七杀",
+   "src": "corpus"
+  },
+  "正官": {
+   "cat": "十神",
+   "scope": "classic",
+   "hits_ocr": 21,
+   "hits_clean": 642,
+   "simple": "正官",
+   "alias": "正官",
+   "src": "builtin"
+  },
+  "偏印": {
+   "cat": "十神",
+   "scope": "classic",
+   "hits_ocr": 10,
+   "hits_clean": 468,
+   "simple": "偏印",
+   "alias": "偏印",
+   "src": "builtin"
+  },
+  "正印": {
+   "cat": "十神",
+   "scope": "classic",
+   "hits_ocr": 60,
+   "hits_clean": 316,
+   "simple": "正印",
+   "alias": "正印",
+   "src": "builtin"
+  },
+  "官殺": {
+   "cat": "十神",
+   "scope": "classic",
+   "hits_ocr": 2,
+   "hits_clean": 436,
+   "simple": "官杀",
+   "alias": "官杀",
+   "src": "corpus"
+  },
+  "財星": {
+   "cat": "十神",
+   "scope": "classic",
+   "hits_ocr": 4,
+   "hits_clean": 183,
+   "simple": "财星",
+   "alias": "财星",
+   "src": "corpus"
+  },
+  "印綬": {
+   "cat": "十神",
+   "scope": "classic",
+   "hits_ocr": 25,
+   "hits_clean": 44,
+   "simple": "印绶",
+   "alias": "印绶",
+   "src": "corpus"
+  },
+  "食傷": {
+   "cat": "十神",
+   "scope": "classic",
+   "hits_ocr": 1,
+   "hits_clean": 318,
+   "simple": "食伤",
+   "alias": "食伤",
+   "src": "corpus"
+  },
+  "比劫": {
+   "cat": "十神",
+   "scope": "classic",
+   "hits_ocr": 0,
+   "hits_clean": 340,
+   "simple": "比劫",
+   "alias": "比劫",
+   "src": "builtin"
+  },
+  "殺印": {
+   "cat": "十神",
+   "scope": "classic",
+   "hits_ocr": 2,
+   "hits_clean": 100,
+   "simple": "杀印",
+   "alias": "杀印",
+   "src": "corpus"
+  },
+  "官印": {
+   "cat": "十神",
+   "scope": "classic",
+   "hits_ocr": 51,
+   "hits_clean": 115,
+   "simple": "官印",
+   "alias": "官印",
+   "src": "builtin"
+  },
+  "財官": {
+   "cat": "十神",
+   "scope": "classic",
+   "hits_ocr": 5,
+   "hits_clean": 316,
+   "simple": "财官",
+   "alias": "财官",
+   "src": "corpus"
+  },
+  "相生": {
+   "cat": "十神",
+   "scope": "classic",
+   "hits_ocr": 96,
+   "hits_clean": 158,
+   "simple": "相生",
+   "alias": "相生",
+   "src": "builtin"
+  },
+  "相剋": {
+   "cat": "十神",
+   "scope": "classic",
+   "hits_ocr": 48,
+   "hits_clean": 46,
+   "simple": "相克",
+   "alias": "相克",
+   "src": "corpus"
+  },
+  "相刑": {
+   "cat": "十神",
+   "scope": "classic",
+   "hits_ocr": 29,
+   "hits_clean": 10,
+   "simple": "相刑",
+   "alias": "相刑",
+   "src": "builtin"
+  },
+  "相害": {
+   "cat": "十神",
+   "scope": "classic",
+   "hits_ocr": 22,
+   "hits_clean": 3,
+   "simple": "相害",
+   "alias": "相害",
+   "src": "builtin"
+  },
+  "相沖": {
+   "cat": "十神",
+   "scope": "classic",
+   "hits_ocr": 0,
+   "hits_clean": 19,
+   "simple": "相冲",
+   "alias": "相冲",
+   "src": "corpus"
+  },
+  "相合": {
+   "cat": "十神",
+   "scope": "classic",
+   "hits_ocr": 28,
+   "hits_clean": 22,
+   "simple": "相合",
+   "alias": "相合",
+   "src": "builtin"
+  },
+  "相制": {
+   "cat": "十神",
+   "scope": "classic",
+   "hits_ocr": 10,
+   "hits_clean": 23,
+   "simple": "相制",
+   "alias": "相制",
+   "src": "builtin"
+  },
+  "相盜": {
+   "cat": "十神",
+   "scope": "classic",
+   "hits_ocr": 0,
+   "hits_clean": 0,
+   "simple": "相盗",
+   "alias": "相盗",
+   "src": "corpus"
+  },
+  "正官七殺": {
+   "cat": "十神",
+   "scope": "classic",
+   "hits_ocr": 0,
+   "hits_clean": 80,
+   "simple": "正官七杀",
+   "alias": "正官七杀",
+   "src": "corpus"
+  },
+  "正印偏印": {
+   "cat": "十神",
+   "scope": "classic",
+   "hits_ocr": 1,
+   "hits_clean": 26,
+   "simple": "正印偏印",
+   "alias": "正印偏印",
+   "src": "builtin"
+  },
+  "正財偏財": {
+   "cat": "十神",
+   "scope": "classic",
+   "hits_ocr": 0,
+   "hits_clean": 33,
+   "simple": "正财偏财",
+   "alias": "正财偏财",
+   "src": "corpus"
+  },
+  "食神傷官": {
+   "cat": "十神",
+   "scope": "classic",
+   "hits_ocr": 0,
+   "hits_clean": 54,
+   "simple": "食神伤官",
+   "alias": "食神伤官",
+   "src": "corpus"
+  },
+  "比肩劫財": {
+   "cat": "十神",
+   "scope": "classic",
+   "hits_ocr": 0,
+   "hits_clean": 75,
+   "simple": "比肩劫财",
+   "alias": "比肩劫财",
+   "src": "corpus"
+  },
+  "官殺混雜": {
+   "cat": "十神",
+   "scope": "classic",
+   "hits_ocr": 0,
+   "hits_clean": 104,
+   "simple": "官杀混杂",
+   "alias": "官杀混杂",
+   "src": "corpus"
+  },
+  "比劫祿刃": {
+   "cat": "十神",
+   "scope": "classic",
+   "hits_ocr": 0,
+   "hits_clean": 20,
+   "simple": "比劫禄刃",
+   "alias": "比劫禄刃",
+   "src": "corpus"
+  },
+  "食傷生財": {
+   "cat": "十神",
+   "scope": "classic",
+   "hits_ocr": 0,
+   "hits_clean": 38,
+   "simple": "食伤生财",
+   "alias": "食伤生财",
+   "src": "corpus"
+  },
+  "傷官生財": {
+   "cat": "十神",
+   "scope": "classic",
+   "hits_ocr": 0,
+   "hits_clean": 46,
+   "simple": "伤官生财",
+   "alias": "伤官生财",
+   "src": "corpus"
+  },
+  "殺印相生": {
+   "cat": "十神",
+   "scope": "classic",
+   "hits_ocr": 0,
+   "hits_clean": 58,
+   "simple": "杀印相生",
+   "alias": "杀印相生",
+   "src": "corpus"
+  },
+  "傷官見官": {
+   "cat": "十神",
+   "scope": "classic",
+   "hits_ocr": 1,
+   "hits_clean": 40,
+   "simple": "伤官见官",
+   "alias": "伤官见官",
+   "src": "corpus"
+  },
+  "食神制殺": {
+   "cat": "十神",
+   "scope": "classic",
+   "hits_ocr": 0,
+   "hits_clean": 36,
+   "simple": "食神制杀",
+   "alias": "食神制杀",
+   "src": "corpus"
+  },
+  "傷官配印": {
+   "cat": "十神",
+   "scope": "classic",
+   "hits_ocr": 0,
+   "hits_clean": 13,
+   "simple": "伤官配印",
+   "alias": "伤官配印",
+   "src": "corpus"
+  },
+  "羊刃駕殺": {
+   "cat": "十神",
+   "scope": "classic",
+   "hits_ocr": 0,
+   "hits_clean": 24,
+   "simple": "羊刃驾杀",
+   "alias": "羊刃驾杀",
+   "src": "corpus"
+  },
+  "官印雙清": {
+   "cat": "十神",
+   "scope": "classic",
+   "hits_ocr": 0,
+   "hits_clean": 12,
+   "simple": "官印双清",
+   "alias": "官印双清",
+   "src": "corpus"
+  },
+  "自坐傷官": {
+   "cat": "十神",
+   "scope": "classic",
+   "hits_ocr": 0,
+   "hits_clean": 11,
+   "simple": "自坐伤官",
+   "alias": "自坐伤官",
+   "src": "corpus"
+  },
+  "格局": {
+   "cat": "格局",
+   "scope": "classic",
+   "hits_ocr": 50,
+   "hits_clean": 691,
+   "simple": "格局",
+   "alias": "格局",
+   "src": "builtin"
+  },
+  "正官格": {
+   "cat": "格局",
+   "scope": "classic",
+   "hits_ocr": 0,
+   "hits_clean": 129,
+   "simple": "正官格",
+   "alias": "正官格",
+   "src": "builtin"
+  },
+  "七殺格": {
+   "cat": "格局",
+   "scope": "classic",
+   "hits_ocr": 0,
+   "hits_clean": 111,
+   "simple": "七杀格",
+   "alias": "七杀格",
+   "src": "corpus"
+  },
+  "正財格": {
+   "cat": "格局",
+   "scope": "classic",
+   "hits_ocr": 0,
+   "hits_clean": 21,
+   "simple": "正财格",
+   "alias": "正财格",
+   "src": "corpus"
+  },
+  "偏財格": {
+   "cat": "格局",
+   "scope": "classic",
+   "hits_ocr": 0,
+   "hits_clean": 58,
+   "simple": "偏财格",
+   "alias": "偏财格",
+   "src": "corpus"
+  },
+  "食神格": {
+   "cat": "格局",
+   "scope": "classic",
+   "hits_ocr": 0,
+   "hits_clean": 75,
+   "simple": "食神格",
+   "alias": "食神格",
+   "src": "builtin"
+  },
+  "傷官格": {
+   "cat": "格局",
+   "scope": "classic",
+   "hits_ocr": 1,
+   "hits_clean": 109,
+   "simple": "伤官格",
+   "alias": "伤官格",
+   "src": "corpus"
+  },
+  "正印格": {
+   "cat": "格局",
+   "scope": "classic",
+   "hits_ocr": 0,
+   "hits_clean": 65,
+   "simple": "正印格",
+   "alias": "正印格",
+   "src": "builtin"
+  },
+  "偏印格": {
+   "cat": "格局",
+   "scope": "classic",
+   "hits_ocr": 0,
+   "hits_clean": 83,
+   "simple": "偏印格",
+   "alias": "偏印格",
+   "src": "builtin"
+  },
+  "建祿格": {
+   "cat": "格局",
+   "scope": "classic",
+   "hits_ocr": 0,
+   "hits_clean": 18,
+   "simple": "建禄格",
+   "alias": "建禄格",
+   "src": "corpus"
+  },
+  "羊刃格": {
+   "cat": "格局",
+   "scope": "classic",
+   "hits_ocr": 3,
+   "hits_clean": 67,
+   "simple": "羊刃格",
+   "alias": "羊刃格",
+   "src": "builtin"
+  },
+  "從格": {
+   "cat": "格局",
+   "scope": "classic",
+   "hits_ocr": 5,
+   "hits_clean": 13,
+   "simple": "从格",
+   "alias": "从格",
+   "src": "corpus"
+  },
+  "化格": {
+   "cat": "格局",
+   "scope": "classic",
+   "hits_ocr": 2,
+   "hits_clean": 0,
+   "simple": "化格",
+   "alias": "化格",
+   "src": "builtin"
+  },
+  "專旺格": {
+   "cat": "格局",
+   "scope": "classic",
+   "hits_ocr": 0,
+   "hits_clean": 0,
+   "simple": "专旺格",
+   "alias": "专旺格",
+   "src": "corpus"
+  },
+  "外格": {
+   "cat": "格局",
+   "scope": "classic",
+   "hits_ocr": 0,
+   "hits_clean": 3,
+   "simple": "外格",
+   "alias": "外格",
+   "src": "builtin"
+  },
+  "內格": {
+   "cat": "格局",
+   "scope": "classic",
+   "hits_ocr": 0,
+   "hits_clean": 0,
+   "simple": "内格",
+   "alias": "内格",
+   "src": "corpus"
+  },
+  "貴格": {
+   "cat": "格局",
+   "scope": "classic",
+   "hits_ocr": 79,
+   "hits_clean": 6,
+   "simple": "贵格",
+   "alias": "贵格",
+   "src": "corpus"
+  },
+  "賤格": {
+   "cat": "格局",
+   "scope": "classic",
+   "hits_ocr": 15,
+   "hits_clean": 2,
+   "simple": "贱格",
+   "alias": "贱格",
+   "src": "corpus"
+  },
+  "破格": {
+   "cat": "格局",
+   "scope": "classic",
+   "hits_ocr": 0,
+   "hits_clean": 26,
+   "simple": "破格",
+   "alias": "破格",
+   "src": "builtin"
+  },
+  "成格": {
+   "cat": "格局",
+   "scope": "classic",
+   "hits_ocr": 0,
+   "hits_clean": 103,
+   "simple": "成格",
+   "alias": "成格",
+   "src": "builtin"
+  },
+  "入格": {
+   "cat": "格局",
+   "scope": "classic",
+   "hits_ocr": 41,
+   "hits_clean": 20,
+   "simple": "入格",
+   "alias": "入格",
+   "src": "builtin"
+  },
+  "格局用神": {
+   "cat": "格局",
+   "scope": "modern",
+   "hits_ocr": 7,
+   "hits_clean": 35,
+   "simple": "格局用神",
+   "alias": "格局用神",
+   "src": "builtin"
+  },
+  "調候用神": {
+   "cat": "格局",
+   "scope": "classic",
+   "hits_ocr": 0,
+   "hits_clean": 191,
+   "simple": "调候用神",
+   "alias": "调候用神",
+   "src": "corpus"
+  },
+  "用神": {
+   "cat": "格局",
+   "scope": "classic",
+   "hits_ocr": 69,
+   "hits_clean": 526,
+   "simple": "用神",
+   "alias": "用神",
+   "src": "builtin"
+  },
+  "喜神": {
+   "cat": "格局",
+   "scope": "classic",
+   "hits_ocr": 26,
+   "hits_clean": 35,
+   "simple": "喜神",
+   "alias": "喜神",
+   "src": "builtin"
+  },
+  "忌神": {
+   "cat": "格局",
+   "scope": "classic",
+   "hits_ocr": 10,
+   "hits_clean": 43,
+   "simple": "忌神",
+   "alias": "忌神",
+   "src": "builtin"
+  },
+  "仇神": {
+   "cat": "格局",
+   "scope": "classic",
+   "hits_ocr": 0,
+   "hits_clean": 0,
+   "simple": "仇神",
+   "alias": "仇神",
+   "src": "builtin"
+  },
+  "閒神": {
+   "cat": "格局",
+   "scope": "classic",
+   "hits_ocr": 0,
+   "hits_clean": 4,
+   "simple": "闲神",
+   "alias": "闲神",
+   "src": "corpus"
+  },
+  "相神": {
+   "cat": "格局",
+   "scope": "classic",
+   "hits_ocr": 0,
+   "hits_clean": 0,
+   "simple": "相神",
+   "alias": "相神",
+   "src": "builtin"
+  },
+  "天乙貴人": {
+   "cat": "神煞",
+   "scope": "classic",
+   "hits_ocr": 22,
+   "hits_clean": 80,
+   "simple": "天乙贵人",
+   "alias": "天乙贵人",
+   "src": "corpus"
+  },
+  "天乙": {
+   "cat": "神煞",
+   "scope": "classic",
+   "hits_ocr": 135,
+   "hits_clean": 97,
+   "simple": "天乙",
+   "alias": "天乙",
+   "src": "builtin"
+  },
+  "天德": {
+   "cat": "神煞",
+   "scope": "classic",
+   "hits_ocr": 80,
+   "hits_clean": 50,
+   "simple": "天德",
+   "alias": "天德",
+   "src": "builtin"
+  },
+  "月德": {
+   "cat": "神煞",
+   "scope": "classic",
+   "hits_ocr": 54,
+   "hits_clean": 86,
+   "simple": "月德",
+   "alias": "月德",
+   "src": "builtin"
+  },
+  "天德貴人": {
+   "cat": "神煞",
+   "scope": "classic",
+   "hits_ocr": 0,
+   "hits_clean": 8,
+   "simple": "天德贵人",
+   "alias": "天德贵人",
+   "src": "corpus"
+  },
+  "月德貴人": {
+   "cat": "神煞",
+   "scope": "classic",
+   "hits_ocr": 2,
+   "hits_clean": 59,
+   "simple": "月德贵人",
+   "alias": "月德贵人",
+   "src": "corpus"
+  },
+  "天德合": {
+   "cat": "神煞",
+   "scope": "classic",
+   "hits_ocr": 5,
+   "hits_clean": 4,
+   "simple": "天德合",
+   "alias": "天德合",
+   "src": "builtin"
+  },
+  "月德合": {
+   "cat": "神煞",
+   "scope": "classic",
+   "hits_ocr": 6,
+   "hits_clean": 3,
+   "simple": "月德合",
+   "alias": "月德合",
+   "src": "builtin"
+  },
+  "天月德": {
+   "cat": "神煞",
+   "scope": "classic",
+   "hits_ocr": 14,
+   "hits_clean": 55,
+   "simple": "天月德",
+   "alias": "天月德",
+   "src": "builtin"
+  },
+  "天赦": {
+   "cat": "神煞",
+   "scope": "classic",
+   "hits_ocr": 5,
+   "hits_clean": 4,
+   "simple": "天赦",
+   "alias": "天赦",
+   "src": "builtin"
+  },
+  "天願": {
+   "cat": "神煞",
+   "scope": "classic",
+   "hits_ocr": 2,
+   "hits_clean": 2,
+   "simple": "天愿",
+   "alias": "天愿",
+   "src": "corpus"
+  },
+  "文昌": {
+   "cat": "神煞",
+   "scope": "classic",
+   "hits_ocr": 7,
+   "hits_clean": 14,
+   "simple": "文昌",
+   "alias": "文昌",
+   "src": "builtin"
+  },
+  "學堂": {
+   "cat": "神煞",
+   "scope": "classic",
+   "hits_ocr": 60,
+   "hits_clean": 2,
+   "simple": "学堂",
+   "alias": "学堂",
+   "src": "corpus"
+  },
+  "詞館": {
+   "cat": "神煞",
+   "scope": "classic",
+   "hits_ocr": 9,
+   "hits_clean": 1,
+   "simple": "词馆",
+   "alias": "词馆",
+   "src": "corpus"
+  },
+  "國印": {
+   "cat": "神煞",
+   "scope": "classic",
+   "hits_ocr": 9,
+   "hits_clean": 0,
+   "simple": "国印",
+   "alias": "国印",
+   "src": "corpus"
+  },
+  "金輿": {
+   "cat": "神煞",
+   "scope": "classic",
+   "hits_ocr": 6,
+   "hits_clean": 1,
+   "simple": "金舆",
+   "alias": "金舆",
+   "src": "corpus"
+  },
+  "將星": {
+   "cat": "神煞",
+   "scope": "classic",
+   "hits_ocr": 43,
+   "hits_clean": 11,
+   "simple": "将星",
+   "alias": "将星",
+   "src": "corpus"
+  },
+  "華蓋": {
+   "cat": "神煞",
+   "scope": "classic",
+   "hits_ocr": 40,
+   "hits_clean": 18,
+   "simple": "华盖",
+   "alias": "华盖",
+   "src": "corpus"
+  },
+  "驛馬": {
+   "cat": "神煞",
+   "scope": "classic",
+   "hits_ocr": 167,
+   "hits_clean": 140,
+   "simple": "驿马",
+   "alias": "驿马",
+   "src": "corpus"
+  },
+  "攀鞍": {
+   "cat": "神煞",
+   "scope": "classic",
+   "hits_ocr": 27,
+   "hits_clean": 1,
+   "simple": "攀鞍",
+   "alias": "攀鞍",
+   "src": "builtin"
+  },
+  "歲驛": {
+   "cat": "神煞",
+   "scope": "classic",
+   "hits_ocr": 0,
+   "hits_clean": 0,
+   "simple": "岁驿",
+   "alias": "岁驿",
+   "src": "corpus"
+  },
+  "劫煞": {
+   "cat": "神煞",
+   "scope": "classic",
+   "hits_ocr": 12,
+   "hits_clean": 125,
+   "simple": "劫煞",
+   "alias": "劫煞",
+   "src": "builtin"
+  },
+  "亡神": {
+   "cat": "神煞",
+   "scope": "classic",
+   "hits_ocr": 101,
+   "hits_clean": 105,
+   "simple": "亡神",
+   "alias": "亡神",
+   "src": "builtin"
+  },
+  "災煞": {
+   "cat": "神煞",
+   "scope": "classic",
+   "hits_ocr": 15,
+   "hits_clean": 11,
+   "simple": "灾煞",
+   "alias": "灾煞",
+   "src": "corpus"
+  },
+  "六厄": {
+   "cat": "神煞",
+   "scope": "classic",
+   "hits_ocr": 10,
+   "hits_clean": 0,
+   "simple": "六厄",
+   "alias": "六厄",
+   "src": "builtin"
+  },
+  "勾絞": {
+   "cat": "神煞",
+   "scope": "classic",
+   "hits_ocr": 26,
+   "hits_clean": 18,
+   "simple": "勾绞",
+   "alias": "勾绞",
+   "src": "corpus"
+  },
+  "指背": {
+   "cat": "神煞",
+   "scope": "classic",
+   "hits_ocr": 0,
+   "hits_clean": 0,
+   "simple": "指背",
+   "alias": "指背",
+   "src": "builtin"
+  },
+  "咸池": {
+   "cat": "神煞",
+   "scope": "classic",
+   "hits_ocr": 55,
+   "hits_clean": 36,
+   "simple": "咸池",
+   "alias": "咸池",
+   "src": "builtin"
+  },
+  "孤辰": {
+   "cat": "神煞",
+   "scope": "classic",
+   "hits_ocr": 53,
+   "hits_clean": 37,
+   "simple": "孤辰",
+   "alias": "孤辰",
+   "src": "builtin"
+  },
+  "寡宿": {
+   "cat": "神煞",
+   "scope": "classic",
+   "hits_ocr": 47,
+   "hits_clean": 25,
+   "simple": "寡宿",
+   "alias": "寡宿",
+   "src": "builtin"
+  },
+  "紅鸞": {
+   "cat": "神煞",
+   "scope": "classic",
+   "hits_ocr": 3,
+   "hits_clean": 2,
+   "simple": "红鸾",
+   "alias": "红鸾",
+   "src": "corpus"
+  },
+  "天喜": {
+   "cat": "神煞",
+   "scope": "classic",
+   "hits_ocr": 10,
+   "hits_clean": 5,
+   "simple": "天喜",
+   "alias": "天喜",
+   "src": "builtin"
+  },
+  "元辰": {
+   "cat": "神煞",
+   "scope": "classic",
+   "hits_ocr": 113,
+   "hits_clean": 75,
+   "simple": "元辰",
+   "alias": "元辰",
+   "src": "builtin"
+  },
+  "大耗": {
+   "cat": "神煞",
+   "scope": "classic",
+   "hits_ocr": 51,
+   "hits_clean": 37,
+   "simple": "大耗",
+   "alias": "大耗",
+   "src": "builtin"
+  },
+  "小耗": {
+   "cat": "神煞",
+   "scope": "classic",
+   "hits_ocr": 19,
+   "hits_clean": 8,
+   "simple": "小耗",
+   "alias": "小耗",
+   "src": "builtin"
+  },
+  "官符": {
+   "cat": "神煞",
+   "scope": "classic",
+   "hits_ocr": 86,
+   "hits_clean": 56,
+   "simple": "官符",
+   "alias": "官符",
+   "src": "builtin"
+  },
+  "白虎": {
+   "cat": "神煞",
+   "scope": "classic",
+   "hits_ocr": 57,
+   "hits_clean": 42,
+   "simple": "白虎",
+   "alias": "白虎",
+   "src": "builtin"
+  },
+  "喪門": {
+   "cat": "神煞",
+   "scope": "classic",
+   "hits_ocr": 32,
+   "hits_clean": 11,
+   "simple": "丧门",
+   "alias": "丧门",
+   "src": "corpus"
+  },
+  "弔客": {
+   "cat": "神煞",
+   "scope": "classic",
+   "hits_ocr": 8,
+   "hits_clean": 12,
+   "simple": "吊客",
+   "alias": "吊客",
+   "src": "corpus"
+  },
+  "披麻": {
+   "cat": "神煞",
+   "scope": "classic",
+   "hits_ocr": 0,
+   "hits_clean": 0,
+   "simple": "披麻",
+   "alias": "披麻",
+   "src": "builtin"
+  },
+  "羊刃": {
+   "cat": "神煞",
+   "scope": "classic",
+   "hits_ocr": 133,
+   "hits_clean": 428,
+   "simple": "羊刃",
+   "alias": "羊刃",
+   "src": "builtin"
+  },
+  "飛刃": {
+   "cat": "神煞",
+   "scope": "classic",
+   "hits_ocr": 10,
+   "hits_clean": 4,
+   "simple": "飞刃",
+   "alias": "飞刃",
+   "src": "corpus"
+  },
+  "陽刃": {
+   "cat": "神煞",
+   "scope": "classic",
+   "hits_ocr": 16,
+   "hits_clean": 2,
+   "simple": "阳刃",
+   "alias": "阳刃",
+   "src": "corpus"
+  },
+  "祿神": {
+   "cat": "神煞",
+   "scope": "classic",
+   "hits_ocr": 3,
+   "hits_clean": 0,
+   "simple": "禄神",
+   "alias": "禄神",
+   "src": "corpus"
+  },
+  "建祿": {
+   "cat": "神煞",
+   "scope": "classic",
+   "hits_ocr": 49,
+   "hits_clean": 60,
+   "simple": "建禄",
+   "alias": "建禄",
+   "src": "corpus"
+  },
+  "天醫": {
+   "cat": "神煞",
+   "scope": "classic",
+   "hits_ocr": 16,
+   "hits_clean": 3,
+   "simple": "天医",
+   "alias": "天医",
+   "src": "corpus"
+  },
+  "地醫": {
+   "cat": "神煞",
+   "scope": "classic",
+   "hits_ocr": 0,
+   "hits_clean": 0,
+   "simple": "地医",
+   "alias": "地医",
+   "src": "corpus"
+  },
+  "天羅": {
+   "cat": "神煞",
+   "scope": "classic",
+   "hits_ocr": 47,
+   "hits_clean": 62,
+   "simple": "天罗",
+   "alias": "天罗",
+   "src": "corpus"
+  },
+  "地網": {
+   "cat": "神煞",
+   "scope": "classic",
+   "hits_ocr": 46,
+   "hits_clean": 63,
+   "simple": "地网",
+   "alias": "地网",
+   "src": "corpus"
+  },
+  "三奇": {
+   "cat": "神煞",
+   "scope": "classic",
+   "hits_ocr": 18,
+   "hits_clean": 36,
+   "simple": "三奇",
+   "alias": "三奇",
+   "src": "builtin"
+  },
+  "四廢": {
+   "cat": "神煞",
+   "scope": "classic",
+   "hits_ocr": 3,
+   "hits_clean": 1,
+   "simple": "四废",
+   "alias": "四废",
+   "src": "corpus"
+  },
+  "六秀": {
+   "cat": "神煞",
+   "scope": "classic",
+   "hits_ocr": 0,
+   "hits_clean": 0,
+   "simple": "六秀",
+   "alias": "六秀",
+   "src": "builtin"
+  },
+  "金神": {
+   "cat": "神煞",
+   "scope": "classic",
+   "hits_ocr": 38,
+   "hits_clean": 54,
+   "simple": "金神",
+   "alias": "金神",
+   "src": "builtin"
+  },
+  "童子": {
+   "cat": "神煞",
+   "scope": "classic",
+   "hits_ocr": 0,
+   "hits_clean": 0,
+   "simple": "童子",
+   "alias": "童子",
+   "src": "builtin"
+  },
+  "血刃": {
+   "cat": "神煞",
+   "scope": "classic",
+   "hits_ocr": 6,
+   "hits_clean": 2,
+   "simple": "血刃",
+   "alias": "血刃",
+   "src": "builtin"
+  },
+  "的煞": {
+   "cat": "神煞",
+   "scope": "classic",
+   "hits_ocr": 3,
+   "hits_clean": 0,
+   "simple": "的煞",
+   "alias": "的煞",
+   "src": "builtin"
+  },
+  "破碎": {
+   "cat": "神煞",
+   "scope": "classic",
+   "hits_ocr": 23,
+   "hits_clean": 17,
+   "simple": "破碎",
+   "alias": "破碎",
+   "src": "builtin"
+  },
+  "十惡大敗": {
+   "cat": "神煞",
+   "scope": "classic",
+   "hits_ocr": 13,
+   "hits_clean": 31,
+   "simple": "十恶大败",
+   "alias": "十恶大败",
+   "src": "corpus"
+  },
+  "截路空亡": {
+   "cat": "神煞",
+   "scope": "classic",
+   "hits_ocr": 6,
+   "hits_clean": 7,
+   "simple": "截路空亡",
+   "alias": "截路空亡",
+   "src": "builtin"
+  },
+  "四大空亡": {
+   "cat": "神煞",
+   "scope": "classic",
+   "hits_ocr": 11,
+   "hits_clean": 29,
+   "simple": "四大空亡",
+   "alias": "四大空亡",
+   "src": "builtin"
+  },
+  "祿馬": {
+   "cat": "神煞",
+   "scope": "classic",
+   "hits_ocr": 262,
+   "hits_clean": 63,
+   "simple": "禄马",
+   "alias": "禄马",
+   "src": "corpus"
+  },
+  "祿馬貴人": {
+   "cat": "神煞",
+   "scope": "classic",
+   "hits_ocr": 21,
+   "hits_clean": 6,
+   "simple": "禄马贵人",
+   "alias": "禄马贵人",
+   "src": "corpus"
+  },
+  "祿馬同鄉": {
+   "cat": "神煞",
+   "scope": "classic",
+   "hits_ocr": 23,
+   "hits_clean": 1,
+   "simple": "禄马同乡",
+   "alias": "禄马同乡",
+   "src": "corpus"
+  },
+  "亡神劫煞": {
+   "cat": "神煞",
+   "scope": "classic",
+   "hits_ocr": 1,
+   "hits_clean": 9,
+   "simple": "亡神劫煞",
+   "alias": "亡神劫煞",
+   "src": "builtin"
+  },
+  "天乙貴神": {
+   "cat": "神煞",
+   "scope": "classic",
+   "hits_ocr": 17,
+   "hits_clean": 1,
+   "simple": "天乙贵神",
+   "alias": "天乙贵神",
+   "src": "corpus"
+  },
+  "貴人祿馬": {
+   "cat": "神煞",
+   "scope": "classic",
+   "hits_ocr": 8,
+   "hits_clean": 2,
+   "simple": "贵人禄马",
+   "alias": "贵人禄马",
+   "src": "corpus"
+  },
+  "驛馬後二辰": {
+   "cat": "神煞",
+   "scope": "classic",
+   "hits_ocr": 6,
+   "hits_clean": 0,
+   "simple": "驿马后二辰",
+   "alias": "驿马后二辰",
+   "src": "corpus"
+  },
+  "長生": {
+   "cat": "生旺死绝",
+   "scope": "classic",
+   "hits_ocr": 136,
+   "hits_clean": 207,
+   "simple": "长生",
+   "alias": "长生",
+   "src": "corpus"
+  },
+  "沐浴": {
+   "cat": "生旺死绝",
+   "scope": "classic",
+   "hits_ocr": 42,
+   "hits_clean": 28,
+   "simple": "沐浴",
+   "alias": "沐浴",
+   "src": "builtin"
+  },
+  "冠帶": {
+   "cat": "生旺死绝",
+   "scope": "classic",
+   "hits_ocr": 28,
+   "hits_clean": 15,
+   "simple": "冠带",
+   "alias": "冠带",
+   "src": "corpus"
+  },
+  "臨官": {
+   "cat": "生旺死绝",
+   "scope": "classic",
+   "hits_ocr": 106,
+   "hits_clean": 159,
+   "simple": "临官",
+   "alias": "临官",
+   "src": "corpus"
+  },
+  "帝旺": {
+   "cat": "生旺死绝",
+   "scope": "classic",
+   "hits_ocr": 26,
+   "hits_clean": 73,
+   "simple": "帝旺",
+   "alias": "帝旺",
+   "src": "builtin"
+  },
+  "衰": {
+   "cat": "生旺死绝",
+   "scope": "classic",
+   "hits_ocr": 220,
+   "hits_clean": 214,
+   "simple": "衰",
+   "alias": "衰",
+   "src": "builtin"
+  },
+  "病": {
+   "cat": "生旺死绝",
+   "scope": "classic",
+   "hits_ocr": 256,
+   "hits_clean": 275,
+   "simple": "病",
+   "alias": "病",
+   "src": "builtin"
+  },
+  "死": {
+   "cat": "生旺死绝",
+   "scope": "classic",
+   "hits_ocr": 935,
+   "hits_clean": 261,
+   "simple": "死",
+   "alias": "死",
+   "src": "builtin"
+  },
+  "墓": {
+   "cat": "生旺死绝",
+   "scope": "classic",
+   "hits_ocr": 219,
+   "hits_clean": 177,
+   "simple": "墓",
+   "alias": "墓",
+   "src": "builtin"
+  },
+  "絕": {
+   "cat": "生旺死绝",
+   "scope": "classic",
+   "hits_ocr": 625,
+   "hits_clean": 457,
+   "simple": "绝",
+   "alias": "绝",
+   "src": "corpus"
+  },
+  "胎": {
+   "cat": "生旺死绝",
+   "scope": "classic",
+   "hits_ocr": 416,
+   "hits_clean": 95,
+   "simple": "胎",
+   "alias": "胎",
+   "src": "builtin"
+  },
+  "養": {
+   "cat": "生旺死绝",
+   "scope": "classic",
+   "hits_ocr": 57,
+   "hits_clean": 152,
+   "simple": "养",
+   "alias": "养",
+   "src": "corpus"
+  },
+  "十二長生": {
+   "cat": "生旺死绝",
+   "scope": "classic",
+   "hits_ocr": 0,
+   "hits_clean": 2,
+   "simple": "十二长生",
+   "alias": "十二长生",
+   "src": "corpus"
+  },
+  "生旺": {
+   "cat": "生旺死绝",
+   "scope": "classic",
+   "hits_ocr": 318,
+   "hits_clean": 154,
+   "simple": "生旺",
+   "alias": "生旺",
+   "src": "builtin"
+  },
+  "休囚": {
+   "cat": "生旺死绝",
+   "scope": "classic",
+   "hits_ocr": 63,
+   "hits_clean": 18,
+   "simple": "休囚",
+   "alias": "休囚",
+   "src": "builtin"
+  },
+  "死絕": {
+   "cat": "生旺死绝",
+   "scope": "classic",
+   "hits_ocr": 230,
+   "hits_clean": 49,
+   "simple": "死绝",
+   "alias": "死绝",
+   "src": "corpus"
+  },
+  "旺相": {
+   "cat": "生旺死绝",
+   "scope": "classic",
+   "hits_ocr": 77,
+   "hits_clean": 17,
+   "simple": "旺相",
+   "alias": "旺相",
+   "src": "builtin"
+  },
+  "休旺": {
+   "cat": "生旺死绝",
+   "scope": "classic",
+   "hits_ocr": 28,
+   "hits_clean": 1,
+   "simple": "休旺",
+   "alias": "休旺",
+   "src": "builtin"
+  },
+  "生旺之氣": {
+   "cat": "生旺死绝",
+   "scope": "classic",
+   "hits_ocr": 22,
+   "hits_clean": 0,
+   "simple": "生旺之气",
+   "alias": "生旺之气",
+   "src": "corpus"
+  },
+  "臨官帝旺": {
+   "cat": "生旺死绝",
+   "scope": "classic",
+   "hits_ocr": 14,
+   "hits_clean": 20,
+   "simple": "临官帝旺",
+   "alias": "临官帝旺",
+   "src": "corpus"
+  },
+  "建旺之鄉": {
+   "cat": "生旺死绝",
+   "scope": "classic",
+   "hits_ocr": 15,
+   "hits_clean": 0,
+   "simple": "建旺之乡",
+   "alias": "建旺之乡",
+   "src": "corpus"
+  },
+  "墓庫": {
+   "cat": "生旺死绝",
+   "scope": "classic",
+   "hits_ocr": 3,
+   "hits_clean": 89,
+   "simple": "墓库",
+   "alias": "墓库",
+   "src": "corpus"
+  },
+  "入墓": {
+   "cat": "生旺死绝",
+   "scope": "classic",
+   "hits_ocr": 13,
+   "hits_clean": 19,
+   "simple": "入墓",
+   "alias": "入墓",
+   "src": "builtin"
+  },
+  "出墓": {
+   "cat": "生旺死绝",
+   "scope": "classic",
+   "hits_ocr": 0,
+   "hits_clean": 0,
+   "simple": "出墓",
+   "alias": "出墓",
+   "src": "builtin"
+  },
+  "衝庫": {
+   "cat": "生旺死绝",
+   "scope": "classic",
+   "hits_ocr": 0,
+   "hits_clean": 1,
+   "simple": "冲库",
+   "alias": "冲库",
+   "src": "corpus"
+  },
+  "開庫": {
+   "cat": "生旺死绝",
+   "scope": "classic",
+   "hits_ocr": 0,
+   "hits_clean": 2,
+   "simple": "开库",
+   "alias": "开库",
+   "src": "corpus"
+  },
+  "五行": {
+   "cat": "五行生克",
+   "scope": "classic",
+   "hits_ocr": 958,
+   "hits_clean": 846,
+   "simple": "五行",
+   "alias": "五行",
+   "src": "builtin"
+  },
+  "生克": {
+   "cat": "五行生克",
+   "scope": "classic",
+   "hits_ocr": 0,
+   "hits_clean": 113,
+   "simple": "生克",
+   "alias": "生克",
+   "src": "builtin"
+  },
+  "制化": {
+   "cat": "五行生克",
+   "scope": "classic",
+   "hits_ocr": 6,
+   "hits_clean": 23,
+   "simple": "制化",
+   "alias": "制化",
+   "src": "builtin"
+  },
+  "通關": {
+   "cat": "五行生克",
+   "scope": "classic",
+   "hits_ocr": 1,
+   "hits_clean": 62,
+   "simple": "通关",
+   "alias": "通关",
+   "src": "corpus"
+  },
+  "調候": {
+   "cat": "五行生克",
+   "scope": "classic",
+   "hits_ocr": 0,
+   "hits_clean": 414,
+   "simple": "调候",
+   "alias": "调候",
+   "src": "corpus"
+  },
+  "扶抑": {
+   "cat": "五行生克",
+   "scope": "classic",
+   "hits_ocr": 0,
+   "hits_clean": 21,
+   "simple": "扶抑",
+   "alias": "扶抑",
+   "src": "builtin"
+  },
+  "五行相生": {
+   "cat": "五行生克",
+   "scope": "classic",
+   "hits_ocr": 9,
+   "hits_clean": 7,
+   "simple": "五行相生",
+   "alias": "五行相生",
+   "src": "builtin"
+  },
+  "五行生剋": {
+   "cat": "五行生克",
+   "scope": "classic",
+   "hits_ocr": 0,
+   "hits_clean": 40,
+   "simple": "五行生克",
+   "alias": "五行生克",
+   "src": "corpus"
+  },
+  "五行之氣": {
+   "cat": "五行生克",
+   "scope": "classic",
+   "hits_ocr": 13,
+   "hits_clean": 6,
+   "simple": "五行之气",
+   "alias": "五行之气",
+   "src": "corpus"
+  },
+  "五行無氣": {
+   "cat": "五行生克",
+   "scope": "classic",
+   "hits_ocr": 15,
+   "hits_clean": 1,
+   "simple": "五行无气",
+   "alias": "五行无气",
+   "src": "corpus"
+  },
+  "五行不全": {
+   "cat": "五行生克",
+   "scope": "classic",
+   "hits_ocr": 2,
+   "hits_clean": 22,
+   "simple": "五行不全",
+   "alias": "五行不全",
+   "src": "builtin"
+  },
+  "五行生旺": {
+   "cat": "五行生克",
+   "scope": "classic",
+   "hits_ocr": 50,
+   "hits_clean": 8,
+   "simple": "五行生旺",
+   "alias": "五行生旺",
+   "src": "builtin"
+  },
+  "陰陽五行": {
+   "cat": "五行生克",
+   "scope": "classic",
+   "hits_ocr": 15,
+   "hits_clean": 12,
+   "simple": "阴阳五行",
+   "alias": "阴阳五行",
+   "src": "corpus"
+  },
+  "陰陽二氣": {
+   "cat": "五行生克",
+   "scope": "classic",
+   "hits_ocr": 13,
+   "hits_clean": 5,
+   "simple": "阴阳二气",
+   "alias": "阴阳二气",
+   "src": "corpus"
+  },
+  "五行精紀": {
+   "cat": "五行生克",
+   "scope": "classic",
+   "hits_ocr": 62,
+   "hits_clean": 0,
+   "simple": "五行精纪",
+   "alias": "五行精纪",
+   "src": "corpus"
+  },
+  "七政": {
+   "cat": "七政四余",
+   "scope": "classic",
+   "hits_ocr": 19,
+   "hits_clean": 0,
+   "simple": "七政",
+   "alias": "七政",
+   "src": "builtin"
+  },
+  "四餘": {
+   "cat": "七政四余",
+   "scope": "classic",
+   "hits_ocr": 28,
+   "hits_clean": 0,
+   "simple": "四余",
+   "alias": "四余",
+   "src": "corpus"
+  },
+  "日月五星": {
+   "cat": "七政四余",
+   "scope": "classic",
+   "hits_ocr": 2,
+   "hits_clean": 0,
+   "simple": "日月五星",
+   "alias": "日月五星",
+   "src": "builtin"
+  },
+  "紫氣": {
+   "cat": "七政四余",
+   "scope": "classic",
+   "hits_ocr": 11,
+   "hits_clean": 0,
+   "simple": "紫气",
+   "alias": "紫气",
+   "src": "corpus"
+  },
+  "月孛": {
+   "cat": "七政四余",
+   "scope": "classic",
+   "hits_ocr": 10,
+   "hits_clean": 0,
+   "simple": "月孛",
+   "alias": "月孛",
+   "src": "builtin"
+  },
+  "羅睺": {
+   "cat": "七政四余",
+   "scope": "classic",
+   "hits_ocr": 1,
+   "hits_clean": 2,
+   "simple": "罗睺",
+   "alias": "罗睺",
+   "src": "corpus"
+  },
+  "計都": {
+   "cat": "七政四余",
+   "scope": "classic",
+   "hits_ocr": 2,
+   "hits_clean": 2,
+   "simple": "计都",
+   "alias": "计都",
+   "src": "corpus"
+  },
+  "二十八宿": {
+   "cat": "七政四余",
+   "scope": "classic",
+   "hits_ocr": 6,
+   "hits_clean": 39,
+   "simple": "二十八宿",
+   "alias": "二十八宿",
+   "src": "builtin"
+  },
+  "宮度": {
+   "cat": "七政四余",
+   "scope": "classic",
+   "hits_ocr": 28,
+   "hits_clean": 0,
+   "simple": "宫度",
+   "alias": "宫度",
+   "src": "corpus"
+  },
+  "度主": {
+   "cat": "七政四余",
+   "scope": "classic",
+   "hits_ocr": 77,
+   "hits_clean": 0,
+   "simple": "度主",
+   "alias": "度主",
+   "src": "builtin"
+  },
+  "宮主": {
+   "cat": "七政四余",
+   "scope": "classic",
+   "hits_ocr": 67,
+   "hits_clean": 2,
+   "simple": "宫主",
+   "alias": "宫主",
+   "src": "corpus"
+  },
+  "恩星": {
+   "cat": "七政四余",
+   "scope": "classic",
+   "hits_ocr": 39,
+   "hits_clean": 0,
+   "simple": "恩星",
+   "alias": "恩星",
+   "src": "builtin"
+  },
+  "難星": {
+   "cat": "七政四余",
+   "scope": "classic",
+   "hits_ocr": 4,
+   "hits_clean": 0,
+   "simple": "难星",
+   "alias": "难星",
+   "src": "corpus"
+  },
+  "命度": {
+   "cat": "七政四余",
+   "scope": "classic",
+   "hits_ocr": 137,
+   "hits_clean": 1,
+   "simple": "命度",
+   "alias": "命度",
+   "src": "builtin"
+  },
+  "命宮度": {
+   "cat": "七政四余",
+   "scope": "classic",
+   "hits_ocr": 2,
+   "hits_clean": 0,
+   "simple": "命宫度",
+   "alias": "命宫度",
+   "src": "corpus"
+  },
+  "大限": {
+   "cat": "七政四余",
+   "scope": "classic",
+   "hits_ocr": 6,
+   "hits_clean": 2,
+   "simple": "大限",
+   "alias": "大限",
+   "src": "builtin"
+  },
+  "小限": {
+   "cat": "七政四余",
+   "scope": "classic",
+   "hits_ocr": 7,
+   "hits_clean": 1,
+   "simple": "小限",
+   "alias": "小限",
+   "src": "builtin"
+  },
+  "化曜": {
+   "cat": "七政四余",
+   "scope": "classic",
+   "hits_ocr": 2,
+   "hits_clean": 0,
+   "simple": "化曜",
+   "alias": "化曜",
+   "src": "builtin"
+  },
+  "流速": {
+   "cat": "七政四余",
+   "scope": "classic",
+   "hits_ocr": 0,
+   "hits_clean": 0,
+   "simple": "流速",
+   "alias": "流速",
+   "src": "builtin"
+  },
+  "星曜": {
+   "cat": "七政四余",
+   "scope": "classic",
+   "hits_ocr": 1,
+   "hits_clean": 0,
+   "simple": "星曜",
+   "alias": "星曜",
+   "src": "builtin"
+  },
+  "行度": {
+   "cat": "七政四余",
+   "scope": "classic",
+   "hits_ocr": 4,
+   "hits_clean": 1,
+   "simple": "行度",
+   "alias": "行度",
+   "src": "builtin"
+  },
+  "躔度": {
+   "cat": "七政四余",
+   "scope": "classic",
+   "hits_ocr": 3,
+   "hits_clean": 0,
+   "simple": "躔度",
+   "alias": "躔度",
+   "src": "builtin"
+  },
+  "入宮": {
+   "cat": "七政四余",
+   "scope": "classic",
+   "hits_ocr": 1,
+   "hits_clean": 5,
+   "simple": "入宫",
+   "alias": "入宫",
+   "src": "corpus"
+  },
+  "守宮": {
+   "cat": "七政四余",
+   "scope": "classic",
+   "hits_ocr": 0,
+   "hits_clean": 0,
+   "simple": "守宫",
+   "alias": "守宫",
+   "src": "corpus"
+  },
+  "三角": {
+   "cat": "七政四余",
+   "scope": "classic",
+   "hits_ocr": 2,
+   "hits_clean": 8,
+   "simple": "三角",
+   "alias": "三角",
+   "src": "builtin"
+  },
+  "四方": {
+   "cat": "七政四余",
+   "scope": "classic",
+   "hits_ocr": 7,
+   "hits_clean": 19,
+   "simple": "四方",
+   "alias": "四方",
+   "src": "builtin"
+  },
+  "對照": {
+   "cat": "七政四余",
+   "scope": "classic",
+   "hits_ocr": 43,
+   "hits_clean": 16,
+   "simple": "对照",
+   "alias": "对照",
+   "src": "corpus"
+  },
+  "夾拱": {
+   "cat": "七政四余",
+   "scope": "classic",
+   "hits_ocr": 15,
+   "hits_clean": 23,
+   "simple": "夹拱",
+   "alias": "夹拱",
+   "src": "corpus"
+  },
+  "星命": {
+   "cat": "七政四余",
+   "scope": "classic",
+   "hits_ocr": 136,
+   "hits_clean": 2,
+   "simple": "星命",
+   "alias": "星命",
+   "src": "builtin"
+  },
+  "五星": {
+   "cat": "七政四余",
+   "scope": "classic",
+   "hits_ocr": 50,
+   "hits_clean": 62,
+   "simple": "五星",
+   "alias": "五星",
+   "src": "builtin"
+  },
+  "祿命": {
+   "cat": "七政四余",
+   "scope": "classic",
+   "hits_ocr": 70,
+   "hits_clean": 135,
+   "simple": "禄命",
+   "alias": "禄命",
+   "src": "corpus"
+  },
+  "立命": {
+   "cat": "七政四余",
+   "scope": "classic",
+   "hits_ocr": 17,
+   "hits_clean": 1,
+   "simple": "立命",
+   "alias": "立命",
+   "src": "builtin"
+  },
+  "夾命": {
+   "cat": "七政四余",
+   "scope": "classic",
+   "hits_ocr": 16,
+   "hits_clean": 0,
+   "simple": "夹命",
+   "alias": "夹命",
+   "src": "corpus"
+  },
+  "守命": {
+   "cat": "七政四余",
+   "scope": "classic",
+   "hits_ocr": 48,
+   "hits_clean": 0,
+   "simple": "守命",
+   "alias": "守命",
+   "src": "builtin"
+  },
+  "身度": {
+   "cat": "七政四余",
+   "scope": "classic",
+   "hits_ocr": 17,
+   "hits_clean": 0,
+   "simple": "身度",
+   "alias": "身度",
+   "src": "builtin"
+  },
+  "宿度": {
+   "cat": "七政四余",
+   "scope": "classic",
+   "hits_ocr": 1,
+   "hits_clean": 0,
+   "simple": "宿度",
+   "alias": "宿度",
+   "src": "builtin"
+  },
+  "星度": {
+   "cat": "七政四余",
+   "scope": "classic",
+   "hits_ocr": 6,
+   "hits_clean": 0,
+   "simple": "星度",
+   "alias": "星度",
+   "src": "builtin"
+  },
+  "三合": {
+   "cat": "七政四余",
+   "scope": "classic",
+   "hits_ocr": 139,
+   "hits_clean": 448,
+   "simple": "三合",
+   "alias": "三合",
+   "src": "builtin"
+  },
+  "六合": {
+   "cat": "七政四余",
+   "scope": "classic",
+   "hits_ocr": 69,
+   "hits_clean": 113,
+   "simple": "六合",
+   "alias": "六合",
+   "src": "builtin"
+  },
+  "六沖": {
+   "cat": "七政四余",
+   "scope": "classic",
+   "hits_ocr": 0,
+   "hits_clean": 17,
+   "simple": "六冲",
+   "alias": "六冲",
+   "src": "corpus"
+  },
+  "三會": {
+   "cat": "七政四余",
+   "scope": "classic",
+   "hits_ocr": 13,
+   "hits_clean": 237,
+   "simple": "三会",
+   "alias": "三会",
+   "src": "corpus"
+  },
+  "六害": {
+   "cat": "七政四余",
+   "scope": "classic",
+   "hits_ocr": 83,
+   "hits_clean": 12,
+   "simple": "六害",
+   "alias": "六害",
+   "src": "builtin"
+  },
+  "三刑": {
+   "cat": "七政四余",
+   "scope": "classic",
+   "hits_ocr": 38,
+   "hits_clean": 100,
+   "simple": "三刑",
+   "alias": "三刑",
+   "src": "builtin"
+  },
+  "自刑": {
+   "cat": "七政四余",
+   "scope": "classic",
+   "hits_ocr": 34,
+   "hits_clean": 50,
+   "simple": "自刑",
+   "alias": "自刑",
+   "src": "builtin"
+  },
+  "暗合": {
+   "cat": "七政四余",
+   "scope": "classic",
+   "hits_ocr": 23,
+   "hits_clean": 30,
+   "simple": "暗合",
+   "alias": "暗合",
+   "src": "builtin"
+  },
+  "珞琭子": {
+   "cat": "书名人名",
+   "scope": "classic",
+   "hits_ocr": 93,
+   "hits_clean": 8,
+   "simple": "珞琭子",
+   "alias": "珞琭子",
+   "src": "builtin"
+  },
+  "珞琭子賦": {
+   "cat": "书名人名",
+   "scope": "classic",
+   "hits_ocr": 46,
+   "hits_clean": 0,
+   "simple": "珞琭子赋",
+   "alias": "珞琭子赋",
+   "src": "corpus"
+  },
+  "珞琭子三命消息賦": {
+   "cat": "书名人名",
+   "scope": "classic",
+   "hits_ocr": 2,
+   "hits_clean": 0,
+   "simple": "珞琭子三命消息赋",
+   "alias": "珞琭子三命消息赋",
+   "src": "corpus"
+  },
+  "三命通會": {
+   "cat": "书名人名",
+   "scope": "classic",
+   "hits_ocr": 1,
+   "hits_clean": 79,
+   "simple": "三命通会",
+   "alias": "三命通会",
+   "src": "corpus"
+  },
+  "淵海子平": {
+   "cat": "书名人名",
+   "scope": "classic",
+   "hits_ocr": 0,
+   "hits_clean": 2,
+   "simple": "渊海子平",
+   "alias": "渊海子平",
+   "src": "corpus"
+  },
+  "神峯通考": {
+   "cat": "书名人名",
+   "scope": "classic",
+   "hits_ocr": 0,
+   "hits_clean": 25,
+   "simple": "神峰通考",
+   "alias": "神峰通考",
+   "src": "corpus"
+  },
+  "李虛中命書": {
+   "cat": "书名人名",
+   "scope": "classic",
+   "hits_ocr": 0,
+   "hits_clean": 10,
+   "simple": "李虚中命书",
+   "alias": "李虚中命书",
+   "src": "corpus"
+  },
+  "星命溯源": {
+   "cat": "书名人名",
+   "scope": "classic",
+   "hits_ocr": 61,
+   "hits_clean": 0,
+   "simple": "星命溯源",
+   "alias": "星命溯源",
+   "src": "builtin"
+  },
+  "天元變化書": {
+   "cat": "书名人名",
+   "scope": "classic",
+   "hits_ocr": 32,
+   "hits_clean": 0,
+   "simple": "天元变化书",
+   "alias": "天元变化书",
+   "src": "corpus"
+  },
+  "三命纂局": {
+   "cat": "书名人名",
+   "scope": "classic",
+   "hits_ocr": 23,
+   "hits_clean": 0,
+   "simple": "三命纂局",
+   "alias": "三命纂局",
+   "src": "builtin"
+  },
+  "林開五命": {
+   "cat": "书名人名",
+   "scope": "classic",
+   "hits_ocr": 34,
+   "hits_clean": 0,
+   "simple": "林开五命",
+   "alias": "林开五命",
+   "src": "corpus"
+  },
+  "元變化書": {
+   "cat": "书名人名",
+   "scope": "classic",
+   "hits_ocr": 33,
+   "hits_clean": 0,
+   "simple": "元变化书",
+   "alias": "元变化书",
+   "src": "corpus"
+  },
+  "玉照定真經": {
+   "cat": "书名人名",
+   "scope": "classic",
+   "hits_ocr": 0,
+   "hits_clean": 2,
+   "simple": "玉照定真经",
+   "alias": "玉照定真经",
+   "src": "corpus"
+  },
+  "蘭臺妙選": {
+   "cat": "书名人名",
+   "scope": "classic",
+   "hits_ocr": 0,
+   "hits_clean": 1,
+   "simple": "兰台妙选",
+   "alias": "兰台妙选",
+   "src": "corpus"
+  },
+  "子平真詮": {
+   "cat": "书名人名",
+   "scope": "classic",
+   "hits_ocr": 0,
+   "hits_clean": 0,
+   "simple": "子平真诠",
+   "alias": "子平真诠",
+   "src": "corpus"
+  },
+  "滴天髓": {
+   "cat": "书名人名",
+   "scope": "classic",
+   "hits_ocr": 0,
+   "hits_clean": 25,
+   "simple": "滴天髓",
+   "alias": "滴天髓",
+   "src": "builtin"
+  },
+  "窮通寶鑑": {
+   "cat": "书名人名",
+   "scope": "classic",
+   "hits_ocr": 0,
+   "hits_clean": 13,
+   "simple": "穷通宝鉴",
+   "alias": "穷通宝鉴",
+   "src": "corpus"
+  },
+  "協紀辨方": {
+   "cat": "书名人名",
+   "scope": "classic",
+   "hits_ocr": 7,
+   "hits_clean": 7,
+   "simple": "协纪辨方",
+   "alias": "协纪辨方",
+   "src": "corpus"
+  },
+  "御定七政四餘萬年書": {
+   "cat": "书名人名",
+   "scope": "classic",
+   "hits_ocr": 0,
+   "hits_clean": 0,
+   "simple": "御定七政四余万年书",
+   "alias": "御定七政四余万年书",
+   "src": "corpus"
+  },
+  "曇瑩": {
+   "cat": "书名人名",
+   "scope": "classic",
+   "hits_ocr": 209,
+   "hits_clean": 0,
+   "simple": "昙莹",
+   "alias": "昙莹",
+   "src": "corpus"
+  },
+  "釋曇瑩": {
+   "cat": "书名人名",
+   "scope": "classic",
+   "hits_ocr": 8,
+   "hits_clean": 0,
+   "simple": "释昙莹",
+   "alias": "释昙莹",
+   "src": "corpus"
+  },
+  "徐子平": {
+   "cat": "书名人名",
+   "scope": "classic",
+   "hits_ocr": 9,
+   "hits_clean": 2,
+   "simple": "徐子平",
+   "alias": "徐子平",
+   "src": "builtin"
+  },
+  "李虛中": {
+   "cat": "书名人名",
+   "scope": "classic",
+   "hits_ocr": 26,
+   "hits_clean": 17,
+   "simple": "李虚中",
+   "alias": "李虚中",
+   "src": "corpus"
+  },
+  "萬民英": {
+   "cat": "书名人名",
+   "scope": "classic",
+   "hits_ocr": 0,
+   "hits_clean": 0,
+   "simple": "万民英",
+   "alias": "万民英",
+   "src": "corpus"
+  },
+  "沈孝瞻": {
+   "cat": "书名人名",
+   "scope": "classic",
+   "hits_ocr": 0,
+   "hits_clean": 28,
+   "simple": "沈孝瞻",
+   "alias": "沈孝瞻",
+   "src": "builtin"
+  },
+  "故曰": {
+   "cat": "论断套语",
+   "scope": "classic",
+   "hits_ocr": 171,
+   "hits_clean": 150,
+   "simple": "故曰",
+   "alias": "故曰",
+   "src": "builtin"
+  },
+  "是以": {
+   "cat": "论断套语",
+   "scope": "classic",
+   "hits_ocr": 91,
+   "hits_clean": 644,
+   "simple": "是以",
+   "alias": "是以",
+   "src": "builtin"
+  },
+  "是故": {
+   "cat": "论断套语",
+   "scope": "classic",
+   "hits_ocr": 30,
+   "hits_clean": 6,
+   "simple": "是故",
+   "alias": "是故",
+   "src": "builtin"
+  },
+  "若夫": {
+   "cat": "论断套语",
+   "scope": "classic",
+   "hits_ocr": 9,
+   "hits_clean": 0,
+   "simple": "若夫",
+   "alias": "若夫",
+   "src": "builtin"
+  },
+  "且夫": {
+   "cat": "论断套语",
+   "scope": "classic",
+   "hits_ocr": 1,
+   "hits_clean": 0,
+   "simple": "且夫",
+   "alias": "且夫",
+   "src": "builtin"
+  },
+  "所謂": {
+   "cat": "论断套语",
+   "scope": "classic",
+   "hits_ocr": 135,
+   "hits_clean": 177,
+   "simple": "所谓",
+   "alias": "所谓",
+   "src": "corpus"
+  },
+  "謂之": {
+   "cat": "论断套语",
+   "scope": "classic",
+   "hits_ocr": 226,
+   "hits_clean": 37,
+   "simple": "谓之",
+   "alias": "谓之",
+   "src": "corpus"
+  },
+  "名曰": {
+   "cat": "论断套语",
+   "scope": "classic",
+   "hits_ocr": 72,
+   "hits_clean": 5,
+   "simple": "名曰",
+   "alias": "名曰",
+   "src": "builtin"
+  },
+  "假令": {
+   "cat": "论断套语",
+   "scope": "classic",
+   "hits_ocr": 162,
+   "hits_clean": 1,
+   "simple": "假令",
+   "alias": "假令",
+   "src": "builtin"
+  },
+  "假如": {
+   "cat": "论断套语",
+   "scope": "classic",
+   "hits_ocr": 42,
+   "hits_clean": 16,
+   "simple": "假如",
+   "alias": "假如",
+   "src": "builtin"
+  },
+  "且如": {
+   "cat": "论断套语",
+   "scope": "classic",
+   "hits_ocr": 60,
+   "hits_clean": 2,
+   "simple": "且如",
+   "alias": "且如",
+   "src": "builtin"
+  },
+  "無如": {
+   "cat": "论断套语",
+   "scope": "classic",
+   "hits_ocr": 3,
+   "hits_clean": 0,
+   "simple": "无如",
+   "alias": "无如",
+   "src": "corpus"
+  },
+  "何以": {
+   "cat": "论断套语",
+   "scope": "classic",
+   "hits_ocr": 33,
+   "hits_clean": 10,
+   "simple": "何以",
+   "alias": "何以",
+   "src": "builtin"
+  },
+  "何也": {
+   "cat": "论断套语",
+   "scope": "classic",
+   "hits_ocr": 44,
+   "hits_clean": 1,
+   "simple": "何也",
+   "alias": "何也",
+   "src": "builtin"
+  },
+  "此謂": {
+   "cat": "论断套语",
+   "scope": "classic",
+   "hits_ocr": 19,
+   "hits_clean": 6,
+   "simple": "此谓",
+   "alias": "此谓",
+   "src": "corpus"
+  },
+  "凡此": {
+   "cat": "论断套语",
+   "scope": "classic",
+   "hits_ocr": 2,
+   "hits_clean": 0,
+   "simple": "凡此",
+   "alias": "凡此",
+   "src": "builtin"
+  },
+  "大抵": {
+   "cat": "论断套语",
+   "scope": "classic",
+   "hits_ocr": 62,
+   "hits_clean": 223,
+   "simple": "大抵",
+   "alias": "大抵",
+   "src": "builtin"
+  },
+  "大要": {
+   "cat": "论断套语",
+   "scope": "classic",
+   "hits_ocr": 5,
+   "hits_clean": 0,
+   "simple": "大要",
+   "alias": "大要",
+   "src": "builtin"
+  },
+  "論曰": {
+   "cat": "论断套语",
+   "scope": "classic",
+   "hits_ocr": 10,
+   "hits_clean": 2,
+   "simple": "论曰",
+   "alias": "论曰",
+   "src": "corpus"
+  },
+  "賦曰": {
+   "cat": "论断套语",
+   "scope": "classic",
+   "hits_ocr": 3,
+   "hits_clean": 4,
+   "simple": "赋曰",
+   "alias": "赋曰",
+   "src": "corpus"
+  },
+  "經云": {
+   "cat": "论断套语",
+   "scope": "classic",
+   "hits_ocr": 85,
+   "hits_clean": 0,
+   "simple": "经云",
+   "alias": "经云",
+   "src": "corpus"
+  },
+  "書云": {
+   "cat": "论断套语",
+   "scope": "classic",
+   "hits_ocr": 28,
+   "hits_clean": 0,
+   "simple": "书云",
+   "alias": "书云",
+   "src": "corpus"
+  },
+  "又曰": {
+   "cat": "论断套语",
+   "scope": "classic",
+   "hits_ocr": 29,
+   "hits_clean": 24,
+   "simple": "又曰",
+   "alias": "又曰",
+   "src": "builtin"
+  },
+  "一曰": {
+   "cat": "论断套语",
+   "scope": "classic",
+   "hits_ocr": 13,
+   "hits_clean": 8,
+   "simple": "一曰",
+   "alias": "一曰",
+   "src": "builtin"
+  },
+  "二曰": {
+   "cat": "论断套语",
+   "scope": "classic",
+   "hits_ocr": 11,
+   "hits_clean": 6,
+   "simple": "二曰",
+   "alias": "二曰",
+   "src": "builtin"
+  },
+  "三曰": {
+   "cat": "论断套语",
+   "scope": "classic",
+   "hits_ocr": 8,
+   "hits_clean": 7,
+   "simple": "三曰",
+   "alias": "三曰",
+   "src": "builtin"
+  },
+  "日主強弱": {
+   "cat": "现代术语",
+   "scope": "classic",
+   "hits_ocr": 0,
+   "hits_clean": 74,
+   "simple": "日主强弱",
+   "alias": "日主强弱",
+   "src": "corpus"
+  },
+  "大運流年": {
+   "cat": "现代术语",
+   "scope": "classic",
+   "hits_ocr": 10,
+   "hits_clean": 95,
+   "simple": "大运流年",
+   "alias": "大运流年",
+   "src": "corpus"
+  },
+  "格局調候": {
+   "cat": "现代术语",
+   "scope": "classic",
+   "hits_ocr": 0,
+   "hits_clean": 22,
+   "simple": "格局调候",
+   "alias": "格局调候",
+   "src": "corpus"
+  },
+  "實務論命": {
+   "cat": "现代术语",
+   "scope": "classic",
+   "hits_ocr": 2,
+   "hits_clean": 35,
+   "simple": "实务论命",
+   "alias": "实务论命",
+   "src": "corpus"
+  },
+  "特別格": {
+   "cat": "现代术语",
+   "scope": "classic",
+   "hits_ocr": 2,
+   "hits_clean": 57,
+   "simple": "特别格",
+   "alias": "特别格",
+   "src": "corpus"
+  },
+  "妻財子祿": {
+   "cat": "现代术语",
+   "scope": "classic",
+   "hits_ocr": 0,
+   "hits_clean": 13,
+   "simple": "妻财子禄",
+   "alias": "妻财子禄",
+   "src": "corpus"
+  },
+  "四柱八字": {
+   "cat": "现代术语",
+   "scope": "modern",
+   "hits_ocr": 5,
+   "hits_clean": 37,
+   "simple": "四柱八字",
+   "alias": "四柱八字",
+   "src": "builtin"
+  },
+  "八字四柱": {
+   "cat": "现代术语",
+   "scope": "modern",
+   "hits_ocr": 0,
+   "hits_clean": 12,
+   "simple": "八字四柱",
+   "alias": "八字四柱",
+   "src": "builtin"
+  },
+  "命理": {
+   "cat": "现代术语",
+   "scope": "modern",
+   "hits_ocr": 18,
+   "hits_clean": 169,
+   "simple": "命理",
+   "alias": "命理",
+   "src": "builtin"
+  },
+  "論命": {
+   "cat": "现代术语",
+   "scope": "classic",
+   "hits_ocr": 43,
+   "hits_clean": 241,
+   "simple": "论命",
+   "alias": "论命",
+   "src": "corpus"
+  },
+  "命學": {
+   "cat": "现代术语",
+   "scope": "classic",
+   "hits_ocr": 21,
+   "hits_clean": 94,
+   "simple": "命学",
+   "alias": "命学",
+   "src": "corpus"
+  },
+  "甲子": {
+   "cat": "干支历法",
+   "scope": "structure",
+   "hits_ocr": 298,
+   "hits_clean": 179,
+   "simple": "甲子",
+   "alias": "甲子",
+   "src": "builtin"
+  },
+  "乙丑": {
+   "cat": "干支历法",
+   "scope": "structure",
+   "hits_ocr": 136,
+   "hits_clean": 56,
+   "simple": "乙丑",
+   "alias": "乙丑",
+   "src": "builtin"
+  },
+  "丙寅": {
+   "cat": "干支历法",
+   "scope": "structure",
+   "hits_ocr": 242,
+   "hits_clean": 77,
+   "simple": "丙寅",
+   "alias": "丙寅",
+   "src": "builtin"
+  },
+  "丁卯": {
+   "cat": "干支历法",
+   "scope": "structure",
+   "hits_ocr": 119,
+   "hits_clean": 47,
+   "simple": "丁卯",
+   "alias": "丁卯",
+   "src": "builtin"
+  },
+  "戊辰": {
+   "cat": "干支历法",
+   "scope": "structure",
+   "hits_ocr": 120,
+   "hits_clean": 52,
+   "simple": "戊辰",
+   "alias": "戊辰",
+   "src": "builtin"
+  },
+  "己巳": {
+   "cat": "干支历法",
+   "scope": "structure",
+   "hits_ocr": 37,
+   "hits_clean": 86,
+   "simple": "己巳",
+   "alias": "己巳",
+   "src": "builtin"
+  },
+  "庚午": {
+   "cat": "干支历法",
+   "scope": "structure",
+   "hits_ocr": 86,
+   "hits_clean": 60,
+   "simple": "庚午",
+   "alias": "庚午",
+   "src": "builtin"
+  },
+  "辛未": {
+   "cat": "干支历法",
+   "scope": "structure",
+   "hits_ocr": 96,
+   "hits_clean": 52,
+   "simple": "辛未",
+   "alias": "辛未",
+   "src": "builtin"
+  },
+  "壬申": {
+   "cat": "干支历法",
+   "scope": "structure",
+   "hits_ocr": 155,
+   "hits_clean": 70,
+   "simple": "壬申",
+   "alias": "壬申",
+   "src": "builtin"
+  },
+  "癸酉": {
+   "cat": "干支历法",
+   "scope": "structure",
+   "hits_ocr": 99,
+   "hits_clean": 57,
+   "simple": "癸酉",
+   "alias": "癸酉",
+   "src": "builtin"
+  },
+  "甲戌": {
+   "cat": "干支历法",
+   "scope": "structure",
+   "hits_ocr": 98,
+   "hits_clean": 73,
+   "simple": "甲戌",
+   "alias": "甲戌",
+   "src": "builtin"
+  },
+  "乙亥": {
+   "cat": "干支历法",
+   "scope": "structure",
+   "hits_ocr": 148,
+   "hits_clean": 67,
+   "simple": "乙亥",
+   "alias": "乙亥",
+   "src": "builtin"
+  },
+  "丙子": {
+   "cat": "干支历法",
+   "scope": "structure",
+   "hits_ocr": 122,
+   "hits_clean": 91,
+   "simple": "丙子",
+   "alias": "丙子",
+   "src": "builtin"
+  },
+  "丁丑": {
+   "cat": "干支历法",
+   "scope": "structure",
+   "hits_ocr": 84,
+   "hits_clean": 58,
+   "simple": "丁丑",
+   "alias": "丁丑",
+   "src": "builtin"
+  },
+  "戊寅": {
+   "cat": "干支历法",
+   "scope": "structure",
+   "hits_ocr": 125,
+   "hits_clean": 65,
+   "simple": "戊寅",
+   "alias": "戊寅",
+   "src": "builtin"
+  },
+  "己卯": {
+   "cat": "干支历法",
+   "scope": "structure",
+   "hits_ocr": 25,
+   "hits_clean": 54,
+   "simple": "己卯",
+   "alias": "己卯",
+   "src": "builtin"
+  },
+  "庚辰": {
+   "cat": "干支历法",
+   "scope": "structure",
+   "hits_ocr": 109,
+   "hits_clean": 93,
+   "simple": "庚辰",
+   "alias": "庚辰",
+   "src": "builtin"
+  },
+  "辛巳": {
+   "cat": "干支历法",
+   "scope": "structure",
+   "hits_ocr": 132,
+   "hits_clean": 71,
+   "simple": "辛巳",
+   "alias": "辛巳",
+   "src": "builtin"
+  },
+  "壬午": {
+   "cat": "干支历法",
+   "scope": "structure",
+   "hits_ocr": 81,
+   "hits_clean": 84,
+   "simple": "壬午",
+   "alias": "壬午",
+   "src": "builtin"
+  },
+  "癸未": {
+   "cat": "干支历法",
+   "scope": "structure",
+   "hits_ocr": 102,
+   "hits_clean": 47,
+   "simple": "癸未",
+   "alias": "癸未",
+   "src": "builtin"
+  },
+  "甲申": {
+   "cat": "干支历法",
+   "scope": "structure",
+   "hits_ocr": 178,
+   "hits_clean": 115,
+   "simple": "甲申",
+   "alias": "甲申",
+   "src": "builtin"
+  },
+  "乙酉": {
+   "cat": "干支历法",
+   "scope": "structure",
+   "hits_ocr": 113,
+   "hits_clean": 115,
+   "simple": "乙酉",
+   "alias": "乙酉",
+   "src": "builtin"
+  },
+  "丙戌": {
+   "cat": "干支历法",
+   "scope": "structure",
+   "hits_ocr": 42,
+   "hits_clean": 102,
+   "simple": "丙戌",
+   "alias": "丙戌",
+   "src": "builtin"
+  },
+  "丁亥": {
+   "cat": "干支历法",
+   "scope": "structure",
+   "hits_ocr": 112,
+   "hits_clean": 85,
+   "simple": "丁亥",
+   "alias": "丁亥",
+   "src": "builtin"
+  },
+  "戊子": {
+   "cat": "干支历法",
+   "scope": "structure",
+   "hits_ocr": 123,
+   "hits_clean": 85,
+   "simple": "戊子",
+   "alias": "戊子",
+   "src": "builtin"
+  },
+  "己丑": {
+   "cat": "干支历法",
+   "scope": "structure",
+   "hits_ocr": 30,
+   "hits_clean": 78,
+   "simple": "己丑",
+   "alias": "己丑",
+   "src": "builtin"
+  },
+  "庚寅": {
+   "cat": "干支历法",
+   "scope": "structure",
+   "hits_ocr": 149,
+   "hits_clean": 94,
+   "simple": "庚寅",
+   "alias": "庚寅",
+   "src": "builtin"
+  },
+  "辛卯": {
+   "cat": "干支历法",
+   "scope": "structure",
+   "hits_ocr": 132,
+   "hits_clean": 106,
+   "simple": "辛卯",
+   "alias": "辛卯",
+   "src": "builtin"
+  },
+  "壬辰": {
+   "cat": "干支历法",
+   "scope": "structure",
+   "hits_ocr": 123,
+   "hits_clean": 78,
+   "simple": "壬辰",
+   "alias": "壬辰",
+   "src": "builtin"
+  },
+  "癸巳": {
+   "cat": "干支历法",
+   "scope": "structure",
+   "hits_ocr": 141,
+   "hits_clean": 49,
+   "simple": "癸巳",
+   "alias": "癸巳",
+   "src": "builtin"
+  },
+  "甲午": {
+   "cat": "干支历法",
+   "scope": "structure",
+   "hits_ocr": 124,
+   "hits_clean": 89,
+   "simple": "甲午",
+   "alias": "甲午",
+   "src": "builtin"
+  },
+  "乙未": {
+   "cat": "干支历法",
+   "scope": "structure",
+   "hits_ocr": 78,
+   "hits_clean": 55,
+   "simple": "乙未",
+   "alias": "乙未",
+   "src": "builtin"
+  },
+  "丙申": {
+   "cat": "干支历法",
+   "scope": "structure",
+   "hits_ocr": 108,
+   "hits_clean": 73,
+   "simple": "丙申",
+   "alias": "丙申",
+   "src": "builtin"
+  },
+  "丁酉": {
+   "cat": "干支历法",
+   "scope": "structure",
+   "hits_ocr": 96,
+   "hits_clean": 59,
+   "simple": "丁酉",
+   "alias": "丁酉",
+   "src": "builtin"
+  },
+  "戊戌": {
+   "cat": "干支历法",
+   "scope": "structure",
+   "hits_ocr": 69,
+   "hits_clean": 82,
+   "simple": "戊戌",
+   "alias": "戊戌",
+   "src": "builtin"
+  },
+  "己亥": {
+   "cat": "干支历法",
+   "scope": "structure",
+   "hits_ocr": 26,
+   "hits_clean": 68,
+   "simple": "己亥",
+   "alias": "己亥",
+   "src": "builtin"
+  },
+  "庚子": {
+   "cat": "干支历法",
+   "scope": "structure",
+   "hits_ocr": 111,
+   "hits_clean": 71,
+   "simple": "庚子",
+   "alias": "庚子",
+   "src": "builtin"
+  },
+  "辛丑": {
+   "cat": "干支历法",
+   "scope": "structure",
+   "hits_ocr": 77,
+   "hits_clean": 59,
+   "simple": "辛丑",
+   "alias": "辛丑",
+   "src": "builtin"
+  },
+  "壬寅": {
+   "cat": "干支历法",
+   "scope": "structure",
+   "hits_ocr": 145,
+   "hits_clean": 65,
+   "simple": "壬寅",
+   "alias": "壬寅",
+   "src": "builtin"
+  },
+  "癸卯": {
+   "cat": "干支历法",
+   "scope": "structure",
+   "hits_ocr": 77,
+   "hits_clean": 34,
+   "simple": "癸卯",
+   "alias": "癸卯",
+   "src": "builtin"
+  },
+  "甲辰": {
+   "cat": "干支历法",
+   "scope": "structure",
+   "hits_ocr": 131,
+   "hits_clean": 82,
+   "simple": "甲辰",
+   "alias": "甲辰",
+   "src": "builtin"
+  },
+  "乙巳": {
+   "cat": "干支历法",
+   "scope": "structure",
+   "hits_ocr": 130,
+   "hits_clean": 65,
+   "simple": "乙巳",
+   "alias": "乙巳",
+   "src": "builtin"
+  },
+  "丙午": {
+   "cat": "干支历法",
+   "scope": "structure",
+   "hits_ocr": 118,
+   "hits_clean": 101,
+   "simple": "丙午",
+   "alias": "丙午",
+   "src": "builtin"
+  },
+  "丁未": {
+   "cat": "干支历法",
+   "scope": "structure",
+   "hits_ocr": 112,
+   "hits_clean": 57,
+   "simple": "丁未",
+   "alias": "丁未",
+   "src": "builtin"
+  },
+  "戊申": {
+   "cat": "干支历法",
+   "scope": "structure",
+   "hits_ocr": 135,
+   "hits_clean": 84,
+   "simple": "戊申",
+   "alias": "戊申",
+   "src": "builtin"
+  },
+  "己酉": {
+   "cat": "干支历法",
+   "scope": "structure",
+   "hits_ocr": 19,
+   "hits_clean": 48,
+   "simple": "己酉",
+   "alias": "己酉",
+   "src": "builtin"
+  },
+  "庚戌": {
+   "cat": "干支历法",
+   "scope": "structure",
+   "hits_ocr": 62,
+   "hits_clean": 67,
+   "simple": "庚戌",
+   "alias": "庚戌",
+   "src": "builtin"
+  },
+  "辛亥": {
+   "cat": "干支历法",
+   "scope": "structure",
+   "hits_ocr": 115,
+   "hits_clean": 47,
+   "simple": "辛亥",
+   "alias": "辛亥",
+   "src": "builtin"
+  },
+  "壬子": {
+   "cat": "干支历法",
+   "scope": "structure",
+   "hits_ocr": 113,
+   "hits_clean": 93,
+   "simple": "壬子",
+   "alias": "壬子",
+   "src": "builtin"
+  },
+  "癸丑": {
+   "cat": "干支历法",
+   "scope": "structure",
+   "hits_ocr": 117,
+   "hits_clean": 51,
+   "simple": "癸丑",
+   "alias": "癸丑",
+   "src": "builtin"
+  },
+  "甲寅": {
+   "cat": "干支历法",
+   "scope": "structure",
+   "hits_ocr": 208,
+   "hits_clean": 127,
+   "simple": "甲寅",
+   "alias": "甲寅",
+   "src": "builtin"
+  },
+  "乙卯": {
+   "cat": "干支历法",
+   "scope": "structure",
+   "hits_ocr": 103,
+   "hits_clean": 84,
+   "simple": "乙卯",
+   "alias": "乙卯",
+   "src": "builtin"
+  },
+  "丙辰": {
+   "cat": "干支历法",
+   "scope": "structure",
+   "hits_ocr": 120,
+   "hits_clean": 56,
+   "simple": "丙辰",
+   "alias": "丙辰",
+   "src": "builtin"
+  },
+  "丁巳": {
+   "cat": "干支历法",
+   "scope": "structure",
+   "hits_ocr": 194,
+   "hits_clean": 96,
+   "simple": "丁巳",
+   "alias": "丁巳",
+   "src": "builtin"
+  },
+  "戊午": {
+   "cat": "干支历法",
+   "scope": "structure",
+   "hits_ocr": 147,
+   "hits_clean": 70,
+   "simple": "戊午",
+   "alias": "戊午",
+   "src": "builtin"
+  },
+  "己未": {
+   "cat": "干支历法",
+   "scope": "structure",
+   "hits_ocr": 20,
+   "hits_clean": 43,
+   "simple": "己未",
+   "alias": "己未",
+   "src": "builtin"
+  },
+  "庚申": {
+   "cat": "干支历法",
+   "scope": "structure",
+   "hits_ocr": 158,
+   "hits_clean": 85,
+   "simple": "庚申",
+   "alias": "庚申",
+   "src": "builtin"
+  },
+  "辛酉": {
+   "cat": "干支历法",
+   "scope": "structure",
+   "hits_ocr": 105,
+   "hits_clean": 83,
+   "simple": "辛酉",
+   "alias": "辛酉",
+   "src": "builtin"
+  },
+  "壬戌": {
+   "cat": "干支历法",
+   "scope": "structure",
+   "hits_ocr": 49,
+   "hits_clean": 49,
+   "simple": "壬戌",
+   "alias": "壬戌",
+   "src": "builtin"
+  },
+  "癸亥": {
+   "cat": "干支历法",
+   "scope": "structure",
+   "hits_ocr": 182,
+   "hits_clean": 91,
+   "simple": "癸亥",
+   "alias": "癸亥",
+   "src": "builtin"
+  },
+  "申子辰": {
+   "cat": "干支历法",
+   "scope": "structure",
+   "hits_ocr": 99,
+   "hits_clean": 109,
+   "simple": "申子辰",
+   "alias": "申子辰",
+   "src": "builtin"
+  },
+  "子辰申": {
+   "cat": "干支历法",
+   "scope": "structure",
+   "hits_ocr": 1,
+   "hits_clean": 1,
+   "simple": "子辰申",
+   "alias": "子辰申",
+   "src": "builtin"
+  },
+  "亥卯未": {
+   "cat": "干支历法",
+   "scope": "structure",
+   "hits_ocr": 107,
+   "hits_clean": 79,
+   "simple": "亥卯未",
+   "alias": "亥卯未",
+   "src": "builtin"
+  },
+  "卯未亥": {
+   "cat": "干支历法",
+   "scope": "structure",
+   "hits_ocr": 1,
+   "hits_clean": 1,
+   "simple": "卯未亥",
+   "alias": "卯未亥",
+   "src": "builtin"
+  },
+  "寅午戌": {
+   "cat": "干支历法",
+   "scope": "structure",
+   "hits_ocr": 80,
+   "hits_clean": 123,
+   "simple": "寅午戌",
+   "alias": "寅午戌",
+   "src": "builtin"
+  },
+  "午戌寅": {
+   "cat": "干支历法",
+   "scope": "structure",
+   "hits_ocr": 1,
+   "hits_clean": 1,
+   "simple": "午戌寅",
+   "alias": "午戌寅",
+   "src": "builtin"
+  },
+  "巳酉醜": {
+   "cat": "干支历法",
+   "scope": "classic",
+   "hits_ocr": 0,
+   "hits_clean": 69,
+   "simple": "巳酉丑",
+   "alias": "巳酉丑",
+   "src": "corpus"
+  },
+  "酉醜巳": {
+   "cat": "干支历法",
+   "scope": "classic",
+   "hits_ocr": 0,
+   "hits_clean": 1,
+   "simple": "酉丑巳",
+   "alias": "酉丑巳",
+   "src": "corpus"
+  },
+  "寅卯辰": {
+   "cat": "干支历法",
+   "scope": "structure",
+   "hits_ocr": 161,
+   "hits_clean": 71,
+   "simple": "寅卯辰",
+   "alias": "寅卯辰",
+   "src": "builtin"
+  },
+  "巳午未": {
+   "cat": "干支历法",
+   "scope": "structure",
+   "hits_ocr": 74,
+   "hits_clean": 65,
+   "simple": "巳午未",
+   "alias": "巳午未",
+   "src": "builtin"
+  },
+  "申酉戌": {
+   "cat": "干支历法",
+   "scope": "structure",
+   "hits_ocr": 139,
+   "hits_clean": 64,
+   "simple": "申酉戌",
+   "alias": "申酉戌",
+   "src": "builtin"
+  },
+  "亥子醜": {
+   "cat": "干支历法",
+   "scope": "classic",
+   "hits_ocr": 0,
+   "hits_clean": 69,
+   "simple": "亥子丑",
+   "alias": "亥子丑",
+   "src": "corpus"
+  },
+  "子醜": {
+   "cat": "干支历法",
+   "scope": "classic",
+   "hits_ocr": 0,
+   "hits_clean": 111,
+   "simple": "子丑",
+   "alias": "子丑",
+   "src": "corpus"
+  },
+  "醜子": {
+   "cat": "干支历法",
+   "scope": "classic",
+   "hits_ocr": 1,
+   "hits_clean": 2,
+   "simple": "丑子",
+   "alias": "丑子",
+   "src": "corpus"
+  },
+  "寅亥": {
+   "cat": "干支历法",
+   "scope": "structure",
+   "hits_ocr": 49,
+   "hits_clean": 30,
+   "simple": "寅亥",
+   "alias": "寅亥",
+   "src": "builtin"
+  },
+  "亥寅": {
+   "cat": "干支历法",
+   "scope": "structure",
+   "hits_ocr": 21,
+   "hits_clean": 6,
+   "simple": "亥寅",
+   "alias": "亥寅",
+   "src": "builtin"
+  },
+  "卯戌": {
+   "cat": "干支历法",
+   "scope": "structure",
+   "hits_ocr": 17,
+   "hits_clean": 20,
+   "simple": "卯戌",
+   "alias": "卯戌",
+   "src": "builtin"
+  },
+  "戌卯": {
+   "cat": "干支历法",
+   "scope": "structure",
+   "hits_ocr": 13,
+   "hits_clean": 2,
+   "simple": "戌卯",
+   "alias": "戌卯",
+   "src": "builtin"
+  },
+  "辰酉": {
+   "cat": "干支历法",
+   "scope": "structure",
+   "hits_ocr": 33,
+   "hits_clean": 21,
+   "simple": "辰酉",
+   "alias": "辰酉",
+   "src": "builtin"
+  },
+  "酉辰": {
+   "cat": "干支历法",
+   "scope": "structure",
+   "hits_ocr": 14,
+   "hits_clean": 16,
+   "simple": "酉辰",
+   "alias": "酉辰",
+   "src": "builtin"
+  },
+  "巳申": {
+   "cat": "干支历法",
+   "scope": "structure",
+   "hits_ocr": 21,
+   "hits_clean": 54,
+   "simple": "巳申",
+   "alias": "巳申",
+   "src": "builtin"
+  },
+  "申巳": {
+   "cat": "干支历法",
+   "scope": "structure",
+   "hits_ocr": 79,
+   "hits_clean": 57,
+   "simple": "申巳",
+   "alias": "申巳",
+   "src": "builtin"
+  },
+  "午未": {
+   "cat": "干支历法",
+   "scope": "structure",
+   "hits_ocr": 221,
+   "hits_clean": 90,
+   "simple": "午未",
+   "alias": "午未",
+   "src": "builtin"
+  },
+  "未午": {
+   "cat": "干支历法",
+   "scope": "structure",
+   "hits_ocr": 26,
+   "hits_clean": 4,
+   "simple": "未午",
+   "alias": "未午",
+   "src": "builtin"
+  },
+  "子午": {
+   "cat": "干支历法",
+   "scope": "structure",
+   "hits_ocr": 107,
+   "hits_clean": 117,
+   "simple": "子午",
+   "alias": "子午",
+   "src": "builtin"
+  },
+  "午子": {
+   "cat": "干支历法",
+   "scope": "structure",
+   "hits_ocr": 17,
+   "hits_clean": 7,
+   "simple": "午子",
+   "alias": "午子",
+   "src": "builtin"
+  },
+  "醜未": {
+   "cat": "干支历法",
+   "scope": "classic",
+   "hits_ocr": 0,
+   "hits_clean": 213,
+   "simple": "丑未",
+   "alias": "丑未",
+   "src": "corpus"
+  },
+  "未醜": {
+   "cat": "干支历法",
+   "scope": "classic",
+   "hits_ocr": 0,
+   "hits_clean": 6,
+   "simple": "未丑",
+   "alias": "未丑",
+   "src": "corpus"
+  },
+  "寅申": {
+   "cat": "干支历法",
+   "scope": "structure",
+   "hits_ocr": 100,
+   "hits_clean": 97,
+   "simple": "寅申",
+   "alias": "寅申",
+   "src": "builtin"
+  },
+  "申寅": {
+   "cat": "干支历法",
+   "scope": "structure",
+   "hits_ocr": 22,
+   "hits_clean": 6,
+   "simple": "申寅",
+   "alias": "申寅",
+   "src": "builtin"
+  },
+  "卯酉": {
+   "cat": "干支历法",
+   "scope": "structure",
+   "hits_ocr": 84,
+   "hits_clean": 101,
+   "simple": "卯酉",
+   "alias": "卯酉",
+   "src": "builtin"
+  },
+  "酉卯": {
+   "cat": "干支历法",
+   "scope": "structure",
+   "hits_ocr": 22,
+   "hits_clean": 2,
+   "simple": "酉卯",
+   "alias": "酉卯",
+   "src": "builtin"
+  },
+  "辰戌": {
+   "cat": "干支历法",
+   "scope": "structure",
+   "hits_ocr": 105,
+   "hits_clean": 207,
+   "simple": "辰戌",
+   "alias": "辰戌",
+   "src": "builtin"
+  },
+  "戌辰": {
+   "cat": "干支历法",
+   "scope": "structure",
+   "hits_ocr": 34,
+   "hits_clean": 10,
+   "simple": "戌辰",
+   "alias": "戌辰",
+   "src": "builtin"
+  },
+  "巳亥": {
+   "cat": "干支历法",
+   "scope": "structure",
+   "hits_ocr": 117,
+   "hits_clean": 71,
+   "simple": "巳亥",
+   "alias": "巳亥",
+   "src": "builtin"
+  },
+  "亥巳": {
+   "cat": "干支历法",
+   "scope": "structure",
+   "hits_ocr": 13,
+   "hits_clean": 4,
+   "simple": "亥巳",
+   "alias": "亥巳",
+   "src": "builtin"
+  },
+  "子未": {
+   "cat": "干支历法",
+   "scope": "structure",
+   "hits_ocr": 16,
+   "hits_clean": 7,
+   "simple": "子未",
+   "alias": "子未",
+   "src": "builtin"
+  },
+  "未子": {
+   "cat": "干支历法",
+   "scope": "structure",
+   "hits_ocr": 18,
+   "hits_clean": 2,
+   "simple": "未子",
+   "alias": "未子",
+   "src": "builtin"
+  },
+  "醜午": {
+   "cat": "干支历法",
+   "scope": "classic",
+   "hits_ocr": 0,
+   "hits_clean": 2,
+   "simple": "丑午",
+   "alias": "丑午",
+   "src": "corpus"
+  },
+  "午醜": {
+   "cat": "干支历法",
+   "scope": "classic",
+   "hits_ocr": 0,
+   "hits_clean": 5,
+   "simple": "午丑",
+   "alias": "午丑",
+   "src": "corpus"
+  },
+  "寅巳": {
+   "cat": "干支历法",
+   "scope": "structure",
+   "hits_ocr": 27,
+   "hits_clean": 38,
+   "simple": "寅巳",
+   "alias": "寅巳",
+   "src": "builtin"
+  },
+  "巳寅": {
+   "cat": "干支历法",
+   "scope": "structure",
+   "hits_ocr": 19,
+   "hits_clean": 5,
+   "simple": "巳寅",
+   "alias": "巳寅",
+   "src": "builtin"
+  },
+  "卯辰": {
+   "cat": "干支历法",
+   "scope": "structure",
+   "hits_ocr": 207,
+   "hits_clean": 89,
+   "simple": "卯辰",
+   "alias": "卯辰",
+   "src": "builtin"
+  },
+  "辰卯": {
+   "cat": "干支历法",
+   "scope": "structure",
+   "hits_ocr": 25,
+   "hits_clean": 3,
+   "simple": "辰卯",
+   "alias": "辰卯",
+   "src": "builtin"
+  },
+  "申亥": {
+   "cat": "干支历法",
+   "scope": "structure",
+   "hits_ocr": 24,
+   "hits_clean": 15,
+   "simple": "申亥",
+   "alias": "申亥",
+   "src": "builtin"
+  },
+  "亥申": {
+   "cat": "干支历法",
+   "scope": "structure",
+   "hits_ocr": 41,
+   "hits_clean": 4,
+   "simple": "亥申",
+   "alias": "亥申",
+   "src": "builtin"
+  },
+  "酉戌": {
+   "cat": "干支历法",
+   "scope": "structure",
+   "hits_ocr": 176,
+   "hits_clean": 79,
+   "simple": "酉戌",
+   "alias": "酉戌",
+   "src": "builtin"
+  },
+  "戌酉": {
+   "cat": "干支历法",
+   "scope": "structure",
+   "hits_ocr": 22,
+   "hits_clean": 5,
+   "simple": "戌酉",
+   "alias": "戌酉",
+   "src": "builtin"
+  },
+  "天干五合": {
+   "cat": "干支历法",
+   "scope": "classic",
+   "hits_ocr": 0,
+   "hits_clean": 11,
+   "simple": "天干五合",
+   "alias": "天干五合",
+   "src": "corpus"
+  },
+  "支干納音": {
+   "cat": "干支历法",
+   "scope": "classic",
+   "hits_ocr": 12,
+   "hits_clean": 0,
+   "simple": "支干纳音",
+   "alias": "支干纳音",
+   "src": "corpus"
+  },
+  "胎月日時": {
+   "cat": "干支历法",
+   "scope": "classic",
+   "hits_ocr": 20,
+   "hits_clean": 2,
+   "simple": "胎月日时",
+   "alias": "胎月日时",
+   "src": "corpus"
+  },
+  "大運干支": {
+   "cat": "干支历法",
+   "scope": "classic",
+   "hits_ocr": 2,
+   "hits_clean": 12,
+   "simple": "大运干支",
+   "alias": "大运干支",
+   "src": "corpus"
+  },
+  "行年太歲": {
+   "cat": "干支历法",
+   "scope": "classic",
+   "hits_ocr": 11,
+   "hits_clean": 0,
+   "simple": "行年太岁",
+   "alias": "行年太岁",
+   "src": "corpus"
+  },
+  "歲運並臨": {
+   "cat": "干支历法",
+   "scope": "classic",
+   "hits_ocr": 0,
+   "hits_clean": 17,
+   "simple": "岁运并临",
+   "alias": "岁运并临",
+   "src": "corpus"
+  },
+  "辰戌醜未月": {
+   "cat": "干支历法",
+   "scope": "classic",
+   "hits_ocr": 0,
+   "hits_clean": 7,
+   "simple": "辰戌丑未月",
+   "alias": "辰戌丑未月",
+   "src": "corpus"
+  },
+  "天月德貴人": {
+   "cat": "神煞",
+   "scope": "classic",
+   "hits_ocr": 2,
+   "hits_clean": 44,
+   "simple": "天月德贵人",
+   "alias": "天月德贵人",
+   "src": "corpus"
+  },
+  "天月德貴": {
+   "cat": "神煞",
+   "scope": "classic",
+   "hits_ocr": 2,
+   "hits_clean": 44,
+   "simple": "天月德贵",
+   "alias": "天月德贵",
+   "src": "corpus"
+  },
+  "祿馬貴神": {
+   "cat": "神煞",
+   "scope": "classic",
+   "hits_ocr": 14,
+   "hits_clean": 2,
+   "simple": "禄马贵神",
+   "alias": "禄马贵神",
+   "src": "corpus"
+  },
+  "胎生元命": {
+   "cat": "生旺死绝",
+   "scope": "classic",
+   "hits_ocr": 25,
+   "hits_clean": 2,
+   "simple": "胎生元命",
+   "alias": "胎生元命",
+   "src": "corpus"
+  },
+  "納音五行": {
+   "cat": "五行生克",
+   "scope": "classic",
+   "hits_ocr": 7,
+   "hits_clean": 39,
+   "simple": "纳音五行",
+   "alias": "纳音五行",
+   "src": "corpus"
+  },
+  "五行生死格": {
+   "cat": "格局",
+   "scope": "classic",
+   "hits_ocr": 4,
+   "hits_clean": 1,
+   "simple": "五行生死格",
+   "alias": "五行生死格",
+   "src": "corpus"
+  },
+  "五行之救助": {
+   "cat": "五行生克",
+   "scope": "classic",
+   "hits_ocr": 10,
+   "hits_clean": 0,
+   "simple": "五行之救助",
+   "alias": "五行之救助",
+   "src": "corpus"
+  }
+ }
+}

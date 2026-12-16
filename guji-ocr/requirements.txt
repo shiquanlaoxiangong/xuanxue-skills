@@ -1,0 +1,12 @@
+# 古籍 OCR 运行依赖
+#
+# rapidocr 必须 3.x：本工具用的是 `from rapidocr import RapidOCR, OCRVersion`
+# 这套 API。旧的 rapidocr-onnxruntime 1.x 是另一套接口，装了也跑不起来。
+rapidocr>=3.0,<4
+onnxruntime>=1.17
+
+opencv-python>=4.8
+numpy>=1.24
+
+# 只处理 PDF 才需要；只跑照片可以不装
+pymupdf>=1.23
